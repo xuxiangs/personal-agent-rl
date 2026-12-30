@@ -1,0 +1,63 @@
+[
+  {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "/root/.local/bin/uv",
+      "sync",
+      "--frozen",
+      "--python",
+      "/root/autodl-tmp/personal-agent-rl/.venv/bin/python",
+      "--extra",
+      "sft",
+      "--extra",
+      "llm",
+      "--extra",
+      "kernels"
+    ],
+    "returncode": 0,
+    "output": "   Building pa-rl @ file:///root/autodl-tmp/personal-agent-rl\nDownloading ty (16.6MiB)\n      Built pa-rl @ file:///root/autodl-tmp/personal-agent-rl\n Downloaded ty\nPrepared 4 packages in 15.25s\nUninstalled 1 package in 0.60ms\nwarning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.\n         If the cache and target directories are on different filesystems, hardlinking may not be supported.\n         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.\nInstalled 4 packages in 37ms\n + coverage==7.17.3\n ~ pa-rl==0.1.0 (from file:///root/autodl-tmp/personal-agent-rl)\n + pytest-cov==7.1.0\n + ty==0.0.103\n"
+  },
+  {
+    "command": [
+      "/root/autodl-tmp/personal-agent-rl/.venv/bin/python",
+      "tools/verify_docs.py"
+    ],
+    "returncode": 0,
+    "output": "{\n  \"pairs_verified\": 14,\n  \"markdown_files_checked\": 32,\n  \"python_files_checked\": 109,\n  \"errors\": [],\n  \"semantic_review\": \"Reviewed file hashes track translation approval; structural checks compare technical content.\"\n}\n"
+  },
+  {
+    "command": [
+      "/root/autodl-tmp/personal-agent-rl/.venv/bin/ty",
+      "check"
+    ],
+    "returncode": 0,
+    "output": "All checks passed!\n"
+  },
+  {
+    "command": [
+      "/root/autodl-tmp/personal-agent-rl/.venv/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_harness.py",
+      "tests/test_template.py",
+      "tests/test_token_cache.py",
+      "tests/test_benchmark_overlap.py"
+    ],
+    "returncode": 0,
+    "output": "...............................................                          [100%]\n47 passed in 2.40s\n"
+  },
+  {
+    "deployed": "6834f79d35b70477afccabcad75f199fe544d474",
+    "backup": "/root/autodl-tmp/pa-code-backups/20261113-6834f79",
+    "checks_passed": true
+  }
+]

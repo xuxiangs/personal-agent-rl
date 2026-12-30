@@ -1,0 +1,41 @@
+{
+  "source_root": "data/environments/tau2-execution-v1",
+  "domain": "retail",
+  "split": "validation",
+  "group_size": 1,
+  "tasks_per_round": 15,
+  "concurrency": 1,
+  "max_steps": 100,
+  "max_length": 16384,
+  "max_response_tokens": 512,
+  "episode_timeout": 600,
+  "seed": 42,
+  "budget_file": "results/grpo/api-budget-20261113-v1.json",
+  "api_budget_cny": 30,
+  "user": {
+    "base_url": "https://api.shubiaobiao.cn/v1",
+    "api_key_env": "SHUBIAOBIAO_API_KEY",
+    "max_tokens": 512,
+    "timeout": 60,
+    "usd_to_cny": 7.3,
+    "billing_multiplier": 2,
+    "model": "gpt-4.1-mini-2025-04-14",
+    "input_usd_per_million": 0.4,
+    "output_usd_per_million": 1.6,
+    "max_attempts": 3,
+    "retry_delay_seconds": 10
+  },
+  "judge": {
+    "base_url": "https://api.shubiaobiao.cn/v1",
+    "api_key_env": "SHUBIAOBIAO_API_KEY",
+    "max_tokens": 512,
+    "timeout": 60,
+    "usd_to_cny": 7.3,
+    "billing_multiplier": 2,
+    "model": "gpt-4.1",
+    "input_usd_per_million": 2,
+    "output_usd_per_million": 8,
+    "max_attempts": 3,
+    "retry_delay_seconds": 10
+  }
+}

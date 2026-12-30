@@ -1,0 +1,17 @@
+{
+  "pid": 61291,
+  "returncode": null,
+  "state": {
+    "phase": "waiting_for_training",
+    "deployed_commit": "6834f79d35b70477afccabcad75f199fe544d474",
+    "training_run": "runs/sft/a800-full-no-test-overlap-v1",
+    "export": "runs/export/router-sft-full-no-test-overlap-v1",
+    "evaluation": "results/eval/next-action-sft-full-no-test-overlap-v1.jsonl",
+    "jobs": {},
+    "updated_at_utc": "2026-11-13T18:19:48.340078+00:00"
+  },
+  "script_sha256": "2e01ab5aa1945d41dedacefe722b9fc1cd486b17794d30122ec3d6c54baff8df",
+  "remote_script": "/root/autodl-tmp/personal-agent-rl/results/operations/a800-refresh-20261113-v1/post_training.py",
+  "remote_status": "/root/autodl-tmp/personal-agent-rl/results/operations/a800-refresh-20261113-v1/post-training-status.json",
+  "scope": "Controller launch and waiting state verified; export and held-out evaluation start only after successful training completion and an available GPU"
+}

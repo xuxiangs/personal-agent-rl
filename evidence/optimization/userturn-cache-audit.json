@@ -1,0 +1,10 @@
+{
+  "data": "data/cached/qwen35-userturn-v1",
+  "seed": 42,
+  "batch_size": 2,
+  "random_padding_tokens": 5169306,
+  "bucket128_padding_tokens": 160304,
+  "binary_bytes": 148771140,
+  "original_jsonl_bytes": 594352489,
+  "scope": "same samples, deterministic batch ordering; GPU timing pending"
+}

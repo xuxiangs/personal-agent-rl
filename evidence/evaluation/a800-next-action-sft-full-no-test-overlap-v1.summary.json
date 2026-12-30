@@ -1,0 +1,58 @@
+{
+  "policy_version": "f96c7e93166e387614437728473e99e901fcdbda5791fff6418cb8b40b0868f7",
+  "model": "router-sft-f96c7e93166e",
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 512
+  },
+  "concurrency": 16,
+  "wall_seconds": 341.2848661899916,
+  "scope": "teacher-forced next assistant turn on published held-out conversations; no tool execution",
+  "summary": {
+    "Salesforce/APIGen-MT-5k": {
+      "turns": 3415,
+      "errors": 9,
+      "decision_accuracy": 0.9436288901937757,
+      "tool_turns": 1498,
+      "tool_decision_recall": 0.9465954606141522,
+      "tool_name_accuracy": 0.9065420560747663,
+      "tool_exact_accuracy": 0.8865153538050734,
+      "text_turns": 1908,
+      "text_decision_recall": 0.9412997903563941,
+      "malformed_rate": 0.0005871990604815032,
+      "length_finish_rate": 0.0017615971814445098,
+      "mean_completion_tokens": 88.52730475631239
+    },
+    "Team-ACE/ToolACE": {
+      "turns": 1283,
+      "errors": 0,
+      "decision_accuracy": 0.9641465315666407,
+      "tool_turns": 964,
+      "tool_decision_recall": 0.9823651452282157,
+      "tool_name_accuracy": 0.9149377593360996,
+      "tool_exact_accuracy": 0.7188796680497925,
+      "text_turns": 319,
+      "text_decision_recall": 0.9090909090909091,
+      "malformed_rate": 0.005455962587685113,
+      "length_finish_rate": 0.009353078721745909,
+      "mean_completion_tokens": 111.40763834762276
+    },
+    "all": {
+      "turns": 4698,
+      "errors": 9,
+      "decision_accuracy": 0.9492429089358072,
+      "tool_turns": 2462,
+      "tool_decision_recall": 0.9606011372867588,
+      "tool_name_accuracy": 0.9098294069861901,
+      "tool_exact_accuracy": 0.8208773354995939,
+      "text_turns": 2227,
+      "text_decision_recall": 0.9366861248316121,
+      "malformed_rate": 0.0019193857965451055,
+      "length_finish_rate": 0.003838771593090211,
+      "mean_completion_tokens": 94.78780123693751
+    }
+  },
+  "data": "data/processed/public-sft-v2/validation.jsonl",
+  "conversations": 1488
+}

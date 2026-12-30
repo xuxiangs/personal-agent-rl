@@ -1,0 +1,24 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check
+        entry: uvx ruff@0.17.4 check --fix
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: ruff format
+        entry: uvx ruff@0.17.4 format
+        language: system
+        types: [python]
+      - id: ty
+        name: ty check
+        entry: uv run --no-sync ty check
+        language: system
+        files: (^src/|^tools/|^pyproject\.toml$|^uv\.lock$)
+        pass_filenames: false
+      - id: verify-docs
+        name: bilingual documents and source-text contract
+        entry: uv run --no-sync python tools/verify_docs.py
+        language: system
+        pass_filenames: false

@@ -1,0 +1,42 @@
+{
+  "baseline": "data\\tokenized\\qwen35-sft-v1",
+  "optimized": "data\\tokenized\\qwen35-userturn-v1",
+  "splits": {
+    "train": {
+      "baseline": {
+        "windows": 9327,
+        "assistant_targets": 9327,
+        "input_tokens": 47953274,
+        "supervised_tokens": 834272,
+        "jsonl_bytes": 547288155
+      },
+      "optimized": {
+        "windows": 5336,
+        "assistant_targets": 9327,
+        "input_tokens": 27315268,
+        "supervised_tokens": 834272,
+        "jsonl_bytes": 312530833
+      },
+      "exact_target_and_context_match": true,
+      "input_token_reduction": 0.4303774128123139
+    },
+    "validation": {
+      "baseline": {
+        "windows": 832,
+        "assistant_targets": 832,
+        "input_tokens": 4118375,
+        "supervised_tokens": 77945,
+        "jsonl_bytes": 47064334
+      },
+      "optimized": {
+        "windows": 496,
+        "assistant_targets": 832,
+        "input_tokens": 2438960,
+        "supervised_tokens": 77945,
+        "jsonl_bytes": 27947768
+      },
+      "exact_target_and_context_match": true,
+      "input_token_reduction": 0.4077858378608068
+    }
+  }
+}

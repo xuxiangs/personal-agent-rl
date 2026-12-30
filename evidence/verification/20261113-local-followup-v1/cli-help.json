@@ -1,0 +1,149 @@
+[
+  {
+    "command": "pa-rl-audit-sft-windows",
+    "entry_point": "pa_rl.training.audit:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.469
+  },
+  {
+    "command": "pa-rl-benchmark-inference",
+    "entry_point": "pa_rl.runtime.inference_bench:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.719
+  },
+  {
+    "command": "pa-rl-cache-sft",
+    "entry_point": "pa_rl.training.token_cache:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.594
+  },
+  {
+    "command": "pa-rl-check-logprob-alignment",
+    "entry_point": "pa_rl.training.logprob_alignment:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.765
+  },
+  {
+    "command": "pa-rl-check-resources",
+    "entry_point": "pa_rl.runtime.resources:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.547
+  },
+  {
+    "command": "pa-rl-check-sft-host",
+    "entry_point": "pa_rl.training.host:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.719
+  },
+  {
+    "command": "pa-rl-check-template",
+    "entry_point": "pa_rl.harness.template_check:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.562
+  },
+  {
+    "command": "pa-rl-collect-rollouts",
+    "entry_point": "pa_rl.rl.collect:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.766
+  },
+  {
+    "command": "pa-rl-eval-next-action",
+    "entry_point": "pa_rl.eval.next_action:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.859
+  },
+  {
+    "command": "pa-rl-export-sft",
+    "entry_point": "pa_rl.training.export:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.578
+  },
+  {
+    "command": "pa-rl-make-data",
+    "entry_point": "pa_rl.data.build:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.563
+  },
+  {
+    "command": "pa-rl-mcp-server",
+    "entry_point": "pa_rl.env.mcp_server:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.453
+  },
+  {
+    "command": "pa-rl-prepare-sft",
+    "entry_point": "pa_rl.data.sft:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.469
+  },
+  {
+    "command": "pa-rl-profile-public-data",
+    "entry_point": "pa_rl.data.public_inventory:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.453
+  },
+  {
+    "command": "pa-rl-routing-curve",
+    "entry_point": "pa_rl.eval.routing_curve:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.359
+  },
+  {
+    "command": "pa-rl-run-async",
+    "entry_point": "pa_rl.runtime.async_runner:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.625
+  },
+  {
+    "command": "pa-rl-serve-vllm",
+    "entry_point": "pa_rl.runtime.vllm_server:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.532
+  },
+  {
+    "command": "pa-rl-tokenize-sft",
+    "entry_point": "pa_rl.training.sft_data:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 11.515
+  },
+  {
+    "command": "pa-rl-train-sft",
+    "entry_point": "pa_rl.training.sft:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.531
+  },
+  {
+    "command": "pa-rl-validate-sft-cpu",
+    "entry_point": "pa_rl.training.acceptance:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.594
+  },
+  {
+    "command": "pa-rl-validate-sft-distributed",
+    "entry_point": "pa_rl.training.distributed_acceptance:main",
+    "returncode": 0,
+    "has_usage": true,
+    "seconds": 0.531
+  }
+]

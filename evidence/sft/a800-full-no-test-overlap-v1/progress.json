@@ -1,0 +1,21 @@
+{
+  "observed_at_utc": "2026-11-13T18:21:23.433395+00:00",
+  "phase": "training",
+  "training_process_id": 60424,
+  "completed_updates": 41,
+  "max_steps": 1748,
+  "finite_numeric_metrics": true,
+  "sequential_steps": true,
+  "all_gradients_nonzero": true,
+  "all_target_token_counts_positive": true,
+  "latest_metric": {
+    "step": 41,
+    "epoch": 0,
+    "train_ce": 0.3706350314274807,
+    "target_tokens": 2333,
+    "grad_norm": 0.8684952855110168,
+    "next_learning_rate": 8.076923076923078e-05
+  },
+  "gpu_samples": "# gpu    pwr  gtemp  mtemp     sm    mem    enc    dec    jpg    ofa   mclk   pclk     fb   bar1   ccpm \n# Idx      W      C      C      %      %      %      %      %      %    MHz    MHz     MB     MB     MB \n    0    400     63     67    100     57      0      0      0      0   1593   1410  27317  27318      0 \n    0    340     64     67    100     55      0      0      0      0   1593   1410  27317  27318      0 \n    0    361     65     68     99     56      0      0      0      0   1593   1410  27317  27318      0 \n    0    355     64     68    100     55      0      0      0      0   1593   1410  27317  27318      0 \n    0    396     65     68    100     58      0      0      0      0   1593   1395  27317  27318      0 \n",
+  "scope": "Live startup/progress inspection; training completion and final acceptance remain pending"
+}

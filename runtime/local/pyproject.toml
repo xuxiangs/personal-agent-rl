@@ -1,0 +1,19 @@
+[project]
+name = "pa-rl-local-runtime"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pa-rl[llm,template]",
+    "torch==2.11.0",
+    "peft==0.21.2",
+    "accelerate==1.15.0",
+]
+
+[tool.uv.sources]
+pa-rl = { path = "../..", editable = true }
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

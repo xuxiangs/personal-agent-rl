@@ -1,0 +1,49 @@
+{
+  "status": "training_in_progress",
+  "observed_at_utc": "2026-11-13T18:14:59.360030+00:00",
+  "deployed_commit": "6834f79d35b70477afccabcad75f199fe544d474",
+  "remote_run": "/root/autodl-tmp/personal-agent-rl/runs/sft/a800-full-no-test-overlap-v1",
+  "remote_log": "/root/autodl-tmp/personal-agent-rl/results/operations/a800-refresh-20261113-v1/train.log",
+  "process_id": 60424,
+  "initialization": "Pinned original Qwen base, with a new LoRA adapter; no resumed checkpoint",
+  "same_optimization_settings_as_full_baseline": true,
+  "identical_validation_cache_files": {
+    "validation.ids.bin": true,
+    "validation.mask.bin": true,
+    "validation.index.json": true
+  },
+  "training_conversations": 13272,
+  "training_windows": 27967,
+  "max_steps": 1748,
+  "initial_metrics": [
+    {
+      "step": 1,
+      "epoch": 0,
+      "train_ce": 0.2447678187438198,
+      "target_tokens": 2149,
+      "grad_norm": 1.279116153717041,
+      "next_learning_rate": 3.846153846153847e-06
+    },
+    {
+      "step": 2,
+      "epoch": 0,
+      "train_ce": 0.22669545254966086,
+      "target_tokens": 1677,
+      "grad_norm": 1.121139407157898,
+      "next_learning_rate": 5.76923076923077e-06
+    },
+    {
+      "step": 3,
+      "epoch": 0,
+      "train_ce": 0.3519519845507137,
+      "target_tokens": 1445,
+      "grad_norm": 1.801483392715454,
+      "next_learning_rate": 7.692307692307694e-06
+    }
+  ],
+  "gpu": "99 %, 19813 MiB, 81920 MiB, 55",
+  "warnings": [
+    "causal_conv1d is absent; the reference PyTorch implementation is used"
+  ],
+  "scope": "Startup and three real GPU optimizer steps are verified. Completion, final acceptance, and held-out evaluation remain pending."
+}

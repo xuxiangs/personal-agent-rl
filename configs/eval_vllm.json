@@ -1,0 +1,30 @@
+{
+  "router": {
+    "backend": "vllm_tokens",
+    "base_urls": ["http://127.0.0.1:8001/v1"],
+    "model": "router-base-15852e8",
+    "policy_version": "qwen35-base-15852e8",
+    "tokenizer": {"name": "Qwen/Qwen3.5-2B", "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"},
+    "template_kwargs": {"enable_thinking": false},
+    "max_inflight": 8,
+    "max_model_len": 16384,
+    "max_tokens": 1024,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "timeout": 120.0
+  },
+  "worker": {
+    "backend": "chat",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "Qwen/Qwen3.8-27B",
+    "policy_version": "fixed-worker",
+    "max_inflight": 8,
+    "max_tokens": 2048,
+    "temperature": 0.0,
+    "extra_body": {"chat_template_kwargs": {"enable_thinking": false}}
+  },
+  "runtime": {"concurrency": 8, "episode_timeout": 600.0},
+  "pipeline": {"router_max_steps": 10, "worker_max_steps": 10, "evidence_budget": 400, "fault_rate": 0.0},
+  "reward": {"lam": 0.00025, "mu": 0.5, "c": 0.2, "kappa": 1.0},
+  "prices_per_mtok": {"edge_in": 0.0, "edge_out": 0.0, "cloud_in": 0.0, "cloud_out": 0.0}
+}

@@ -1,0 +1,27 @@
+{
+  "imports": [
+    {
+      "artifact": "sft",
+      "local_directory": "runs/imported/a800-no-test-overlap-20261113-v1",
+      "files": 18,
+      "bytes": 90935424,
+      "sha256_verified": true
+    },
+    {
+      "artifact": "grpo",
+      "local_directory": "runs/imported/a800-grpo-retry-complete-20261113-v1",
+      "files": 83,
+      "bytes": 290854466,
+      "sha256_verified": true
+    },
+    {
+      "artifact": "deepseek_evaluation",
+      "local_directory": "runs/imported/a800-deepseek-evaluation-20261113-v1",
+      "files": 21,
+      "bytes": 23952565,
+      "sha256_verified": true
+    }
+  ],
+  "base_weights": "Downloaded separately from pinned public revision",
+  "remote_intermediate_checkpoints": "Not all imported; retain remote disk if exact intermediate resume is needed"
+}

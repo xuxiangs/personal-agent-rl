@@ -1,0 +1,21 @@
+{
+  "steps": 1099,
+  "nonzero_gradient_steps": 1099,
+  "validation_ce_before": 0.23355484044811498,
+  "validation_ce_after": 0.1541633220606155,
+  "changed_adapter_tensors": 372,
+  "frozen_parameters_unchanged": true,
+  "checkpoint_reload_max_abs_diff": 0.0,
+  "input_tokens": 89812070,
+  "supervised_tokens": 2736999,
+  "elapsed_seconds": 14227.668808035989,
+  "train_wall_seconds": 14217.727289106988,
+  "input_tokens_per_second": 6316.907630434728,
+  "supervised_tokens_per_second": 192.5060837323115,
+  "padding_tokens": 563770,
+  "padding_fraction": 0.0062380609685066275,
+  "peak_allocated_bytes": 19125012480,
+  "gpu_training_verified": true,
+  "test_fixture": false,
+  "world_size": 1
+}

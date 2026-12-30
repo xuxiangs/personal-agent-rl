@@ -1,0 +1,58 @@
+{
+  "policy_version": "4b6f6183b178b7ce4cafcb55e6894172e0898a4bdfb9ba45e81c7460b522df81",
+  "model": "router-sft-4b6f6183b178",
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 512
+  },
+  "concurrency": 16,
+  "wall_seconds": 351.15092380100396,
+  "scope": "teacher-forced next assistant turn on published held-out conversations; no tool execution",
+  "summary": {
+    "Salesforce/APIGen-MT-5k": {
+      "turns": 3415,
+      "errors": 9,
+      "decision_accuracy": 0.9380504991192015,
+      "tool_turns": 1498,
+      "tool_decision_recall": 0.9439252336448598,
+      "tool_name_accuracy": 0.9012016021361816,
+      "tool_exact_accuracy": 0.8778371161548731,
+      "text_turns": 1908,
+      "text_decision_recall": 0.9334381551362684,
+      "malformed_rate": 0.0017615971814445098,
+      "length_finish_rate": 0.002348796241926013,
+      "mean_completion_tokens": 90.32618907809747
+    },
+    "Team-ACE/ToolACE": {
+      "turns": 1283,
+      "errors": 0,
+      "decision_accuracy": 0.9672642244738893,
+      "tool_turns": 964,
+      "tool_decision_recall": 0.9802904564315352,
+      "tool_name_accuracy": 0.9128630705394191,
+      "tool_exact_accuracy": 0.7116182572614108,
+      "text_turns": 319,
+      "text_decision_recall": 0.9278996865203761,
+      "malformed_rate": 0.005455962587685113,
+      "length_finish_rate": 0.010132501948558068,
+      "mean_completion_tokens": 112.17614964925954
+    },
+    "all": {
+      "turns": 4698,
+      "errors": 9,
+      "decision_accuracy": 0.946043932608232,
+      "tool_turns": 2462,
+      "tool_decision_recall": 0.9581640942323314,
+      "tool_name_accuracy": 0.9057676685621446,
+      "tool_exact_accuracy": 0.8127538586515028,
+      "text_turns": 2227,
+      "text_decision_recall": 0.9326448136506511,
+      "malformed_rate": 0.0027724461505651524,
+      "length_finish_rate": 0.004478566858605247,
+      "mean_completion_tokens": 96.30475581147367
+    }
+  },
+  "data": "data/processed/public-sft-v2/validation.jsonl",
+  "conversations": 1488
+}

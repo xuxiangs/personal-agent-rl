@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.1,
+  "sources": [
+    {
+      "dataset": "Salesforce/APIGen-MT-5k",
+      "revision": "abc4a517d67c541f85f6470cbd8fd3186b36830e",
+      "manifest": "data/public/apigen-mt-5k/abc4a517d67c541f85f6470cbd8fd3186b36830e/source-manifest.json",
+      "filename": "apigen-mt_5k.json"
+    },
+    {
+      "dataset": "Team-ACE/ToolACE",
+      "revision": "6bda777c88d21e5a204703c1ee45597a8fa4f734",
+      "manifest": "data/public/toolace/6bda777c88d21e5a204703c1ee45597a8fa4f734/source-manifest.json",
+      "filename": "data.json"
+    }
+  ]
+}

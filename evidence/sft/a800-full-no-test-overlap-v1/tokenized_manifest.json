@@ -1,0 +1,102 @@
+{
+  "format": "assistant_target_tokens_v1",
+  "model": {
+    "name": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+  },
+  "sample_mode": "user_turn",
+  "tokenizer_sha256": "17dc36ee4537689be7bdb74523a03fb20835f9e5ab9392c807e09aa6b13cadff",
+  "pad_token_id": 248044,
+  "eos_token_id": 248046,
+  "max_length": 8192,
+  "template_kwargs": {
+    "enable_thinking": false
+  },
+  "mask_mode": "assistant_spans_within_user_turn",
+  "source_manifest_sha256": "454328dcee1f71334b9a1688e69721fefba6b4890cd0a7d36c93392ddc52eb03",
+  "benchmark_overlap_audit": {
+    "report_sha256": "edc252541d72086336e5d6e4d867fee8bb7c01d305aca2504f93a4ca37a3f73b",
+    "benchmark": {
+      "source": "sierra-research/tau2-bench",
+      "revision": "5bfa7e37b36656b37dc6d022156be6563c1007f3",
+      "license": "MIT"
+    },
+    "benchmark_splits": [
+      "test"
+    ],
+    "level": "write_same_target",
+    "candidate_conversations": 119,
+    "excluded_train_conversations": 118
+  },
+  "source_revisions": [
+    {
+      "source": "Salesforce/APIGen-MT-5k",
+      "revision": "abc4a517d67c541f85f6470cbd8fd3186b36830e",
+      "license": "cc-by-nc-4.0",
+      "sha256": "5225b54198c1d4d2ae9ff14ddd98341751677138efe64ded10dcb770276b5841"
+    },
+    {
+      "source": "Team-ACE/ToolACE",
+      "revision": "6bda777c88d21e5a204703c1ee45597a8fa4f734",
+      "license": "apache-2.0",
+      "sha256": "ba12c083fca7e8da48c67ad5b895e495447da7c66e39a2e19742c082e6cb537e"
+    }
+  ],
+  "splits": {
+    "train": {
+      "selected_conversations": 13272,
+      "retained_conversations": 13272,
+      "targets": 27967,
+      "assistant_targets": 43468,
+      "skipped_targets": 825,
+      "sources": {
+        "Team-ACE/ToolACE": 10631,
+        "Salesforce/APIGen-MT-5k": 17336
+      },
+      "sequence_tokens": {
+        "min": 124,
+        "median": 4491,
+        "p95": 7507.399999999994,
+        "max": 8192,
+        "sum": 107631288
+      },
+      "supervised_tokens": {
+        "min": 7,
+        "median": 120,
+        "p95": 346.0,
+        "max": 2049,
+        "sum": 4070803
+      }
+    },
+    "validation": {
+      "selected_conversations": 150,
+      "retained_conversations": 150,
+      "targets": 496,
+      "assistant_targets": 832,
+      "skipped_targets": 30,
+      "sources": {
+        "Team-ACE/ToolACE": 55,
+        "Salesforce/APIGen-MT-5k": 441
+      },
+      "sequence_tokens": {
+        "min": 154,
+        "median": 4797.5,
+        "p95": 7536.5,
+        "max": 8115,
+        "sum": 2438960
+      },
+      "supervised_tokens": {
+        "min": 20,
+        "median": 140.0,
+        "p95": 358.25,
+        "max": 753,
+        "sum": 77945
+      }
+    }
+  },
+  "files": {
+    "train.jsonl": "4e92c55d1ca3c86da155ce5bc6a0638c542030078956a1a31ab6da23af1bf7c1",
+    "validation.jsonl": "ba657164905de89f92b2cca60d0604ca6fbb7e73ffcac2b0d97e8602ebdcd394",
+    "skipped.jsonl": "801bad4cf99022d77ba4a337ff945c8011835c4ef4f194f7dc6c2876dc811c2e"
+  }
+}

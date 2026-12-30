@@ -1,0 +1,167 @@
+{
+  "observed_at_utc": "2026-11-14T05:14:35.131224+00:00",
+  "endpoint": "https://api.deepseek.com",
+  "probes": [
+    {
+      "index": 0,
+      "status": "passed",
+      "content": "OK",
+      "usage": {
+        "completion_tokens": 1,
+        "prompt_tokens": 9,
+        "total_tokens": 10,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 9
+      },
+      "provenance": {
+        "requested_model": "deepseek-flash",
+        "returned_model": "deepseek-flash",
+        "request_id": "256c33ae-3842-46c4-a69c-543f4e1efc8b",
+        "base_url": "https://api.deepseek.com"
+      },
+      "elapsed_seconds": 0.8978885419783182
+    },
+    {
+      "index": 1,
+      "status": "passed",
+      "content": "OK",
+      "usage": {
+        "completion_tokens": 1,
+        "prompt_tokens": 9,
+        "total_tokens": 10,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 9
+      },
+      "provenance": {
+        "requested_model": "deepseek-flash",
+        "returned_model": "deepseek-flash",
+        "request_id": "be218b34-3ddd-4003-a47e-30247805c682",
+        "base_url": "https://api.deepseek.com"
+      },
+      "elapsed_seconds": 0.9220714849943761
+    },
+    {
+      "index": 2,
+      "status": "passed",
+      "content": "OK",
+      "usage": {
+        "completion_tokens": 1,
+        "prompt_tokens": 9,
+        "total_tokens": 10,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 9
+      },
+      "provenance": {
+        "requested_model": "deepseek-flash",
+        "returned_model": "deepseek-flash",
+        "request_id": "1d2331de-0f51-49d4-9b8d-0f9b36caa958",
+        "base_url": "https://api.deepseek.com"
+      },
+      "elapsed_seconds": 0.9497632870043162
+    },
+    {
+      "index": 3,
+      "status": "passed",
+      "content": "{\"assertion\":\"The order was cancelled\",\"met\":false}",
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 44,
+        "total_tokens": 57,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 44
+      },
+      "provenance": {
+        "requested_model": "deepseek-flash",
+        "returned_model": "deepseek-flash",
+        "request_id": "08b45a4e-5339-4b91-820c-f0992b2e1c08",
+        "base_url": "https://api.deepseek.com"
+      },
+      "elapsed_seconds": 0.3604217800020706
+    },
+    {
+      "index": 4,
+      "status": "passed",
+      "content": "{\"assertion\":\"The order was cancelled\",\"met\":true}",
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 42,
+        "total_tokens": 55,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 42
+      },
+      "provenance": {
+        "requested_model": "deepseek-flash",
+        "returned_model": "deepseek-flash",
+        "request_id": "57df4547-cdc9-493d-895b-78c1e040c804",
+        "base_url": "https://api.deepseek.com"
+      },
+      "elapsed_seconds": 0.8960792789875995
+    }
+  ],
+  "models": [
+    "deepseek-flash",
+    "deepseek-v4-pro"
+  ],
+  "spec": {
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "model": "deepseek-flash",
+    "max_tokens": 256,
+    "timeout": 45,
+    "input_usd_per_million": 0.3,
+    "output_usd_per_million": 1.2,
+    "usd_to_cny": 7.3,
+    "billing_multiplier": 2,
+    "max_attempts": 1
+  },
+  "budget": {
+    "spent_cny": 9.356770620000006,
+    "reserved_cny": 9.53325688
+  },
+  "request_options": {
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "scope": "Five short compatibility requests; full official-judge acceptance and matched public evaluation are recorded separately."
+}

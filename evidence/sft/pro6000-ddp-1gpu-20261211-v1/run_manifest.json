@@ -1,0 +1,81 @@
+{
+  "config": {
+    "model": {
+      "name": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+    },
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "sample_mode": "user_turn",
+    "seed": 42,
+    "max_length": 8192,
+    "train_source_limits": {
+      "Salesforce/APIGen-MT-5k": 1000,
+      "Team-ACE/ToolACE": 500
+    },
+    "validation_source_limits": {
+      "Salesforce/APIGen-MT-5k": 100,
+      "Team-ACE/ToolACE": 50
+    },
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "gradient_checkpointing": true,
+    "micro_batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "data_workers": 2,
+    "prefetch_factor": 2,
+    "pin_memory": true,
+    "length_bucket_size": 128,
+    "fused_optimizer": true,
+    "epochs": 1,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.03,
+    "max_grad_norm": 1.0,
+    "eval_samples": 32,
+    "save_steps": 100,
+    "lora": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": ".*language_model\\.layers\\.[0-9]+\\..*\\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|in_proj_a|in_proj_b|out_proj|gate_proj|up_proj|down_proj)"
+    },
+    "expected_world_size": 1
+  },
+  "max_steps": 8,
+  "test_fixture": false,
+  "dataset_manifest_sha256": "fdba3b110397ee86378af83b6917c823608c0c2810829264a221dc986eaad4e7",
+  "dataset_files": {
+    "train.ids.bin": "6e877c6c981297d8ebd5ac753d95165ba7d437034e9ae740595a50abbc1a8a32",
+    "train.mask.bin": "d3f38f5f343511817263359a02c0e2880807301689e354a5ce48e48e4f597658",
+    "train.index.json": "fd8069b2c342f97e6a68760172b766b836d8f5509a869aad3da5abdd191cd829",
+    "validation.ids.bin": "1dba84a6f86eef1d12c95abf7cdec152606a98a4ff50743b5f40eee3dcf448ae",
+    "validation.mask.bin": "565fad02d9d7e4176d1d0df11aa7d6aeeba8a81bb943b3e02837cce575b5627c",
+    "validation.index.json": "6d4bc706ae85efc4483c9f322c774c9a9275ca5491757f4188cc4fc8f92bcca8"
+  },
+  "tokenizer_sha256": "17dc36ee4537689be7bdb74523a03fb20835f9e5ab9392c807e09aa6b13cadff",
+  "dataset_format": "assistant_target_cache_v1",
+  "model": {
+    "name": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+  },
+  "trainable_parameters": 16819200,
+  "total_parameters": 2230060864,
+  "packages": {
+    "torch": "2.14.0",
+    "transformers": "5.20.2",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  },
+  "device": "cuda:0",
+  "world_size": 1,
+  "distributed_backend": null,
+  "global_batch_windows": 16,
+  "zero_loss_tail_windows_per_epoch": 0,
+  "cuda_version": "13.0",
+  "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "benchmark_overlap_audit": "pending",
+  "resumed_from": null
+}

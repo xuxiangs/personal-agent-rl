@@ -1,0 +1,15 @@
+{
+  "rounds": 2,
+  "sft_result": "runs/sft/a800-full-no-test-overlap-v1/result.json",
+  "sft_evaluation": "results/eval/next-action-sft-full-no-test-overlap-v1.summary.json",
+  "sampling_python": "runtime/tau2/.venv/bin/python",
+  "server_python": "runtime/vllm/.venv/bin/python",
+  "learner_python": ".venv/bin/python",
+  "collection_config": "configs/grpo/tau2_retail_pilot_16k_retry.json",
+  "training_config": "configs/grpo/a800_tau2_pilot_16k.json",
+  "serving_config": "configs/inference/a800_grpo_1gpu_16k.json",
+  "export_config": "configs/sft/a800_1gpu_full_no_test_overlap.json",
+  "evaluation_config": "configs/grpo/tau2_retail_validation_16k_retry.json",
+  "max_initial_abs_old_policy_kl": 0.05,
+  "max_initial_clip_fraction": 0.05
+}

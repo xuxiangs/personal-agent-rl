@@ -1,0 +1,1624 @@
+{
+  "collection": {
+    "attempts": 79,
+    "completed": 78,
+    "invalid": 1,
+    "successes": 20,
+    "degenerate_groups": 9,
+    "trainable_episodes": 30,
+    "reward_groups": {
+      "insufficient_valid": 0,
+      "all_success": 2,
+      "all_failure": 7,
+      "flat_other": 0,
+      "mixed": 7
+    },
+    "provider_cost": {
+      "requests": 160,
+      "settled_cny": 1.64109402,
+      "reserved_cny": 0,
+      "returned_models": {
+        "deepseek-flash": 160
+      }
+    },
+    "episodes_sha256": "89abbd1820a07e87c79528a6afe084ce28c81a7e22136f0acf346801bc5f866b",
+    "kind": "rollout",
+    "policy_version": "f96c7e93166e387614437728473e99e901fcdbda5791fff6418cb8b40b0868f7",
+    "source_revision": "5bfa7e37b36656b37dc6d022156be6563c1007f3",
+    "status": "complete",
+    "valid_episodes": 78,
+    "rollouts_sha256": "456e2496f6d160834d23ecc668ca8819c55fb7abded67e57fd1df96ababb8340",
+    "task_success_rate": 0.2564102564102564,
+    "end_to_end_success_rate": 0.25316455696202533,
+    "resampling": {
+      "initial_attempts": 64,
+      "reused_attempts": 64,
+      "extra_by_task": {
+        "59": 2,
+        "19": 2,
+        "98": 1,
+        "103": 2,
+        "76": 2,
+        "3": 2,
+        "110": 2,
+        "105": 2
+      },
+      "new_attempts": 15
+    }
+  },
+  "archive_sha256": "9792d502f2929b65258a3d15a05a399c17a6a327ca197cc7d7a7a9df3779a2cd",
+  "train_by_task": {
+    "110": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write_count": 3,
+      "requires_language": true,
+      "aggregate_hard": true
+    },
+    "59": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write_count": 2,
+      "requires_language": true,
+      "aggregate_hard": true
+    },
+    "1": {
+      "rewards": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "advantage": [
+        -1.7320508075688774,
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      "write_count": 1,
+      "requires_language": false,
+      "aggregate_hard": false
+    },
+    "25": {
+      "rewards": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "advantage": [
+        1.0,
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      "write_count": 0,
+      "requires_language": false,
+      "aggregate_hard": false
+    },
+    "63": {
+      "rewards": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantage": [
+        1.7320508075688774,
+        -0.5773502691896258,
+        -0.5773502691896258,
+        -0.5773502691896258
+      ],
+      "write_count": 1,
+      "requires_language": true,
+      "aggregate_hard": false
+    },
+    "87": {
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "advantage": [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258,
+        -1.7320508075688774
+      ],
+      "write_count": 4,
+      "requires_language": false,
+      "aggregate_hard": false
+    },
+    "76": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write_count": 2,
+      "requires_language": true,
+      "aggregate_hard": true
+    },
+    "6": {
+      "rewards": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "advantage": [
+        -0.5773502691896258,
+        -0.5773502691896258,
+        1.7320508075688774,
+        -0.5773502691896258
+      ],
+      "write_count": 1,
+      "requires_language": false,
+      "aggregate_hard": false
+    },
+    "50": {
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "advantage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write_count": 0,
+      "requires_language": false,
+      "aggregate_hard": false
+    },
+    "22": {
+      "rewards": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantage": [
+        1.7320508075688774,
+        -0.5773502691896258,
+        -0.5773502691896258,
+        -0.5773502691896258
+      ],
+      "write_count": 3,
+      "requires_language": false,
+      "aggregate_hard": false
+    },
+    "98": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        null
+      ],
+      "advantage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        null
+      ],
+      "write_count": 3,
+      "requires_language": false,
+      "aggregate_hard": false
+    },
+    "103": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write_count": 4,
+      "requires_language": true,
+      "aggregate_hard": true
+    },
+    "19": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "advantage": [
+        -0.44721359549995787,
+        -0.44721359549995787,
+        -0.44721359549995787,
+        -0.44721359549995787,
+        -0.44721359549995787,
+        2.2360679774997894
+      ],
+      "write_count": 1,
+      "requires_language": true,
+      "aggregate_hard": false
+    },
+    "73": {
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "advantage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write_count": 1,
+      "requires_language": false,
+      "aggregate_hard": false
+    },
+    "3": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write_count": 1,
+      "requires_language": true,
+      "aggregate_hard": false
+    },
+    "105": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "write_count": 1,
+      "requires_language": true,
+      "aggregate_hard": false
+    }
+  },
+  "hard_tasks": {
+    "attempts": 24,
+    "scored": 19,
+    "db_fail": 19,
+    "nl_pass_with_db_fail": 11,
+    "terminations": {
+      "agent_context_limit": 4,
+      "user_stop": 19,
+      "agent_error": 1
+    },
+    "mismatched_arguments": {
+      "order_id": 8,
+      "omitted": 8,
+      "reason": 6,
+      "address2": 4,
+      "country": 1,
+      "new_item_ids": 2,
+      "address1": 1,
+      "city": 1,
+      "state": 1,
+      "zip": 1
+    }
+  },
+  "failure_audit": [
+    {
+      "task": "110",
+      "seed": 106,
+      "termination": "agent_context_limit",
+      "db": null,
+      "nl": [],
+      "recorded_messages": false,
+      "unmatched_reference": null,
+      "extra_writes": null
+    },
+    {
+      "task": "110",
+      "seed": 107,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true,
+        true,
+        false
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "modify_pending_order_address",
+          [
+            "order_id"
+          ]
+        ],
+        [
+          "modify_pending_order_items",
+          [
+            "omitted"
+          ]
+        ]
+      ],
+      "extra_writes": 1
+    },
+    {
+      "task": "110",
+      "seed": 108,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true,
+        true,
+        false
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "modify_pending_order_address",
+          [
+            "order_id"
+          ]
+        ],
+        [
+          "modify_pending_order_items",
+          [
+            "omitted"
+          ]
+        ]
+      ],
+      "extra_writes": 3
+    },
+    {
+      "task": "110",
+      "seed": 109,
+      "termination": "agent_context_limit",
+      "db": null,
+      "nl": [],
+      "recorded_messages": false,
+      "unmatched_reference": null,
+      "extra_writes": null
+    },
+    {
+      "task": "110",
+      "seed": 110,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true,
+        true,
+        false
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "modify_pending_order_items",
+          [
+            "omitted"
+          ]
+        ]
+      ],
+      "extra_writes": 2
+    },
+    {
+      "task": "110",
+      "seed": 111,
+      "termination": "agent_context_limit",
+      "db": null,
+      "nl": [],
+      "recorded_messages": false,
+      "unmatched_reference": null,
+      "extra_writes": null
+    },
+    {
+      "task": "59",
+      "seed": 106,
+      "termination": "agent_error",
+      "db": null,
+      "nl": [],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "order_id"
+          ]
+        ],
+        [
+          "modify_pending_order_address",
+          [
+            "address2",
+            "order_id"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "59",
+      "seed": 107,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        false,
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "order_id"
+          ]
+        ],
+        [
+          "modify_pending_order_address",
+          [
+            "order_id"
+          ]
+        ]
+      ],
+      "extra_writes": 1
+    },
+    {
+      "task": "59",
+      "seed": 108,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        false,
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "order_id"
+          ]
+        ],
+        [
+          "modify_pending_order_address",
+          [
+            "order_id"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "59",
+      "seed": 109,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true,
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "reason"
+          ]
+        ],
+        [
+          "modify_pending_order_address",
+          [
+            "address2",
+            "country"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "59",
+      "seed": 110,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true,
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "modify_pending_order_address",
+          [
+            "address2"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "59",
+      "seed": 111,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        false,
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "order_id",
+            "reason"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "76",
+      "seed": 106,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "reason"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "76",
+      "seed": 107,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "omitted"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "76",
+      "seed": 108,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "reason"
+          ]
+        ]
+      ],
+      "extra_writes": 3
+    },
+    {
+      "task": "76",
+      "seed": 109,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        false
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "reason"
+          ]
+        ]
+      ],
+      "extra_writes": 1
+    },
+    {
+      "task": "76",
+      "seed": 110,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        false
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "omitted"
+          ]
+        ]
+      ],
+      "extra_writes": 3
+    },
+    {
+      "task": "76",
+      "seed": 111,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "cancel_pending_order",
+          [
+            "reason"
+          ]
+        ]
+      ],
+      "extra_writes": 1
+    },
+    {
+      "task": "103",
+      "seed": 106,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "modify_pending_order_address",
+          [
+            "address2"
+          ]
+        ],
+        [
+          "modify_pending_order_items",
+          [
+            "omitted"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "103",
+      "seed": 107,
+      "termination": "agent_context_limit",
+      "db": null,
+      "nl": [],
+      "recorded_messages": false,
+      "unmatched_reference": null,
+      "extra_writes": null
+    },
+    {
+      "task": "103",
+      "seed": 108,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "modify_pending_order_items",
+          [
+            "new_item_ids"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "103",
+      "seed": 109,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "modify_pending_order_address",
+          [
+            "address1",
+            "address2",
+            "city",
+            "state",
+            "zip"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "103",
+      "seed": 110,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "modify_pending_order_address",
+          [
+            "omitted"
+          ]
+        ],
+        [
+          "modify_pending_order_items",
+          [
+            "new_item_ids"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    },
+    {
+      "task": "103",
+      "seed": 111,
+      "termination": "user_stop",
+      "db": 0.0,
+      "nl": [
+        true
+      ],
+      "recorded_messages": true,
+      "unmatched_reference": [
+        [
+          "modify_pending_order_address",
+          [
+            "order_id"
+          ]
+        ],
+        [
+          "modify_pending_order_items",
+          [
+            "omitted"
+          ]
+        ]
+      ],
+      "extra_writes": 0
+    }
+  ],
+  "opening": {
+    "sample": {
+      "both_origins": 75,
+      "pairs": 150,
+      "distinct_history_by_seed": 124,
+      "pairs_by_source": {
+        "sft": {
+          "histories": 75,
+          "changes": {
+            "first": 6,
+            "route": 0,
+            "calls": 0,
+            "ids": 18
+          },
+          "regenerated_historical_exact": 63,
+          "fixed_policy_vary_prompt": {
+            "first": 24,
+            "route": 0,
+            "calls": 0,
+            "ids": 47
+          }
+        },
+        "grpo": {
+          "histories": 75,
+          "changes": {
+            "first": 6,
+            "route": 0,
+            "calls": 0,
+            "ids": 24
+          },
+          "regenerated_historical_exact": 65,
+          "fixed_policy_vary_prompt": {
+            "first": 24,
+            "route": 0,
+            "calls": 0,
+            "ids": 47
+          }
+        }
+      },
+      "changed": {
+        "first": 12,
+        "route": 0,
+        "calls": 0,
+        "ids": 42
+      },
+      "same_tool_route_different_calls": 0
+    },
+    "greedy": {
+      "both_origins": 75,
+      "pairs": 150,
+      "distinct_history_by_seed": 124,
+      "pairs_by_source": {
+        "sft": {
+          "histories": 75,
+          "changes": {
+            "first": 18,
+            "route": 0,
+            "calls": 0,
+            "ids": 37
+          },
+          "regenerated_historical_exact": 6,
+          "fixed_policy_vary_prompt": {
+            "first": 12,
+            "route": 0,
+            "calls": 0,
+            "ids": 37
+          }
+        },
+        "grpo": {
+          "histories": 75,
+          "changes": {
+            "first": 15,
+            "route": 0,
+            "calls": 0,
+            "ids": 33
+          },
+          "regenerated_historical_exact": 5,
+          "fixed_policy_vary_prompt": {
+            "first": 9,
+            "route": 0,
+            "calls": 0,
+            "ids": 34
+          }
+        }
+      },
+      "changed": {
+        "first": 33,
+        "route": 0,
+        "calls": 0,
+        "ids": 70
+      },
+      "same_tool_route_different_calls": 0
+    }
+  },
+  "before_write": {
+    "sample": {
+      "both_origins": 55,
+      "pairs": 125,
+      "distinct_history_by_seed": 125,
+      "pairs_by_source": {
+        "sft": {
+          "histories": 63,
+          "changes": {
+            "first": 1,
+            "route": 2,
+            "calls": 2,
+            "ids": 2
+          },
+          "regenerated_historical_exact": 63
+        },
+        "grpo": {
+          "histories": 62,
+          "changes": {
+            "first": 1,
+            "route": 2,
+            "calls": 2,
+            "ids": 2
+          },
+          "regenerated_historical_exact": 59
+        }
+      },
+      "changed": {
+        "first": 2,
+        "route": 4,
+        "calls": 4,
+        "ids": 4
+      },
+      "same_tool_route_different_calls": 0
+    },
+    "greedy": {
+      "both_origins": 55,
+      "pairs": 125,
+      "distinct_history_by_seed": 125,
+      "pairs_by_source": {
+        "sft": {
+          "histories": 63,
+          "changes": {
+            "first": 0,
+            "route": 0,
+            "calls": 0,
+            "ids": 5
+          },
+          "regenerated_historical_exact": 43
+        },
+        "grpo": {
+          "histories": 62,
+          "changes": {
+            "first": 1,
+            "route": 2,
+            "calls": 2,
+            "ids": 4
+          },
+          "regenerated_historical_exact": 45
+        }
+      },
+      "changed": {
+        "first": 1,
+        "route": 2,
+        "calls": 2,
+        "ids": 9
+      },
+      "same_tool_route_different_calls": 0
+    }
+  },
+  "updates": {
+    "new-full": {
+      "archive_sha256": "38e9444bd5e213a4469246d5e3010066180532c42ad4d48cca615cadb043e9b0",
+      "adapter_sha256": "84788b414082551f10a8807807de73cb337831f22da7f836906721e28282f751",
+      "optimizer_sha256": "1fc20020b53d45d5521fecfd24ae48ef819c3a03253b73fe37d60af64fadabb9",
+      "rollouts_sha256": "456e2496f6d160834d23ecc668ca8819c55fb7abded67e57fd1df96ababb8340",
+      "sampling": {
+        "policy_version": "f96c7e93166e387614437728473e99e901fcdbda5791fff6418cb8b40b0868f7",
+        "served_model_name": "router-sft-f96c7e93166e",
+        "adapter_sha256": "c55b2e6e39d3910997425ce94f569e05bc186412750b3f15524ae4d1fe36979c"
+      },
+      "config": {
+        "objective": "grpo",
+        "cover_all_turns": true,
+        "seed": 42,
+        "clip_low": 0.2,
+        "clip_high": 0.28,
+        "kl_beta": 0.01,
+        "length_bucket_size": 128,
+        "fused_optimizer": true,
+        "expected_world_size": 1,
+        "test_fixture": false,
+        "max_updates": 8,
+        "model": {
+          "name": "Qwen/Qwen3.5-2B",
+          "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+        },
+        "max_length": 16384,
+        "device": "cuda",
+        "dtype": "bfloat16",
+        "attention_implementation": "sdpa",
+        "gradient_checkpointing": true,
+        "micro_batch_size": 1,
+        "gradient_accumulation_steps": 8,
+        "epochs": 1,
+        "learning_rate": 2e-06,
+        "weight_decay": 0.0,
+        "warmup_ratio": 0,
+        "max_grad_norm": 1.0,
+        "lora": {
+          "r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0,
+          "target_modules": ".*language_model\\.layers\\.[0-9]+\\..*\\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|in_proj_a|in_proj_b|out_proj|gate_proj|up_proj|down_proj)"
+        }
+      },
+      "result": {
+        "steps": 8,
+        "coverage": {
+          "tasks": 7,
+          "tasks_touched": 7,
+          "unique_turns_by_task": {
+            "1": 69,
+            "25": 59,
+            "87": 78,
+            "63": 83,
+            "6": 65,
+            "22": 68,
+            "19": 123
+          },
+          "episodes_with_targets": 30,
+          "episodes_touched": 30,
+          "episodes_fully_used": 30,
+          "candidate_turns": 545,
+          "turn_visits": 545,
+          "unique_turns": 545,
+          "candidate_action_tokens": 54134,
+          "unique_action_tokens": 54134,
+          "action_token_visits": 54134
+        },
+        "nonzero_gradient_steps": 8,
+        "skipped_empty_groups": 0,
+        "action_tokens": 54134,
+        "changed_adapter_tensors": 372,
+        "frozen_parameters_unchanged": true,
+        "adapter_reload_max_abs_diff": 0.0,
+        "first_update": {
+          "step": 1,
+          "epoch": 0,
+          "loss": 0.06120280388359093,
+          "action_tokens": 7206,
+          "microbatches": 69,
+          "grad_norm": 0.32775723934173584,
+          "old_policy_kl": 0.0006901052083583343,
+          "mean_ratio": 0.9996550329982854,
+          "clip_fraction": 0.0002775464890369137,
+          "entropy": 0.3801316397547383,
+          "next_learning_rate": 1.75e-06
+        },
+        "last_update": {
+          "step": 8,
+          "epoch": 0,
+          "loss": 0.12233210016191196,
+          "action_tokens": 7865,
+          "microbatches": 68,
+          "grad_norm": 0.3892063796520233,
+          "old_policy_kl": 0.00026754105221400064,
+          "mean_ratio": 1.0001163982238575,
+          "clip_fraction": 0.00012714558169103624,
+          "entropy": 0.454785278100267,
+          "next_learning_rate": 0.0
+        },
+        "sampling_policy_version": "f96c7e93166e387614437728473e99e901fcdbda5791fff6418cb8b40b0868f7",
+        "elapsed_seconds": 369.0921124788001,
+        "gpu_training_verified": true,
+        "test_fixture": false,
+        "world_size": 1
+      }
+    },
+    "new-imitate": {
+      "archive_sha256": "eae8bb311787a0ce5f3435221eacd0a7407277d3273491ada86bbbc4d06ba681",
+      "adapter_sha256": "63bd6f4f8ef4eca6379f66cd8cd112ad24ef70ee692ad05c50339d2b595b44b5",
+      "optimizer_sha256": "16f8b64bd83113afe48d2af6b177c421b1c6e9de9022934550db22a47da4260b",
+      "rollouts_sha256": "456e2496f6d160834d23ecc668ca8819c55fb7abded67e57fd1df96ababb8340",
+      "sampling": {
+        "policy_version": "f96c7e93166e387614437728473e99e901fcdbda5791fff6418cb8b40b0868f7",
+        "served_model_name": "router-sft-f96c7e93166e",
+        "adapter_sha256": "c55b2e6e39d3910997425ce94f569e05bc186412750b3f15524ae4d1fe36979c"
+      },
+      "config": {
+        "objective": "success_sft",
+        "cover_all_turns": true,
+        "seed": 42,
+        "clip_low": 0.2,
+        "clip_high": 0.28,
+        "kl_beta": 0.0,
+        "length_bucket_size": 128,
+        "fused_optimizer": true,
+        "expected_world_size": 1,
+        "test_fixture": false,
+        "max_updates": 8,
+        "model": {
+          "name": "Qwen/Qwen3.5-2B",
+          "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+        },
+        "max_length": 16384,
+        "device": "cuda",
+        "dtype": "bfloat16",
+        "attention_implementation": "sdpa",
+        "gradient_checkpointing": true,
+        "micro_batch_size": 1,
+        "gradient_accumulation_steps": 8,
+        "epochs": 1,
+        "learning_rate": 2e-06,
+        "weight_decay": 0.0,
+        "warmup_ratio": 0,
+        "max_grad_norm": 1.0,
+        "lora": {
+          "r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0,
+          "target_modules": ".*language_model\\.layers\\.[0-9]+\\..*\\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|in_proj_a|in_proj_b|out_proj|gate_proj|up_proj|down_proj)"
+        }
+      },
+      "result": {
+        "steps": 8,
+        "coverage": {
+          "tasks": 7,
+          "tasks_touched": 7,
+          "unique_turns_by_task": {
+            "1": 52,
+            "25": 29,
+            "87": 49,
+            "63": 18,
+            "6": 13,
+            "22": 17,
+            "19": 18
+          },
+          "episodes_with_targets": 12,
+          "episodes_touched": 12,
+          "episodes_fully_used": 12,
+          "candidate_turns": 196,
+          "turn_visits": 196,
+          "unique_turns": 196,
+          "candidate_action_tokens": 19412,
+          "unique_action_tokens": 19412,
+          "action_token_visits": 19412
+        },
+        "nonzero_gradient_steps": 8,
+        "skipped_empty_groups": 0,
+        "action_tokens": 19412,
+        "changed_adapter_tensors": 372,
+        "frozen_parameters_unchanged": true,
+        "adapter_reload_max_abs_diff": 0.0,
+        "first_update": {
+          "step": 1,
+          "epoch": 0,
+          "loss": 0.17729664586888033,
+          "action_tokens": 2326,
+          "microbatches": 25,
+          "grad_norm": 0.42684948444366455,
+          "old_policy_kl": -0.00031263518185752515,
+          "mean_ratio": 1.0004843287906664,
+          "clip_fraction": 0.0004299226139294927,
+          "entropy": 0.21354199267694804,
+          "next_learning_rate": 1.75e-06
+        },
+        "last_update": {
+          "step": 8,
+          "epoch": 0,
+          "loss": 0.3111079712794801,
+          "action_tokens": 2772,
+          "microbatches": 24,
+          "grad_norm": 0.529424786567688,
+          "old_policy_kl": 0.0001562006339017728,
+          "mean_ratio": 1.000168990951252,
+          "clip_fraction": 0.00036075036075036075,
+          "entropy": 0.2975712198627008,
+          "next_learning_rate": 0.0
+        },
+        "sampling_policy_version": "f96c7e93166e387614437728473e99e901fcdbda5791fff6418cb8b40b0868f7",
+        "elapsed_seconds": 125.01444697193801,
+        "gpu_training_verified": true,
+        "test_fixture": false,
+        "world_size": 1
+      }
+    }
+  },
+  "validation_replay": {
+    "scope": "Teacher forcing on historical SFT successes only, using the same 41 sampled write turns and 28 final turns across five adapters. No new interactive validation, correctness labels or inference-time repairs.",
+    "models": {
+      "sft": {
+        "sha256": "c8da887735b4d476cf28b3fc4e2aca018f4ff52c3d18d4fac57a75f827924944",
+        "write": {
+          "turns": 41,
+          "tokens": 3466,
+          "hits": 3461,
+          "nll_per_token": 0.004877808648435666
+        },
+        "end": {
+          "turns": 28,
+          "tokens": 3144,
+          "hits": 2788,
+          "nll_per_token": 0.3336183079933089
+        }
+      },
+      "full": {
+        "sha256": "2984912fd1bc56a28b8f8aad2875a16a9246aafa6f476efbeecd485d2913d6f0",
+        "write": {
+          "turns": 41,
+          "tokens": 3466,
+          "hits": 3461,
+          "nll_per_token": 0.004952262250026199
+        },
+        "end": {
+          "turns": 28,
+          "tokens": 3144,
+          "hits": 2788,
+          "nll_per_token": 0.3331262216009863
+        }
+      },
+      "imitate": {
+        "sha256": "aa7110fffedfaf16e6b9678b0e5b98215067f59d8a685fe930fad9d986aacbea",
+        "write": {
+          "turns": 41,
+          "tokens": 3466,
+          "hits": 3461,
+          "nll_per_token": 0.004857263563144941
+        },
+        "end": {
+          "turns": 28,
+          "tokens": 3144,
+          "hits": 2786,
+          "nll_per_token": 0.3338402917670233
+        }
+      },
+      "new-full": {
+        "sha256": "a662b66d9af681c0d03dd50d36fda5342f585af7aa28f114062276620c6a32ac",
+        "write": {
+          "turns": 41,
+          "tokens": 3466,
+          "hits": 3461,
+          "nll_per_token": 0.004855589610774369
+        },
+        "end": {
+          "turns": 28,
+          "tokens": 3144,
+          "hits": 2784,
+          "nll_per_token": 0.3339161243450854
+        }
+      },
+      "new-imitate": {
+        "sha256": "0e5638f4df83716becaa4f573cfbd81848516c855a5d48395d010a45206a106a",
+        "write": {
+          "turns": 41,
+          "tokens": 3466,
+          "hits": 3461,
+          "nll_per_token": 0.004992162438638323
+        },
+        "end": {
+          "turns": 28,
+          "tokens": 3144,
+          "hits": 2786,
+          "nll_per_token": 0.3342143755226038
+        }
+      }
+    }
+  },
+  "interventions": {
+    "scope": "Training-only diagnostic. Re-execute archived calls against fresh pinned Retail states. Match same-name writes greedily by minimum mismatched field count in reference order. Substitute an individual field across matched writes, then all parameters, append omitted writes and finally remove extra writes. Compare both DB hashes only. No live model, no new language grade and no intervention examples used for training.",
+    "records": [
+      {
+        "task": "110",
+        "seed": 107,
+        "baseline_db": false,
+        "baseline_tool_errors": 1,
+        "field_only": {
+          "order_id": false
+        },
+        "all_matched_arguments": false,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": false
+      },
+      {
+        "task": "110",
+        "seed": 108,
+        "baseline_db": false,
+        "baseline_tool_errors": 1,
+        "field_only": {
+          "order_id": false
+        },
+        "all_matched_arguments": false,
+        "also_append_missing": false,
+        "also_remove_extra": true,
+        "language_original": false
+      },
+      {
+        "task": "59",
+        "seed": 107,
+        "baseline_db": false,
+        "baseline_tool_errors": 1,
+        "field_only": {
+          "order_id": true
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": false
+      },
+      {
+        "task": "59",
+        "seed": 108,
+        "baseline_db": false,
+        "baseline_tool_errors": 2,
+        "field_only": {
+          "order_id": true
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": false
+      },
+      {
+        "task": "59",
+        "seed": 109,
+        "baseline_db": false,
+        "baseline_tool_errors": 1,
+        "field_only": {
+          "address2": false,
+          "country": false,
+          "reason": false
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "76",
+        "seed": 106,
+        "baseline_db": false,
+        "baseline_tool_errors": 0,
+        "field_only": {
+          "reason": true
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "76",
+        "seed": 108,
+        "baseline_db": false,
+        "baseline_tool_errors": 3,
+        "field_only": {
+          "reason": true
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "76",
+        "seed": 109,
+        "baseline_db": false,
+        "baseline_tool_errors": 1,
+        "field_only": {
+          "reason": true
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": false
+      },
+      {
+        "task": "76",
+        "seed": 107,
+        "baseline_db": false,
+        "baseline_tool_errors": 0,
+        "field_only": {},
+        "all_matched_arguments": false,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "103",
+        "seed": 106,
+        "baseline_db": false,
+        "baseline_tool_errors": 0,
+        "field_only": {
+          "address2": false
+        },
+        "all_matched_arguments": false,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "103",
+        "seed": 108,
+        "baseline_db": false,
+        "baseline_tool_errors": 0,
+        "field_only": {
+          "new_item_ids": true
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "103",
+        "seed": 109,
+        "baseline_db": false,
+        "baseline_tool_errors": 0,
+        "field_only": {
+          "address1": false,
+          "address2": false,
+          "city": false,
+          "state": false,
+          "zip": false
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "59",
+        "seed": 110,
+        "baseline_db": false,
+        "baseline_tool_errors": 0,
+        "field_only": {
+          "address2": true
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "103",
+        "seed": 110,
+        "baseline_db": false,
+        "baseline_tool_errors": 0,
+        "field_only": {
+          "new_item_ids": false
+        },
+        "all_matched_arguments": false,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "76",
+        "seed": 110,
+        "baseline_db": false,
+        "baseline_tool_errors": 3,
+        "field_only": {},
+        "all_matched_arguments": false,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": false
+      },
+      {
+        "task": "110",
+        "seed": 110,
+        "baseline_db": false,
+        "baseline_tool_errors": 2,
+        "field_only": {},
+        "all_matched_arguments": false,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": false
+      },
+      {
+        "task": "103",
+        "seed": 111,
+        "baseline_db": false,
+        "baseline_tool_errors": 1,
+        "field_only": {
+          "order_id": false
+        },
+        "all_matched_arguments": false,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      },
+      {
+        "task": "59",
+        "seed": 111,
+        "baseline_db": false,
+        "baseline_tool_errors": 0,
+        "field_only": {
+          "order_id": false,
+          "reason": false
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": false
+      },
+      {
+        "task": "76",
+        "seed": 111,
+        "baseline_db": false,
+        "baseline_tool_errors": 1,
+        "field_only": {
+          "reason": true
+        },
+        "all_matched_arguments": true,
+        "also_append_missing": true,
+        "also_remove_extra": true,
+        "language_original": true
+      }
+    ],
+    "total": {
+      "baseline_db": 0,
+      "all_matched_arguments": 11,
+      "also_append_missing": 18,
+      "also_remove_extra": 19
+    },
+    "single_fields": {
+      "order_id": 2,
+      "reason": 4,
+      "new_item_ids": 1,
+      "address2": 1
+    }
+  },
+  "fixed_context_probes": {
+    "cross_sha256": "084124887458dfebd8d8f808837fd339881df639363c4263956ea4a1de1915cc",
+    "writes_sha256": "d4e5e85f20e30d389b18f73d3dd1639c1085456d0e9f08f347c9dea3a9399fd2",
+    "note": "Re-decode recorded prompt IDs for both frozen adapters with identical seeds, 512 response limit, top-p 1 and temperature 1 or 0. Opening prompts from both source arms can coincide. The first write histories are selected by attempted writes of either reference policy. Compare canonical calls and responses without scoring correctness."
+  },
+  "training_budget": {
+    "additional": {
+      "requests": 160,
+      "settled_cny": 1.64109402,
+      "reserved_cny": 0,
+      "returned_models": {
+        "deepseek-flash": 160
+      }
+    },
+    "spent_cny": 29.03758668,
+    "unresolved_cny": 0.03041472,
+    "total_with_reservations": 29.0680014,
+    "cap": 30,
+    "ledger_sha256": "c2bd22c5ae75fa109cb1e320f07175cc6f77260e3de44221ae7751fffdf9d844"
+  },
+  "safety": {
+    "official_test_rerun": false,
+    "training_reused_validated_initial_episodes": 64,
+    "eligible_extra": 14,
+    "extra_invalid": 1,
+    "extra_invalid_reason": "Simulator or judge response did not finish normally",
+    "success_control_scope": "Only successes from mixed training groups. The SFT initial adapter and the eight-update limit are shared. Token budgets and minibatch order differ."
+  }
+}

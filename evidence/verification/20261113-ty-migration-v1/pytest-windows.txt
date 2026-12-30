@@ -1,0 +1,73 @@
+........................................................................ [ 26%]
+........................................................................ [ 53%]
+........................................................................ [ 80%]
+......................................................                   [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.11.13-final-0 _______________
+
+Name                                           Stmts   Miss Branch BrPart  Cover
+--------------------------------------------------------------------------------
+src\pa_rl\__init__.py                              1      0      0      0   100%
+src\pa_rl\agents\__init__.py                       0      0      0      0   100%
+src\pa_rl\agents\router.py                        36      1      2      1    95%
+src\pa_rl\agents\worker.py                        29      1      4      1    94%
+src\pa_rl\config.py                               32      2     10      1    93%
+src\pa_rl\data\__init__.py                         0      0      0      0   100%
+src\pa_rl\data\benchmark_overlap.py              180      3     62      7    96%
+src\pa_rl\data\build.py                           40      9     12      0    83%
+src\pa_rl\data\public_inventory.py               117     22     44      9    81%
+src\pa_rl\data\sft.py                            325     97    178     29    70%
+src\pa_rl\env\__init__.py                          0      0      0      0   100%
+src\pa_rl\env\mcp_server.py                       15      0      2      0   100%
+src\pa_rl\env\store.py                            84      6     16      6    88%
+src\pa_rl\env\synth.py                           148      1     26      1    99%
+src\pa_rl\env\tasks.py                            23      0      0      0   100%
+src\pa_rl\env\tools.py                           160     13     48      3    91%
+src\pa_rl\env\verification.py                     57      4     28      2    93%
+src\pa_rl\episode.py                             144      3     30      5    95%
+src\pa_rl\errors.py                                6      0      0      0   100%
+src\pa_rl\eval\__init__.py                         0      0      0      0   100%
+src\pa_rl\eval\metrics.py                         68      4     20      4    91%
+src\pa_rl\eval\next_action.py                    117     31     40      1    72%
+src\pa_rl\eval\routing_curve.py                   22     22      6      0     0%
+src\pa_rl\eval\run_eval.py                        41      1      6      1    96%
+src\pa_rl\harness\__init__.py                      0      0      0      0   100%
+src\pa_rl\harness\async_llm.py                   160     25     54     18    79%
+src\pa_rl\harness\context.py                      24      0      8      0   100%
+src\pa_rl\harness\evidence.py                     64      5     20      2    89%
+src\pa_rl\harness\llm.py                          57     19      8      0    62%
+src\pa_rl\harness\loop.py                        116      1     26      1    99%
+src\pa_rl\harness\template.py                     94      5     38      3    94%
+src\pa_rl\harness\template_check.py               36     36      6      0     0%
+src\pa_rl\harness\tokenizer.py                    10      0      2      0   100%
+src\pa_rl\harness\trajectory.py                   67      0      8      0   100%
+src\pa_rl\rl\__init__.py                           0      0      0      0   100%
+src\pa_rl\rl\actor_critic.py                      34      1      8      1    95%
+src\pa_rl\rl\collect.py                           39      1      6      1    96%
+src\pa_rl\rl\grpo.py                              39      2     10      2    92%
+src\pa_rl\rl\reward.py                            25      0      2      0   100%
+src\pa_rl\rl\rollout.py                           30     13      6      0    47%
+src\pa_rl\runtime\__init__.py                      0      0      0      0   100%
+src\pa_rl\runtime\async_runner.py                195     28     62     13    84%
+src\pa_rl\runtime\concurrency.py                  37      2     14      2    92%
+src\pa_rl\runtime\inference_bench.py              68     34     22      3    43%
+src\pa_rl\runtime\resources.py                   130     28     88     18    79%
+src\pa_rl\runtime\vllm_server.py                 108     45     58      8    57%
+src\pa_rl\training\__init__.py                     0      0      0      0   100%
+src\pa_rl\training\acceptance.py                  75     46     14      0    44%
+src\pa_rl\training\audit.py                       58     58     18      0     0%
+src\pa_rl\training\distributed.py                 69     16     24      7    69%
+src\pa_rl\training\distributed_acceptance.py      56     46     12      0    15%
+src\pa_rl\training\export.py                      61     12     10      5    76%
+src\pa_rl\training\grpo.py                       203     21     66     16    86%
+src\pa_rl\training\host.py                        50     50      8      0     0%
+src\pa_rl\training\logprob_alignment.py          124     76     32      2    35%
+src\pa_rl\training\lora.py                       132     11     30     12    86%
+src\pa_rl\training\settings.py                    62     11     38     11    78%
+src\pa_rl\training\sft.py                        228     30     78     24    82%
+src\pa_rl\training\sft_data.py                   191     86     82     14    55%
+src\pa_rl\training\token_cache.py                135     20     44     11    83%
+src\pa_rl\utils.py                                31      5     10      2    83%
+--------------------------------------------------------------------------------
+TOTAL                                           4453    953   1446    247    76%
+270 passed in 128.68s (0:02:08)

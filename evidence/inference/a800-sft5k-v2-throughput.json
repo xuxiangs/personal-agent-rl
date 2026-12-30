@@ -1,0 +1,1296 @@
+{
+  "policy_version": "5ace1f6d0cc4b36ccde65ce1f4efbee1f4335da5929be80d51c1ccbdc4016d2e",
+  "model": "router-sft-5ace1f6d0cc4",
+  "max_tokens": 128,
+  "warmup_all_inputs_per_case": true,
+  "scope": "single-generation inference throughput; tool execution is measured separately",
+  "cases": [
+    {
+      "concurrency": 1,
+      "attempts": 32,
+      "completed": 32,
+      "wall_seconds": 10.112695863994304,
+      "requests_per_second": 3.1643392059217597,
+      "completion_tokens_per_second": 143.08746346777457,
+      "latency_p50": 0.2831195339822443,
+      "latency_p95": 0.6095610732081695,
+      "errors": [],
+      "requests": [
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:2",
+          "latency_seconds": 0.22444725700188428,
+          "usage": {
+            "completion_tokens": 23,
+            "prompt_tokens": 4058,
+            "total_tokens": 4081,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.083005478605628e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:4",
+          "latency_seconds": 0.21568548801587895,
+          "usage": {
+            "completion_tokens": 26,
+            "prompt_tokens": 4028,
+            "total_tokens": 4054,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.203000571578741e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:5",
+          "latency_seconds": 0.23474784501013346,
+          "usage": {
+            "completion_tokens": 28,
+            "prompt_tokens": 4035,
+            "total_tokens": 4063,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.4949916880577803e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:18",
+          "latency_seconds": 0.2856475809821859,
+          "usage": {
+            "completion_tokens": 43,
+            "prompt_tokens": 4028,
+            "total_tokens": 4071,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.563996870070696e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:22",
+          "latency_seconds": 0.24941494298400357,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4029,
+            "total_tokens": 4059,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.5919947549700737e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:38",
+          "latency_seconds": 0.3451361429761164,
+          "usage": {
+            "completion_tokens": 50,
+            "prompt_tokens": 4045,
+            "total_tokens": 4095,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.034984158352017e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:57",
+          "latency_seconds": 0.31912382898735814,
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 4030,
+            "total_tokens": 4082,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.3679901864379644e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:65",
+          "latency_seconds": 0.2823493759788107,
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 4021,
+            "total_tokens": 4063,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.844012437388301e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:86",
+          "latency_seconds": 0.3629494900233112,
+          "usage": {
+            "completion_tokens": 60,
+            "prompt_tokens": 4052,
+            "total_tokens": 4112,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.6720011848956347e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:90",
+          "latency_seconds": 0.2886346770101227,
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 4064,
+            "total_tokens": 4103,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.883003955706954e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:93",
+          "latency_seconds": 0.2838896919856779,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4038,
+            "total_tokens": 4068,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.114001058042049e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:158",
+          "latency_seconds": 0.34671378298662603,
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 4042,
+            "total_tokens": 4094,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.7460122257471085e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:174",
+          "latency_seconds": 0.19728086100076325,
+          "usage": {
+            "completion_tokens": 15,
+            "prompt_tokens": 4045,
+            "total_tokens": 4060,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.222005372866988e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:183",
+          "latency_seconds": 0.27505576697876677,
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 4040,
+            "total_tokens": 4074,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.083005478605628e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:185",
+          "latency_seconds": 0.616510409017792,
+          "usage": {
+            "completion_tokens": 120,
+            "prompt_tokens": 4031,
+            "total_tokens": 4151,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 5.106005119159818e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:187",
+          "latency_seconds": 0.2799251640099101,
+          "usage": {
+            "completion_tokens": 31,
+            "prompt_tokens": 4042,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.618981620296836e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:200",
+          "latency_seconds": 0.2578652750235051,
+          "usage": {
+            "completion_tokens": 32,
+            "prompt_tokens": 4041,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.496010322123766e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:204",
+          "latency_seconds": 0.41305828900658526,
+          "usage": {
+            "completion_tokens": 70,
+            "prompt_tokens": 4038,
+            "total_tokens": 4108,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.8130092434585094e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:206",
+          "latency_seconds": 0.2508428949804511,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4039,
+            "total_tokens": 4069,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.783992724493146e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:234",
+          "latency_seconds": 0.2921746460197028,
+          "usage": {
+            "completion_tokens": 40,
+            "prompt_tokens": 4047,
+            "total_tokens": 4087,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.014000296592712e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:244",
+          "latency_seconds": 0.6038752530002967,
+          "usage": {
+            "completion_tokens": 116,
+            "prompt_tokens": 4064,
+            "total_tokens": 4180,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.5009870771318674e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:246",
+          "latency_seconds": 0.27319463598541915,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4029,
+            "total_tokens": 4059,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.5130069591104984e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:248",
+          "latency_seconds": 0.311262102011824,
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 4046,
+            "total_tokens": 4085,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.9460137486457825e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:262",
+          "latency_seconds": 0.30537843599449843,
+          "usage": {
+            "completion_tokens": 44,
+            "prompt_tokens": 4052,
+            "total_tokens": 4096,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.7190038710832596e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:264",
+          "latency_seconds": 0.2623907999950461,
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 4040,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.483000909909606e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:270",
+          "latency_seconds": 0.25212065799860284,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4046,
+            "total_tokens": 4076,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.5570119507610798e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:300",
+          "latency_seconds": 0.2600753500009887,
+          "usage": {
+            "completion_tokens": 32,
+            "prompt_tokens": 4045,
+            "total_tokens": 4077,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.6139972507953644e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:303",
+          "latency_seconds": 0.23841588801587932,
+          "usage": {
+            "completion_tokens": 27,
+            "prompt_tokens": 4037,
+            "total_tokens": 4064,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.441993612796068e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:325",
+          "latency_seconds": 0.36109300499083474,
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 4022,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.8869987949728966e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:334",
+          "latency_seconds": 0.2970160529948771,
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 4031,
+            "total_tokens": 4070,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.3329997677356005e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:336",
+          "latency_seconds": 0.6439832510077395,
+          "usage": {
+            "completion_tokens": 128,
+            "prompt_tokens": 4049,
+            "total_tokens": 4177,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "length",
+          "queue_seconds": 3.556982846930623e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:367",
+          "latency_seconds": 0.2784310549905058,
+          "usage": {
+            "completion_tokens": 31,
+            "prompt_tokens": 4059,
+            "total_tokens": 4090,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.77700780518353e-06
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "attempts": 32,
+      "completed": 32,
+      "wall_seconds": 3.2292960030026734,
+      "requests_per_second": 9.909280527472758,
+      "completion_tokens_per_second": 412.16413693957,
+      "latency_p50": 0.3267287709750235,
+      "latency_p95": 0.5599091886906535,
+      "errors": [],
+      "requests": [
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:2",
+          "latency_seconds": 0.2625848139869049,
+          "usage": {
+            "completion_tokens": 23,
+            "prompt_tokens": 4058,
+            "total_tokens": 4081,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 5.19401510246098e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:4",
+          "latency_seconds": 0.4375183579977602,
+          "usage": {
+            "completion_tokens": 26,
+            "prompt_tokens": 4028,
+            "total_tokens": 4054,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.4650071281939745e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:5",
+          "latency_seconds": 0.44576459599193186,
+          "usage": {
+            "completion_tokens": 28,
+            "prompt_tokens": 4035,
+            "total_tokens": 4063,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.267013769596815e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:22",
+          "latency_seconds": 0.24948103399947286,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4029,
+            "total_tokens": 4059,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.0180090107023716e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:18",
+          "latency_seconds": 0.5615760769869667,
+          "usage": {
+            "completion_tokens": 43,
+            "prompt_tokens": 4028,
+            "total_tokens": 4071,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.001004759222269e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:38",
+          "latency_seconds": 0.32097684498876333,
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 4045,
+            "total_tokens": 4078,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.4929835237562656e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:57",
+          "latency_seconds": 0.4240512640099041,
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 4030,
+            "total_tokens": 4082,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.255991032347083e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:65",
+          "latency_seconds": 0.3735377319972031,
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 4021,
+            "total_tokens": 4063,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.93498339690268e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:86",
+          "latency_seconds": 0.451267156022368,
+          "usage": {
+            "completion_tokens": 60,
+            "prompt_tokens": 4052,
+            "total_tokens": 4112,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.076005330309272e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:90",
+          "latency_seconds": 0.32622671697754413,
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 4064,
+            "total_tokens": 4103,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.8130016289651394e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:93",
+          "latency_seconds": 0.3316226270108018,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4038,
+            "total_tokens": 4068,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.65698360837996e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:174",
+          "latency_seconds": 0.21382520798943006,
+          "usage": {
+            "completion_tokens": 15,
+            "prompt_tokens": 4045,
+            "total_tokens": 4060,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.2469979487359524e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:158",
+          "latency_seconds": 0.4588337960012723,
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 4042,
+            "total_tokens": 4094,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.150002496317029e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:183",
+          "latency_seconds": 0.3396285890194122,
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 4040,
+            "total_tokens": 4074,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.3460091799497604e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:187",
+          "latency_seconds": 0.2737136769865174,
+          "usage": {
+            "completion_tokens": 31,
+            "prompt_tokens": 4042,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.768996637314558e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:200",
+          "latency_seconds": 0.30064519197912887,
+          "usage": {
+            "completion_tokens": 32,
+            "prompt_tokens": 4041,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.21699189953506e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:206",
+          "latency_seconds": 0.2325820370169822,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4039,
+            "total_tokens": 4069,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.994995495304465e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:204",
+          "latency_seconds": 0.4948035450070165,
+          "usage": {
+            "completion_tokens": 70,
+            "prompt_tokens": 4038,
+            "total_tokens": 4108,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.0850060284137726e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:234",
+          "latency_seconds": 0.3272308249725029,
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 4047,
+            "total_tokens": 4089,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.416003892198205e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:185",
+          "latency_seconds": 0.8258964990091044,
+          "usage": {
+            "completion_tokens": 120,
+            "prompt_tokens": 4031,
+            "total_tokens": 4151,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.488006768748164e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:246",
+          "latency_seconds": 0.29856867698254064,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4029,
+            "total_tokens": 4059,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.4600088838487864e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:244",
+          "latency_seconds": 0.5585453709936701,
+          "usage": {
+            "completion_tokens": 72,
+            "prompt_tokens": 4064,
+            "total_tokens": 4136,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.050001734867692e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:262",
+          "latency_seconds": 0.30901174098835327,
+          "usage": {
+            "completion_tokens": 31,
+            "prompt_tokens": 4052,
+            "total_tokens": 4083,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.5620025806128979e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:248",
+          "latency_seconds": 0.3104614740004763,
+          "usage": {
+            "completion_tokens": 37,
+            "prompt_tokens": 4046,
+            "total_tokens": 4083,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.14900535158813e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:264",
+          "latency_seconds": 0.3233891839918215,
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 4040,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.269989974796772e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:270",
+          "latency_seconds": 0.31260473700240254,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4046,
+            "total_tokens": 4076,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.622000804170966e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:303",
+          "latency_seconds": 0.3201500209979713,
+          "usage": {
+            "completion_tokens": 27,
+            "prompt_tokens": 4037,
+            "total_tokens": 4064,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.5069963410496712e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:300",
+          "latency_seconds": 0.38824277400271967,
+          "usage": {
+            "completion_tokens": 32,
+            "prompt_tokens": 4045,
+            "total_tokens": 4077,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.78001937456429e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:334",
+          "latency_seconds": 0.32160954701248556,
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 4031,
+            "total_tokens": 4070,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.949003828689456e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:325",
+          "latency_seconds": 0.4126130729855504,
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 4022,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.9910006560385227e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:367",
+          "latency_seconds": 0.23624383998685516,
+          "usage": {
+            "completion_tokens": 31,
+            "prompt_tokens": 4059,
+            "total_tokens": 4090,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.2360181901603937e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:336",
+          "latency_seconds": 0.4852789029828273,
+          "usage": {
+            "completion_tokens": 86,
+            "prompt_tokens": 4049,
+            "total_tokens": 4135,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.169981598854065e-06
+        }
+      ]
+    },
+    {
+      "concurrency": 8,
+      "attempts": 32,
+      "completed": 32,
+      "wall_seconds": 2.5221912459819578,
+      "requests_per_second": 12.687380487494131,
+      "completion_tokens_per_second": 553.0904931266973,
+      "latency_p50": 0.47133239699178375,
+      "latency_p95": 0.7895984816655982,
+      "errors": [],
+      "requests": [
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:2",
+          "latency_seconds": 0.3944159770035185,
+          "usage": {
+            "completion_tokens": 23,
+            "prompt_tokens": 4058,
+            "total_tokens": 4081,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.48198989033699e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:4",
+          "latency_seconds": 0.4850436639972031,
+          "usage": {
+            "completion_tokens": 26,
+            "prompt_tokens": 4028,
+            "total_tokens": 4054,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.0769948605448008e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:5",
+          "latency_seconds": 0.5125761100207455,
+          "usage": {
+            "completion_tokens": 28,
+            "prompt_tokens": 4035,
+            "total_tokens": 4063,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.17501656152308e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:38",
+          "latency_seconds": 0.6765094849979505,
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 4045,
+            "total_tokens": 4078,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.514010364189744e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:22",
+          "latency_seconds": 0.7018097760155797,
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 4029,
+            "total_tokens": 4063,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.6060075722634792e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:18",
+          "latency_seconds": 0.7480273479886819,
+          "usage": {
+            "completion_tokens": 43,
+            "prompt_tokens": 4028,
+            "total_tokens": 4071,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.7750135157257318e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:65",
+          "latency_seconds": 0.7491870790254325,
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 4021,
+            "total_tokens": 4063,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.367996446788311e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:57",
+          "latency_seconds": 0.8389901960035786,
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 4030,
+            "total_tokens": 4082,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.4649995137006044e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:86",
+          "latency_seconds": 0.5509831600065809,
+          "usage": {
+            "completion_tokens": 60,
+            "prompt_tokens": 4052,
+            "total_tokens": 4112,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.702996764332056e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:90",
+          "latency_seconds": 0.4580593559949193,
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 4064,
+            "total_tokens": 4103,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.7389905881136656e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:93",
+          "latency_seconds": 0.3968217759975232,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4038,
+            "total_tokens": 4068,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.667016815394163e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:174",
+          "latency_seconds": 0.20761877798940986,
+          "usage": {
+            "completion_tokens": 15,
+            "prompt_tokens": 4045,
+            "total_tokens": 4060,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.8189970180392265e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:158",
+          "latency_seconds": 0.5334519629832357,
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 4042,
+            "total_tokens": 4094,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 4.217989044263959e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:183",
+          "latency_seconds": 0.4846054379886482,
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 4040,
+            "total_tokens": 4074,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.9139919206500053e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:187",
+          "latency_seconds": 0.37936274701496586,
+          "usage": {
+            "completion_tokens": 31,
+            "prompt_tokens": 4042,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.496010322123766e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:200",
+          "latency_seconds": 0.37699488998623565,
+          "usage": {
+            "completion_tokens": 32,
+            "prompt_tokens": 4041,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.5700213629752398e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:206",
+          "latency_seconds": 0.4155269580078311,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4039,
+            "total_tokens": 4069,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.6090052668005228e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:234",
+          "latency_seconds": 0.516341487003956,
+          "usage": {
+            "completion_tokens": 40,
+            "prompt_tokens": 4047,
+            "total_tokens": 4087,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.5069963410496712e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:246",
+          "latency_seconds": 0.34842917500645854,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4029,
+            "total_tokens": 4059,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.182001480832696e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:204",
+          "latency_seconds": 0.6991434730007313,
+          "usage": {
+            "completion_tokens": 70,
+            "prompt_tokens": 4038,
+            "total_tokens": 4108,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.8439895939081907e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:248",
+          "latency_seconds": 0.37414103900664486,
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 4046,
+            "total_tokens": 4085,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.2450112737715244e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:264",
+          "latency_seconds": 0.3671300649875775,
+          "usage": {
+            "completion_tokens": 33,
+            "prompt_tokens": 4040,
+            "total_tokens": 4073,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.8510036170482635e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:270",
+          "latency_seconds": 0.32938747698790394,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 4046,
+            "total_tokens": 4076,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.4250184651464224e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:244",
+          "latency_seconds": 0.6780792500067037,
+          "usage": {
+            "completion_tokens": 72,
+            "prompt_tokens": 4064,
+            "total_tokens": 4136,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.789020072668791e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:262",
+          "latency_seconds": 0.5303889059869107,
+          "usage": {
+            "completion_tokens": 48,
+            "prompt_tokens": 4052,
+            "total_tokens": 4100,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.7980131562799215e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:185",
+          "latency_seconds": 1.1526566650136374,
+          "usage": {
+            "completion_tokens": 120,
+            "prompt_tokens": 4031,
+            "total_tokens": 4151,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 1.3780081644654274e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:300",
+          "latency_seconds": 0.36062462598783895,
+          "usage": {
+            "completion_tokens": 32,
+            "prompt_tokens": 4045,
+            "total_tokens": 4077,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.968998160213232e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:303",
+          "latency_seconds": 0.31322627601912245,
+          "usage": {
+            "completion_tokens": 27,
+            "prompt_tokens": 4037,
+            "total_tokens": 4064,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.802989911288023e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:334",
+          "latency_seconds": 0.3280325060186442,
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 4031,
+            "total_tokens": 4070,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 3.1869858503341675e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:325",
+          "latency_seconds": 0.4062206389789935,
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 4022,
+            "total_tokens": 4074,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.9910006560385227e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:367",
+          "latency_seconds": 0.23362291400553659,
+          "usage": {
+            "completion_tokens": 31,
+            "prompt_tokens": 4059,
+            "total_tokens": 4090,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "stop",
+          "queue_seconds": 2.949003828689456e-06
+        },
+        {
+          "id": "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:336",
+          "latency_seconds": 0.6588175570068415,
+          "usage": {
+            "completion_tokens": 128,
+            "prompt_tokens": 4049,
+            "total_tokens": 4177,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "finish_reason": "length",
+          "queue_seconds": 3.049004590138793e-06
+        }
+      ]
+    }
+  ]
+}

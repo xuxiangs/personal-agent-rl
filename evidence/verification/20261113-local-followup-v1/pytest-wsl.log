@@ -1,0 +1,77 @@
+........................................................................ [ 28%]
+........................................................................ [ 57%]
+........................................................................ [ 86%]
+.................................                                        [100%]
+=============================== warnings summary ===============================
+tests/test_actor_critic.py::test_actor_critic_reference_targets_do_not_receive_gradients
+  <linux-venv>/lib/python3.11/site-packages/torch/autograd/graph.py:1113: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.11.15-final-0 _______________
+
+Name                                           Stmts   Miss Branch BrPart  Cover
+--------------------------------------------------------------------------------
+src/pa_rl/__init__.py                              1      0      0      0   100%
+src/pa_rl/agents/__init__.py                       0      0      0      0   100%
+src/pa_rl/agents/router.py                        36      1      2      1    95%
+src/pa_rl/agents/worker.py                        29      1      4      1    94%
+src/pa_rl/config.py                               32      2     10      1    93%
+src/pa_rl/data/__init__.py                         0      0      0      0   100%
+src/pa_rl/data/build.py                           40      9     12      0    83%
+src/pa_rl/data/public_inventory.py               117     22     44      9    81%
+src/pa_rl/data/sft.py                            319     96    174     28    70%
+src/pa_rl/env/__init__.py                          0      0      0      0   100%
+src/pa_rl/env/mcp_server.py                       15      0      2      0   100%
+src/pa_rl/env/store.py                            84      6     16      6    88%
+src/pa_rl/env/synth.py                           148      1     26      1    99%
+src/pa_rl/env/tasks.py                            23      0      0      0   100%
+src/pa_rl/env/tools.py                           160     13     48      3    91%
+src/pa_rl/env/verification.py                     57      4     28      2    93%
+src/pa_rl/episode.py                             143      3     30      5    95%
+src/pa_rl/errors.py                                6      0      0      0   100%
+src/pa_rl/eval/__init__.py                         0      0      0      0   100%
+src/pa_rl/eval/metrics.py                         67      4     20      4    91%
+src/pa_rl/eval/next_action.py                    117     31     40      1    72%
+src/pa_rl/eval/routing_curve.py                   22     22      6      0     0%
+src/pa_rl/eval/run_eval.py                        41      1      6      1    96%
+src/pa_rl/harness/__init__.py                      0      0      0      0   100%
+src/pa_rl/harness/async_llm.py                   140     24     48     17    77%
+src/pa_rl/harness/context.py                      24      0      8      0   100%
+src/pa_rl/harness/evidence.py                     64      5     20      2    89%
+src/pa_rl/harness/llm.py                          57     20      8      1    58%
+src/pa_rl/harness/loop.py                        116      1     26      1    99%
+src/pa_rl/harness/template.py                     94      5     38      3    94%
+src/pa_rl/harness/template_check.py               33     33      4      0     0%
+src/pa_rl/harness/trajectory.py                   67      0      8      0   100%
+src/pa_rl/rl/__init__.py                           0      0      0      0   100%
+src/pa_rl/rl/actor_critic.py                      34      1      8      1    95%
+src/pa_rl/rl/collect.py                           39      1      6      1    96%
+src/pa_rl/rl/grpo.py                              37      2     10      3    89%
+src/pa_rl/rl/reward.py                            25      0      2      0   100%
+src/pa_rl/rl/rollout.py                           30     13      6      0    47%
+src/pa_rl/runtime/__init__.py                      0      0      0      0   100%
+src/pa_rl/runtime/async_runner.py                194     28     62     13    84%
+src/pa_rl/runtime/concurrency.py                  37      2     14      2    92%
+src/pa_rl/runtime/inference_bench.py              68     34     22      3    43%
+src/pa_rl/runtime/resources.py                   130     28     88     18    79%
+src/pa_rl/runtime/vllm_server.py                 108     45     58      8    57%
+src/pa_rl/training/__init__.py                     0      0      0      0   100%
+src/pa_rl/training/acceptance.py                  74     46     14      0    43%
+src/pa_rl/training/audit.py                       58     58     18      0     0%
+src/pa_rl/training/distributed.py                 69     16     24      7    69%
+src/pa_rl/training/distributed_acceptance.py      56     46     12      0    15%
+src/pa_rl/training/export.py                      61     12     10      5    76%
+src/pa_rl/training/host.py                        50     50      8      0     0%
+src/pa_rl/training/logprob_alignment.py          124     76     32      2    35%
+src/pa_rl/training/lora.py                       129     11     30     12    86%
+src/pa_rl/training/settings.py                    35      8     24      8    73%
+src/pa_rl/training/sft.py                        224     30     76     24    81%
+src/pa_rl/training/sft_data.py                   166     80     68     13    51%
+src/pa_rl/training/token_cache.py                132     21     44     11    82%
+src/pa_rl/utils.py                                31      5     10      2    83%
+--------------------------------------------------------------------------------
+TOTAL                                           3963    917   1274    220    75%
+Coverage JSON written to file results/verification/20261113-local-followup-v1/coverage-wsl.json
+249 passed, 1 warning in 78.75s (0:01:18)

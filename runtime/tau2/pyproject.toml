@@ -1,0 +1,18 @@
+[project]
+name = "pa-rl-tau2-runtime"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "tau2",
+    "pa-rl[llm,template]",
+    "pytest>=8",
+    "websockets>=13",
+    "scipy>=1.10",
+    "pydub>=0.25",
+    "jiwer>=3.0",
+    "pyaudio>=0.2.14",
+]
+
+[tool.uv.sources]
+tau2 = { git = "https://github.com/sierra-research/tau2-bench.git", rev = "5bfa7e37b36656b37dc6d022156be6563c1007f3" }
+pa-rl = { path = "../..", editable = true }

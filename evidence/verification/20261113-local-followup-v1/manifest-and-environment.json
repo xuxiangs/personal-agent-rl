@@ -1,0 +1,18 @@
+{
+  "fixture_model_matches_config": true,
+  "tiny_base_is_local": true,
+  "original_dataset_model": {
+    "name": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+  },
+  "python": "3.11.13",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0",
+    "pytest": "9.2.0",
+    "mypy": "2.4.1"
+  }
+}

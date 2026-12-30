@@ -1,0 +1,90 @@
+[project]
+name = "pa-rl"
+version = "0.1.0"
+description = "Agentic RL for a persistent personal assistant with a small Router and a fixed Worker"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["openai>=1.40"]
+train = ["torch==2.15.0"]
+mcp = ["mcp>=1.2"]
+template = ["transformers==5.22.2"]
+data = ["jsonschema==4.26.0"]
+sft = ["pa-rl[train,template,data]", "peft==0.21.2", "accelerate==1.15.0"]
+kernels = ["flash-linear-attention[cuda]==0.6.0; sys_platform == 'linux'"]
+
+[project.scripts]
+pa-rl-audit-benchmark-overlap = "pa_rl.data.benchmark_overlap:main"
+pa-rl-audit-sft-windows = "pa_rl.training.audit:main"
+pa-rl-benchmark-inference = "pa_rl.runtime.inference_bench:main"
+pa-rl-cache-sft = "pa_rl.training.token_cache:main"
+pa-rl-check-logprob-alignment = "pa_rl.training.logprob_alignment:main"
+pa-rl-check-resources = "pa_rl.runtime.resources:main"
+pa-rl-check-sft-host = "pa_rl.training.host:main"
+pa-rl-check-template = "pa_rl.harness.template_check:main"
+pa-rl-collect-rollouts = "pa_rl.rl.collect:main"
+pa-rl-collect-tau2 = "pa_rl.runtime.tau2_collect:main"
+pa-rl-eval-next-action = "pa_rl.eval.next_action:main"
+pa-rl-export-sft = "pa_rl.training.export:main"
+pa-rl-make-data = "pa_rl.data.build:main"
+pa-rl-mcp-server = "pa_rl.env.mcp_server:main"
+pa-rl-prepare-sft = "pa_rl.data.sft:main"
+pa-rl-prepare-tau2 = "pa_rl.data.tau2:main"
+pa-rl-profile-public-data = "pa_rl.data.public_inventory:main"
+pa-rl-routing-curve = "pa_rl.eval.routing_curve:main"
+pa-rl-run-async = "pa_rl.runtime.async_runner:main"
+pa-rl-run-grpo-loop = "pa_rl.runtime.grpo_loop:main"
+pa-rl-serve-vllm = "pa_rl.runtime.vllm_server:main"
+pa-rl-tokenize-sft = "pa_rl.training.sft_data:main"
+pa-rl-train-grpo = "pa_rl.training.grpo:main"
+pa-rl-train-sft = "pa_rl.training.sft:main"
+pa-rl-validate-sft-cpu = "pa_rl.training.acceptance:main"
+pa-rl-validate-sft-distributed = "pa_rl.training.distributed_acceptance:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-cov>=5", "ty==0.0.103"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pa_rl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests", "tools"]
+addopts = ["--strict-markers"]
+markers = ["slow: multi-process or long-running training checks; deselect with -m 'not slow'"]
+
+[tool.coverage.run]
+source = ["pa_rl"]
+branch = true
+
+[tool.ty.environment]
+python-version = "3.11"
+
+[tool.ty.src]
+include = ["src", "tools"]
+
+[tool.ty.analysis]
+allowed-unresolved-imports = ["mcp.**", "fla.**"]
+
+[tool.ty.terminal]
+error-on-warning = true
+
+[tool.ruff]
+required-version = "==0.17.4"
+src = ["src", "tests", "tools"]
+
+[tool.ruff.lint]
+extend-select = ["B905", "PT011"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/pa_rl/data/public_inventory.py" = ["TRY004"]
+"src/pa_rl/harness/loop.py" = ["BLE001", "TRY004"]
+"src/pa_rl/runtime/async_runner.py" = ["ASYNC230", "BLE001", "S110"]
+"src/pa_rl/runtime/concurrency.py" = ["BLE001"]
+"src/pa_rl/training/host.py" = ["BLE001"]

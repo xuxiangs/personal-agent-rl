@@ -1,0 +1,152 @@
+{
+  "scope": "Paired teacher-forced next-turn evaluation with published history; no environment execution or independent training-seed replication",
+  "files": [
+    {
+      "path": "results/eval/next-action-sft-full-20261113-v1.jsonl",
+      "sha256": "f1e0a777f939fe086ed5233ec74e06d4117c0c1e5d621955e34e6eeefbaeb818"
+    },
+    {
+      "path": "runs/imported/a800-no-test-overlap-20261113-v1/results/eval/next-action-sft-full-no-test-overlap-v1.jsonl",
+      "sha256": "3a7ca3174ea316fce4f81eebbb7e11b467178f5565af37178856d017778d1b97"
+    }
+  ],
+  "turns": 4698,
+  "scored_turns": 4689,
+  "conversations": 1488,
+  "identical_error_records": 9,
+  "error_types": {
+    "Prompt plus generation budget exceeds max_model_len": 9
+  },
+  "excluded_error_ids": [
+    "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:1059#12",
+    "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:1059#14",
+    "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:1059#16",
+    "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:1059#18",
+    "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:1059#20",
+    "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:1059#22",
+    "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:1059#24",
+    "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:1059#26",
+    "Salesforce/APIGen-MT-5k:abc4a517d67c541f85f6470cbd8fd3186b36830e:1059#28"
+  ],
+  "bootstrap": {
+    "unit": "conversation",
+    "replicates": 10000,
+    "seed": 42,
+    "interval": "percentile",
+    "includes_training_seed_variance": false
+  },
+  "comparison": {
+    "decision_match": {
+      "turns": 4689,
+      "before": 0.946043932608232,
+      "after": 0.9492429089358072,
+      "delta_percentage_points": 0.3198976327575176,
+      "gained": 55,
+      "lost": 40,
+      "conversation_bootstrap_95_percent_delta_points": [
+        -0.08680555555555555,
+        0.7351464187845896
+      ]
+    },
+    "exact_match": {
+      "turns": 2462,
+      "before": 0.8127538586515028,
+      "after": 0.8208773354995939,
+      "delta_percentage_points": 0.8123476848090982,
+      "gained": 45,
+      "lost": 25,
+      "conversation_bootstrap_95_percent_delta_points": [
+        0.16826347495434207,
+        1.4824449529828814
+      ]
+    }
+  },
+  "before_summary": {
+    "Salesforce/APIGen-MT-5k": {
+      "turns": 3415,
+      "errors": 9,
+      "decision_accuracy": 0.9380504991192015,
+      "tool_turns": 1498,
+      "tool_decision_recall": 0.9439252336448598,
+      "tool_name_accuracy": 0.9012016021361816,
+      "tool_exact_accuracy": 0.8778371161548731,
+      "text_turns": 1908,
+      "text_decision_recall": 0.9334381551362684,
+      "malformed_rate": 0.0017615971814445098,
+      "length_finish_rate": 0.002348796241926013,
+      "mean_completion_tokens": 90.32618907809747
+    },
+    "Team-ACE/ToolACE": {
+      "turns": 1283,
+      "errors": 0,
+      "decision_accuracy": 0.9672642244738893,
+      "tool_turns": 964,
+      "tool_decision_recall": 0.9802904564315352,
+      "tool_name_accuracy": 0.9128630705394191,
+      "tool_exact_accuracy": 0.7116182572614108,
+      "text_turns": 319,
+      "text_decision_recall": 0.9278996865203761,
+      "malformed_rate": 0.005455962587685113,
+      "length_finish_rate": 0.010132501948558068,
+      "mean_completion_tokens": 112.17614964925954
+    },
+    "all": {
+      "turns": 4698,
+      "errors": 9,
+      "decision_accuracy": 0.946043932608232,
+      "tool_turns": 2462,
+      "tool_decision_recall": 0.9581640942323314,
+      "tool_name_accuracy": 0.9057676685621446,
+      "tool_exact_accuracy": 0.8127538586515028,
+      "text_turns": 2227,
+      "text_decision_recall": 0.9326448136506511,
+      "malformed_rate": 0.0027724461505651524,
+      "length_finish_rate": 0.004478566858605247,
+      "mean_completion_tokens": 96.30475581147367
+    }
+  },
+  "after_summary": {
+    "Salesforce/APIGen-MT-5k": {
+      "turns": 3415,
+      "errors": 9,
+      "decision_accuracy": 0.9436288901937757,
+      "tool_turns": 1498,
+      "tool_decision_recall": 0.9465954606141522,
+      "tool_name_accuracy": 0.9065420560747663,
+      "tool_exact_accuracy": 0.8865153538050734,
+      "text_turns": 1908,
+      "text_decision_recall": 0.9412997903563941,
+      "malformed_rate": 0.0005871990604815032,
+      "length_finish_rate": 0.0017615971814445098,
+      "mean_completion_tokens": 88.52730475631239
+    },
+    "Team-ACE/ToolACE": {
+      "turns": 1283,
+      "errors": 0,
+      "decision_accuracy": 0.9641465315666407,
+      "tool_turns": 964,
+      "tool_decision_recall": 0.9823651452282157,
+      "tool_name_accuracy": 0.9149377593360996,
+      "tool_exact_accuracy": 0.7188796680497925,
+      "text_turns": 319,
+      "text_decision_recall": 0.9090909090909091,
+      "malformed_rate": 0.005455962587685113,
+      "length_finish_rate": 0.009353078721745909,
+      "mean_completion_tokens": 111.40763834762276
+    },
+    "all": {
+      "turns": 4698,
+      "errors": 9,
+      "decision_accuracy": 0.9492429089358072,
+      "tool_turns": 2462,
+      "tool_decision_recall": 0.9606011372867588,
+      "tool_name_accuracy": 0.9098294069861901,
+      "tool_exact_accuracy": 0.8208773354995939,
+      "text_turns": 2227,
+      "text_decision_recall": 0.9366861248316121,
+      "malformed_rate": 0.0019193857965451055,
+      "length_finish_rate": 0.003838771593090211,
+      "mean_completion_tokens": 94.78780123693751
+    }
+  }
+}

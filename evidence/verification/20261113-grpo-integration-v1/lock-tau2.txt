@@ -1,0 +1,2 @@
+Using CPython 3.12.11 interpreter at: C:\Users\lenovo\.local\bin\python3.12.exe
+Resolved 93 packages in 2ms

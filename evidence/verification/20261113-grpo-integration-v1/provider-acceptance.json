@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "user_model": "gpt-4.1-mini-2025-04-14",
+  "judge_model": "gpt-4.1",
+  "user_response_nonempty": true,
+  "public_training_task": "0",
+  "judge_cases": [
+    {
+      "expected": true,
+      "actual": true
+    },
+    {
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "accounting": "Public input/output rates with 7.3 CNY/USD and conservative 2x group multiplier; not a provider settlement receipt",
+  "scope": "One official user-simulator response and two controlled judge checks; no GPU training or policy rollout",
+  "limit_cny": 30,
+  "cumulative_accounted_cny": 0.07820927999999999,
+  "retained_unknown_usage_cny": 0.31927279999999997,
+  "remaining_after_reservations_cny": 29.60251792,
+  "failed_dated_judge_requests": 2,
+  "ledger_sha256": "db41470ff3f4f7c9f29b47dd979df3a3c96100706541e4457817d208fd093290"
+}

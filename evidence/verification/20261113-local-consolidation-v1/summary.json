@@ -1,0 +1,44 @@
+{
+  "cpu_tests": {
+    "passed": 303,
+    "skipped": 8,
+    "seconds": 108.27,
+    "skip_scope": {
+      "posix_process_groups": 1,
+      "dedicated_tau2_runtime": 7
+    }
+  },
+  "documentation": {
+    "pairs": 17,
+    "markdown_files": 38,
+    "python_files": 124,
+    "errors": 0
+  },
+  "ruff": "passed",
+  "ty": "passed",
+  "lock_checks": [
+    "root",
+    "runtime/tau2",
+    "runtime/local"
+  ],
+  "local_gpu": "SFT and GRPO generated Chinese text and correct tool-call markup on RTX 5060 Laptop GPU",
+  "api_calls_in_this_consolidation": 0,
+  "remote_training_started": false,
+  "workspace_backup": "results/operations/local-consolidation-20261113-v1",
+  "source_sha256": {
+    "src\\pa_rl\\runtime\\local_chat.py": "4db6a9fb37cb51e184c56b279b315f0a3a2324614fb7c080c6c8f5079af9b86d",
+    "scripts\\chat_local.py": "d1e5f2aaaaa2b4a329e98f128c4739ec60379eb101674d02bf80857980ea484b",
+    "tests\\test_local_chat.py": "565950bf194caf0883c3a350b59997dfc0d951de5e4bc9d3ad40854dd3121331"
+  },
+  "gpu_generation_record": "gpu-generation.json",
+  "model_context_limit": 4096,
+  "fused_kernels": "Native Windows reference implementations; no FLA/causal-conv1d",
+  "interactive_chat": {
+    "passed": true,
+    "reset_and_exit": true,
+    "responses": 2
+  },
+  "targeted_tests_after_cli_output_update": {
+    "passed": 3
+  }
+}

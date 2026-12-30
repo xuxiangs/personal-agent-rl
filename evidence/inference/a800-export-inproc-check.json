@@ -1,0 +1,25 @@
+{
+  "base_model": {
+    "name": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+  },
+  "adapter": "runs/sft/a800-public-v1/adapter",
+  "weights": {
+    "model.safetensors": "362293fbc53e48ffb4833a1c08360dd0bd05ae474a739843035a33e12a2ad98b"
+  },
+  "policy_version": "aa3b2b7c92265a53c2bc8d39400ac0d293c38139c6a42d780ab81eef69555af3",
+  "identity_files": {
+    "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+    "config.json": "f82eb4baa71c9e27f0a076b2b7517cef30640856c69fa132f1b735ce14c2f79a",
+    "generation_config.json": "2b2d4bfca57cafbe6479d346cdefa9954e45252f46295966b014ad408da0e2ae",
+    "model.safetensors": "362293fbc53e48ffb4833a1c08360dd0bd05ae474a739843035a33e12a2ad98b",
+    "tokenizer.json": "a5cd9732badce41de57e6efce8302930ded1c1188c5f81feb2bd6c24c4a1941f",
+    "tokenizer_config.json": "6fc30221b0ec773811dfa2a04ebf0eec1a7e36a3bb1698888e28b38eabc1126c"
+  },
+  "served_model_name": "router-sft-aa3b2b7c9226",
+  "dtype": "float32",
+  "merge_probe_max_abs_diff": 6.198883056640625e-06,
+  "merge_probe_tolerance": 0.0001,
+  "merge_probe_float32_precision": "ieee",
+  "test_fixture": false
+}

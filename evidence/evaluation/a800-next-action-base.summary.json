@@ -1,0 +1,58 @@
+{
+  "policy_version": "qwen35-base-15852e8",
+  "model": "router-base-15852e8",
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 512
+  },
+  "concurrency": 16,
+  "wall_seconds": 365.5946874289948,
+  "scope": "teacher-forced next assistant turn on published held-out conversations; no tool execution",
+  "summary": {
+    "Salesforce/APIGen-MT-5k": {
+      "turns": 3415,
+      "errors": 9,
+      "decision_accuracy": 0.8661186142102173,
+      "tool_turns": 1498,
+      "tool_decision_recall": 0.8618157543391188,
+      "tool_name_accuracy": 0.8004005340453939,
+      "tool_exact_accuracy": 0.7663551401869159,
+      "text_turns": 1908,
+      "text_decision_recall": 0.8694968553459119,
+      "malformed_rate": 0.0008807985907222549,
+      "length_finish_rate": 0.002935995302407516,
+      "mean_completion_tokens": 102.53934233705226
+    },
+    "Team-ACE/ToolACE": {
+      "turns": 1283,
+      "errors": 0,
+      "decision_accuracy": 0.8963367108339828,
+      "tool_turns": 964,
+      "tool_decision_recall": 0.9823651452282157,
+      "tool_name_accuracy": 0.8516597510373444,
+      "tool_exact_accuracy": 0.6307053941908713,
+      "text_turns": 319,
+      "text_decision_recall": 0.6363636363636364,
+      "malformed_rate": 0.007014809041309431,
+      "length_finish_rate": 0.011691348402182385,
+      "mean_completion_tokens": 120.82151208106002
+    },
+    "all": {
+      "turns": 4698,
+      "errors": 9,
+      "decision_accuracy": 0.8743868628705481,
+      "tool_turns": 2462,
+      "tool_decision_recall": 0.909017059301381,
+      "tool_name_accuracy": 0.8204711616571893,
+      "tool_exact_accuracy": 0.7132412672623883,
+      "text_turns": 2227,
+      "text_decision_recall": 0.836102379883251,
+      "malformed_rate": 0.0025591810620601407,
+      "length_finish_rate": 0.0053316272126252935,
+      "mean_completion_tokens": 107.54169332480274
+    }
+  },
+  "data": "data/processed/public-sft-v2/validation.jsonl",
+  "conversations": 1488
+}

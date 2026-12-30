@@ -1,0 +1,137 @@
+{
+  "scope": "Teacher-forced assistant targets from the pinned public SFT validation cache. Each model saw the same reference prefixes. Tool turns contain the tool_call marker. Per-token KL compares SFT to GRPO. These are not interactive task scores.",
+  "policies": {
+    "sft": {
+      "policy": "sft",
+      "targets": 77945,
+      "windows": 496,
+      "conversations": 150,
+      "token_acc": 0.9390082750657515,
+      "ce": 0.18062855264955358,
+      "elapsed": 106.59544062614441,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "torch": "2.8.0+cu128",
+      "adapter_sha256": "c55b2e6e39d3910997425ce94f569e05bc186412750b3f15524ae4d1fe36979c",
+      "manifest_sha256": "fdba3b110397ee86378af83b6917c823608c0c2810829264a221dc986eaad4e7",
+      "cache_hashes": {
+        "validation.ids.bin": "1dba84a6f86eef1d12c95abf7cdec152606a98a4ff50743b5f40eee3dcf448ae",
+        "validation.mask.bin": "565fad02d9d7e4176d1d0df11aa7d6aeeba8a81bb943b3e02837cce575b5627c",
+        "validation.index.json": "6d4bc706ae85efc4483c9f322c774c9a9275ca5491757f4188cc4fc8f92bcca8"
+      },
+      "output_sha256": "6b8e375518a57a165b9a88e87a7fbe3fab9eaabd14e983334f39f0873c415e49"
+    },
+    "grpo": {
+      "policy": "grpo",
+      "targets": 77945,
+      "windows": 496,
+      "conversations": 150,
+      "token_acc": 0.9392263775739303,
+      "ce": 0.1805984215070785,
+      "elapsed": 106.26431560516357,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "torch": "2.8.0+cu128",
+      "adapter_sha256": "c68fcdc9a88bb4b60fe88833b7e4615fa196478e7db1fc5f03573646633feebd",
+      "manifest_sha256": "fdba3b110397ee86378af83b6917c823608c0c2810829264a221dc986eaad4e7",
+      "cache_hashes": {
+        "validation.ids.bin": "1dba84a6f86eef1d12c95abf7cdec152606a98a4ff50743b5f40eee3dcf448ae",
+        "validation.mask.bin": "565fad02d9d7e4176d1d0df11aa7d6aeeba8a81bb943b3e02837cce575b5627c",
+        "validation.index.json": "6d4bc706ae85efc4483c9f322c774c9a9275ca5491757f4188cc4fc8f92bcca8"
+      },
+      "output_sha256": "a1d3fdac517fc92b5976212029d332739714e6cfbe5f62f26d290928cd46f4cd"
+    }
+  },
+  "paired": {
+    "sources": {
+      "Team-ACE/ToolACE": {
+        "conversations": 50,
+        "delta_pp_and_delta_ce": [
+          0.0777121541809139,
+          -0.0001385422948255578
+        ]
+      },
+      "Salesforce/APIGen-MT-5k": {
+        "conversations": 100,
+        "delta_pp_and_delta_ce": [
+          0.016780635147040316,
+          -2.0377155616792986e-05
+        ]
+      }
+    },
+    "pooled_delta_pp_and_delta_ce": [
+      0.021810250817884406,
+      -3.0131142475080148e-05
+    ],
+    "paired_stratified_bootstrap_20000_seed_20261211_95pct": [
+      [
+        -0.009271523178807948,
+        0.05285548536805466
+      ],
+      [
+        -0.00017211975516453416,
+        0.0001117230129479254
+      ]
+    ],
+    "all": {
+      "turns": 832,
+      "tokens": 77945,
+      "changed_turns": 146,
+      "changed_first": 4,
+      "changed_tokens": 203,
+      "mean_kl": 0.00019656821972836812,
+      "mean_tv": 0.0025195995327811425
+    },
+    "tool": {
+      "turns": 389,
+      "tokens": 25380,
+      "changed_turns": 5,
+      "changed_first": 0,
+      "changed_tokens": 10,
+      "mean_kl": 2.781589212002604e-05,
+      "mean_tv": 0.00032235248671127944
+    },
+    "text": {
+      "turns": 443,
+      "tokens": 52565,
+      "changed_turns": 141,
+      "changed_first": 4,
+      "changed_tokens": 193,
+      "mean_kl": 0.00027804703785259,
+      "mean_tv": 0.0035804980399485186
+    }
+  },
+  "span_records_sha256": "2f44237c0073aabdb2d68c0d283afa9c18ccfdc06b4acb0fe84aff98648008d9",
+  "merged_exports": {
+    "sft": {
+      "policy_version": "f96c7e93166e387614437728473e99e901fcdbda5791fff6418cb8b40b0868f7",
+      "weights": {
+        "model.safetensors": "27583c4e014a7d0187865b2c408dcad9463e7d4e87cd700c1f8348afcc7cfd3e"
+      },
+      "base_model": {
+        "name": "Qwen/Qwen3.5-2B",
+        "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+      },
+      "adapter_files": {
+        "adapter_model.safetensors": "c55b2e6e39d3910997425ce94f569e05bc186412750b3f15524ae4d1fe36979c",
+        "adapter_config.json": "a2ef6d2ca1d5ffd9c38a8ee88c14d3e573c4c85f2505e0b94f5301293711df28"
+      },
+      "dtype": "float32",
+      "merge_probe_max_abs_diff": 5.245208740234375e-06
+    },
+    "grpo": {
+      "policy_version": "8fb55f103849f9960cf5b05dba58879f8caecb7d9ab2ae95fdeaf15ecd209e3a",
+      "weights": {
+        "model.safetensors": "9f05f26c4cfc98730e6cbd52f5e27c00e325372f7d20f57dedf0de9b17429aaa"
+      },
+      "base_model": {
+        "name": "Qwen/Qwen3.5-2B",
+        "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+      },
+      "adapter_files": {
+        "adapter_model.safetensors": "c68fcdc9a88bb4b60fe88833b7e4615fa196478e7db1fc5f03573646633feebd",
+        "adapter_config.json": "76bc8bee2ed285d9c7df8b6d42535724be2ebcaabbefd5b5a3be617139ed6d15"
+      },
+      "dtype": "float32",
+      "merge_probe_max_abs_diff": 6.67572021484375e-06
+    }
+  }
+}

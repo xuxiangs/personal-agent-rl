@@ -1,0 +1,47 @@
+{
+  "steps": 2,
+  "nonzero_gradient_steps": 2,
+  "validation_ce_before": 12.417554037911552,
+  "validation_ce_after": 12.417555672781807,
+  "changed_adapter_tensors": 30,
+  "frozen_parameters_unchanged": true,
+  "checkpoint_reload_max_abs_diff": 0.0,
+  "input_tokens": 1221,
+  "supervised_tokens": 71,
+  "elapsed_seconds": 1.0251368999597616,
+  "train_wall_seconds": 0.3442009999998845,
+  "input_tokens_per_second": 3547.3458822037405,
+  "supervised_tokens_per_second": 206.27482197908728,
+  "padding_tokens": 0,
+  "padding_fraction": 0.0,
+  "peak_allocated_bytes": null,
+  "gpu_training_verified": false,
+  "test_fixture": true,
+  "selected_public_examples": {
+    "train": [
+      {
+        "id": "Team-ACE/ToolACE:6bda777c88d21e5a204703c1ee45597a8fa4f734:4182:user-turn:1",
+        "input_tokens": 399,
+        "target_tokens": 19
+      },
+      {
+        "id": "Team-ACE/ToolACE:6bda777c88d21e5a204703c1ee45597a8fa4f734:462:user-turn:5",
+        "input_tokens": 822,
+        "target_tokens": 52
+      }
+    ],
+    "validation": [
+      {
+        "id": "Team-ACE/ToolACE:6bda777c88d21e5a204703c1ee45597a8fa4f734:9354:user-turn:1",
+        "input_tokens": 457,
+        "target_tokens": 44
+      },
+      {
+        "id": "Team-ACE/ToolACE:6bda777c88d21e5a204703c1ee45597a8fa4f734:29:user-turn:5",
+        "input_tokens": 1258,
+        "target_tokens": 68
+      }
+    ]
+  },
+  "scope": "tiny random Qwen3.5; official tokenizer; public examples; CPU LoRA update/reload"
+}

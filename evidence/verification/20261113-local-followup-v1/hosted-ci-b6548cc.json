@@ -1,0 +1,172 @@
+{
+  "checked_on": "2026-11-13",
+  "repository": "xuxiangs/personal-agent-rl",
+  "commit": "b6548cccd2cd74a45d89a30388ac196fcf05856e",
+  "run_id": 43427157345,
+  "url": "https://github.com/xuxiangs/personal-agent-rl/actions/runs/43427157345",
+  "status": "completed",
+  "conclusion": "success",
+  "scope": "GitHub-hosted Windows and Ubuntu CPU checks; no deployment or remote GPU operations.",
+  "jobs": [
+    {
+      "id": 131891291679,
+      "name": "checks (ubuntu-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run astral-sh/setup-uv@v6",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Main lockfile consistency",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "vLLM runtime lockfile consistency",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Ruff format",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Ruff lint",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Type check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Documentation and source-text contract",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "CPU regression suite",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run astral-sh/setup-uv@v6",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "measured_log_lines": [
+        "2026-11-13T12:41:41.7883794Z Success: no issues found in 59 source files",
+        "2026-11-13T12:41:42.5214009Z   \"pairs_verified\": 14,",
+        "2026-11-13T12:41:42.5214968Z   \"markdown_files_checked\": 32,",
+        "2026-11-13T12:42:30.0525604Z TOTAL                                           3963    917   1274    220    75%",
+        "2026-11-13T12:42:30.0526462Z 249 passed in 46.05s"
+      ]
+    },
+    {
+      "id": 131891291924,
+      "name": "checks (windows-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run astral-sh/setup-uv@v6",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Main lockfile consistency",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "vLLM runtime lockfile consistency",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Ruff format",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Ruff lint",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Type check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Documentation and source-text contract",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "CPU regression suite",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run astral-sh/setup-uv@v6",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "measured_log_lines": [
+        "2026-11-13T12:41:46.6996770Z Success: no issues found in 59 source files",
+        "2026-11-13T12:41:48.1593105Z   \"pairs_verified\": 14,",
+        "2026-11-13T12:41:48.1593569Z   \"markdown_files_checked\": 32,",
+        "2026-11-13T12:43:05.8301829Z TOTAL                                           3963    917   1274    220    75%",
+        "2026-11-13T12:43:05.8302619Z 249 passed in 74.78s (0:01:14)"
+      ]
+    }
+  ]
+}

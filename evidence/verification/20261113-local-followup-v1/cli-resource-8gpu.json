@@ -1,0 +1,18 @@
+{
+  "profile": "h20_8gpu_split",
+  "configuration_valid": true,
+  "training_ready": false,
+  "training_blockers": [
+    "Public RL environment and optimizer adapters are pending",
+    "GPU/NCCL and full-model update acceptance are pending"
+  ],
+  "placement": "split",
+  "learner_world_size": 4,
+  "rollout_replicas": 2,
+  "worker_replicas": 1,
+  "sequences_per_update": 32,
+  "micro_steps_per_update": 8,
+  "topology_checked": false,
+  "nvlink_verified": false,
+  "unused_gpu_ids": []
+}

@@ -1,0 +1,91 @@
+{
+  "scope": "Local adapter smoke and teacher-forced next-token diagnostics only. No live user or judge. No new benchmark success rates.",
+  "scripted_tau2": {
+    "source_revision": "5bfa7e37b36656b37dc6d022156be6563c1007f3",
+    "pairs": 75,
+    "db_checks": 150,
+    "nl_assertions": 100,
+    "rollout_bytes": 0,
+    "offline_replay_matched": true,
+    "scripted_acceptance_only": true
+  },
+  "provenance": {
+    "sft": {
+      "model": {
+        "name": "Qwen/Qwen3.5-2B",
+        "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+      },
+      "adapter_sha256": "c55b2e6e39d3910997425ce94f569e05bc186412750b3f15524ae4d1fe36979c",
+      "device": "cuda",
+      "dtype": "torch.bfloat16",
+      "torch": "2.11.0+cu128",
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "tool_smoke_sha256": "95810b111d17a1a48ed9dbbea2224be4cdb5439fe4822f574353689f95cd8a06"
+    },
+    "grpo": {
+      "model": {
+        "name": "Qwen/Qwen3.5-2B",
+        "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+      },
+      "adapter_sha256": "c68fcdc9a88bb4b60fe88833b7e4615fa196478e7db1fc5f03573646633feebd",
+      "device": "cuda",
+      "dtype": "torch.bfloat16",
+      "torch": "2.11.0+cu128",
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "tool_smoke_sha256": "74abf8c361523be2d55f0e30aae2743d1058e99084a540defe068ce01e9b5a1c"
+    }
+  },
+  "validation": {
+    "cache_manifest_sha256": "4cb958d3aab0a2cb2f14acd2f64254ec1f22813c060a5cb7754750a7e81d5cfb",
+    "validation_index_sha256": "aeef543566f04a92515536a285012646e4367fbe721125457862ee4b1fc4a402",
+    "records_sha256": "fc591b8ceeb8e07a84cfd8c57925d4f846fbdb727e4f1b8ca659e491067aeec9",
+    "sample_seed": 20261211,
+    "scope": "First eligible assistant turn per conversation, length <=4096, target <=96, then 16 conversations sampled per source in sorted source order.",
+    "by_source": {
+      "Salesforce/APIGen-MT-5k": {
+        "examples": 16,
+        "target_tokens": 551,
+        "sft_hit_count": 514,
+        "grpo_hit_count": 516,
+        "sft_ce": 0.1859562950861216,
+        "grpo_ce": 0.18489742235782575,
+        "lower_grpo_ce": 8,
+        "higher_grpo_ce": 8,
+        "same_hit_count": 14
+      },
+      "Team-ACE/ToolACE": {
+        "examples": 16,
+        "target_tokens": 827,
+        "sft_hit_count": 793,
+        "grpo_hit_count": 792,
+        "sft_ce": 0.20996052310424784,
+        "grpo_ce": 0.20994718275804347,
+        "lower_grpo_ce": 7,
+        "higher_grpo_ce": 9,
+        "same_hit_count": 15
+      }
+    },
+    "pooled": {
+      "examples": 32,
+      "target_tokens": 1378,
+      "sft_hit_count": 1307,
+      "grpo_hit_count": 1308,
+      "sft_ce": 0.2003623158197866,
+      "grpo_ce": 0.1999309142671001,
+      "lower_grpo_ce": 15,
+      "higher_grpo_ce": 17,
+      "same_hit_count": 29
+    },
+    "paired_bootstrap": {
+      "method": "20000 stratified paired conversation draws, seed 20261211, GRPO minus SFT, percentile intervals",
+      "ce_nats_95": [
+        -0.0011667108131806288,
+        0.0002505302869824953
+      ],
+      "accuracy_pp_95": [
+        -0.14914243102162567,
+        0.3069838833461243
+      ]
+    }
+  }
+}

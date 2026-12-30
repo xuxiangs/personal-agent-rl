@@ -1,0 +1,96 @@
+{
+  "source_archives_sha256": {
+    "rl-summary-records.tar.gz": "a635126840d88841fb05b67471ebb9b3a2bb6415037e484df113684e32398f04",
+    "final-grpo-checkpoint.tar.gz": "cf6e066abe929bb84acf5843a8330a327ee81ab4869be62b9864ec26308fe4c3"
+  },
+  "sft_adapter_sha256": "c55b2e6e39d3910997425ce94f569e05bc186412750b3f15524ae4d1fe36979c",
+  "grpo_adapter_sha256": "c68fcdc9a88bb4b60fe88833b7e4615fa196478e7db1fc5f03573646633feebd",
+  "rounds": [
+    {
+      "round": 1,
+      "manifest_sha256": "87eaf65e93d52fcd6722977a98a8e52f974c34bdebbcefb2702a79c47dfee273",
+      "candidate_turns": 350,
+      "consumed_turns": 64,
+      "candidate_action_tokens": 32451,
+      "consumed_action_tokens": 5953,
+      "positive_episodes": 9,
+      "negative_episodes": 11,
+      "mean_clip_fraction_weighted": 0.0010078951789013943
+    },
+    {
+      "round": 2,
+      "manifest_sha256": "319231ce986c19c71fc670af46a7c7b0fae485ef057e5b1df78823e31cda5724",
+      "candidate_turns": 640,
+      "consumed_turns": 64,
+      "candidate_action_tokens": 60791,
+      "consumed_action_tokens": 5161,
+      "positive_episodes": 17,
+      "negative_episodes": 27,
+      "mean_clip_fraction_weighted": 0.00038752179810114316
+    },
+    {
+      "round": 3,
+      "manifest_sha256": "7be175a3e7c2b8047e526cd98d10977d36930acb9a0831c61ffb979b661c45c4",
+      "candidate_turns": 616,
+      "consumed_turns": 64,
+      "candidate_action_tokens": 60502,
+      "consumed_action_tokens": 4992,
+      "positive_episodes": 19,
+      "negative_episodes": 16,
+      "mean_clip_fraction_weighted": 0.0018028846153846155
+    },
+    {
+      "round": 4,
+      "manifest_sha256": "d35edff96fa672913de3954f78e74908b68380dd9ffb95e0a54773d49f68aa9e",
+      "candidate_turns": 584,
+      "consumed_turns": 64,
+      "candidate_action_tokens": 50419,
+      "consumed_action_tokens": 5371,
+      "positive_episodes": 19,
+      "negative_episodes": 21,
+      "mean_clip_fraction_weighted": 0.0003723701359150996
+    }
+  ],
+  "training_config": {
+    "seed": 42,
+    "clip_low": 0.2,
+    "clip_high": 0.28,
+    "kl_beta": 0.01,
+    "length_bucket_size": 128,
+    "fused_optimizer": true,
+    "expected_world_size": 1,
+    "test_fixture": false,
+    "max_updates": 8,
+    "model": {
+      "name": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+    },
+    "max_length": 16384,
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "gradient_checkpointing": true,
+    "micro_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "epochs": 1,
+    "learning_rate": 2e-06,
+    "weight_decay": 0.0,
+    "warmup_ratio": 0,
+    "max_grad_norm": 1.0,
+    "lora": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0,
+      "target_modules": ".*language_model\\.layers\\.[0-9]+\\..*\\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|in_proj_a|in_proj_b|out_proj|gate_proj|up_proj|down_proj)"
+    }
+  },
+  "scope": "Candidate totals from archived training manifests. Turn counts derived from nonempty single-device batches, one epoch and the update cap. Consumed token counts verified against all step metrics. Per-trajectory visits were not recorded.",
+  "totals": {
+    "candidate_turns": 2190,
+    "consumed_turns": 256,
+    "candidate_action_tokens": 204163,
+    "consumed_action_tokens": 21477,
+    "positive_episodes": 64,
+    "negative_episodes": 75
+  }
+}

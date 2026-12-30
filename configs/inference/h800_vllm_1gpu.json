@@ -1,0 +1,20 @@
+{
+  "vllm_version": "0.33.0",
+  "model": "Qwen/Qwen3.5-2B",
+  "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "served_model_name": "router-base-15852e8",
+  "host": "127.0.0.1",
+  "port": 8001,
+  "gpu_ids": [0],
+  "tensor_parallel_size": 1,
+  "max_model_len": 16384,
+  "max_num_seqs": 16,
+  "max_num_batched_tokens": 8192,
+  "gpu_memory_utilization": 0.80,
+  "dtype": "bfloat16",
+  "enable_prefix_caching": true,
+  "enable_chunked_prefill": true,
+  "async_scheduling": true,
+  "language_model_only": true,
+  "tool_call_parser": "qwen3_xml"
+}

@@ -1,0 +1,45 @@
+{
+  "model": {
+    "name": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+  },
+  "template_kwargs": {
+    "enable_thinking": false
+  },
+  "sample_mode": "user_turn",
+  "seed": 42,
+  "max_length": 8192,
+  "train_source_limits": {
+    "Salesforce/APIGen-MT-5k": 1000,
+    "Team-ACE/ToolACE": 500
+  },
+  "validation_source_limits": {
+    "Salesforce/APIGen-MT-5k": 100,
+    "Team-ACE/ToolACE": 50
+  },
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "attention_implementation": "sdpa",
+  "gradient_checkpointing": true,
+  "micro_batch_size": 2,
+  "gradient_accumulation_steps": 1,
+  "data_workers": 1,
+  "prefetch_factor": 2,
+  "pin_memory": true,
+  "length_bucket_size": 128,
+  "fused_optimizer": true,
+  "epochs": 1,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.03,
+  "max_grad_norm": 1.0,
+  "eval_samples": 32,
+  "save_steps": 100,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": ".*language_model\\.layers\\.[0-9]+\\..*\\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|in_proj_a|in_proj_b|out_proj|gate_proj|up_proj|down_proj)"
+  },
+  "expected_world_size": 8
+}

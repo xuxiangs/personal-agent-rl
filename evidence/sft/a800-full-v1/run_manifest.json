@@ -1,0 +1,82 @@
+{
+  "config": {
+    "model": {
+      "name": "Qwen/Qwen3.5-2B",
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+    },
+    "template_kwargs": {
+      "enable_thinking": false
+    },
+    "sample_mode": "user_turn",
+    "seed": 42,
+    "max_length": 8192,
+    "train_source_limits": {
+      "Salesforce/APIGen-MT-5k": 3770,
+      "Team-ACE/ToolACE": 9620
+    },
+    "validation_source_limits": {
+      "Salesforce/APIGen-MT-5k": 100,
+      "Team-ACE/ToolACE": 50
+    },
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "attention_implementation": "sdpa",
+    "gradient_checkpointing": true,
+    "micro_batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "data_workers": 2,
+    "prefetch_factor": 2,
+    "pin_memory": true,
+    "length_bucket_size": 128,
+    "fused_optimizer": true,
+    "epochs": 1,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.03,
+    "max_grad_norm": 1.0,
+    "eval_samples": 256,
+    "eval_steps": 100,
+    "save_steps": 100,
+    "lora": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": ".*language_model\\.layers\\.[0-9]+\\..*\\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|in_proj_a|in_proj_b|out_proj|gate_proj|up_proj|down_proj)"
+    },
+    "expected_world_size": 1
+  },
+  "max_steps": 1787,
+  "test_fixture": false,
+  "dataset_manifest_sha256": "53bd8d8f34561963b6e5bf57812bdc5999ce1952e0e65d6adee724b128e74f71",
+  "dataset_files": {
+    "train.ids.bin": "df20b8d8619a3a4da1946b866c96fa86b42dfdc88714f8fa8e3a5c12bfd35ca0",
+    "train.mask.bin": "71fcf565984db5474a8236217686f4397000de8f076a33bcf4aaf2713ffe8133",
+    "train.index.json": "f5721f551c2e76f0a14aa3c65e06824e2acb6b6f5d518835e23e668c5d4f992e",
+    "validation.ids.bin": "1dba84a6f86eef1d12c95abf7cdec152606a98a4ff50743b5f40eee3dcf448ae",
+    "validation.mask.bin": "565fad02d9d7e4176d1d0df11aa7d6aeeba8a81bb943b3e02837cce575b5627c",
+    "validation.index.json": "c3be8d9c07a97cb67e5e85935c47cdaaec187e345dff21cd4e3e9653f2831e06"
+  },
+  "tokenizer_sha256": "17dc36ee4537689be7bdb74523a03fb20835f9e5ab9392c807e09aa6b13cadff",
+  "dataset_format": "assistant_target_cache_v1",
+  "model": {
+    "name": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+  },
+  "trainable_parameters": 16819200,
+  "total_parameters": 2230060864,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  },
+  "device": "cuda:0",
+  "world_size": 1,
+  "distributed_backend": null,
+  "global_batch_windows": 16,
+  "zero_loss_tail_windows_per_epoch": 0,
+  "cuda_version": "13.2",
+  "gpu_name": "NVIDIA A800-SXM4-80GB",
+  "benchmark_overlap_audit": "pending",
+  "resumed_from": null
+}

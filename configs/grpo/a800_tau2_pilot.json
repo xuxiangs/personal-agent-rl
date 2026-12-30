@@ -1,0 +1,31 @@
+{
+  "model": {
+    "name": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+  },
+  "max_length": 8192,
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "attention_implementation": "sdpa",
+  "gradient_checkpointing": true,
+  "micro_batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "epochs": 1,
+  "learning_rate": 5e-06,
+  "weight_decay": 0.0,
+  "warmup_ratio": 0,
+  "max_grad_norm": 1.0,
+  "clip_low": 0.2,
+  "clip_high": 0.28,
+  "kl_beta": 0,
+  "length_bucket_size": 128,
+  "fused_optimizer": true,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0,
+    "target_modules": ".*language_model\\.layers\\.[0-9]+\\..*\\.(q_proj|k_proj|v_proj|o_proj|in_proj_qkv|in_proj_z|in_proj_a|in_proj_b|out_proj|gate_proj|up_proj|down_proj)"
+  },
+  "expected_world_size": 1,
+  "max_updates": 8
+}

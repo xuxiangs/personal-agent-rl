@@ -1,0 +1,165 @@
+{
+  "checked_on": "2026-11-13",
+  "scope": "Local Windows and WSL Ubuntu 22.04 CPU verification of the existing worktree; no remote host operations.",
+  "source_hashes": "checked-source-sha256.json",
+  "source_files_verified_unchanged_after_tests": 109,
+  "windows": {
+    "environment": "manifest-and-environment.json",
+    "pytest": {
+      "command": "uv run --frozen --extra sft --extra llm pytest -q",
+      "passed": 249,
+      "warnings": 0,
+      "seconds": 138.44,
+      "log": "pytest-windows.log"
+    },
+    "mypy": {
+      "command": "uv run --no-sync mypy",
+      "source_files": 59,
+      "passed": true,
+      "log": "mypy-windows.log"
+    },
+    "ruff_format": {
+      "command": "uvx ruff@0.17.4 format --check .",
+      "passed": true,
+      "log": "ruff-format.log"
+    },
+    "ruff_lint": {
+      "command": "uvx ruff@0.17.4 check .",
+      "passed": true,
+      "log": "ruff-check.log"
+    },
+    "console_help": {
+      "command_pattern": "<installed pa-rl-* command> --help",
+      "passed": 21,
+      "failed": 0,
+      "record": "cli-help.json"
+    },
+    "pre_commit": {
+      "install_command": "uvx pre-commit install",
+      "command": "uvx pre-commit run --all-files",
+      "installed": true,
+      "passed_hooks": 4,
+      "log": "pre-commit-windows.log",
+      "final_worktree_check": {
+        "command": "uvx pre-commit run --files <all existing tracked and untracked non-ignored files>",
+        "worktree_files_checked": 206,
+        "returncode": 0,
+        "passed_hooks": 4,
+        "log": "pre-commit-worktree-final.log"
+      }
+    }
+  },
+  "linux": {
+    "environment": "environment-wsl.json",
+    "environment_isolation": "UV_PROJECT_ENVIRONMENT and MYPY_CACHE_DIR point outside the Windows checkout; CUDA_VISIBLE_DEVICES is empty.",
+    "pytest": {
+      "command": "uv run --frozen --extra sft --extra llm pytest -q --cov --cov-report=term --cov-report=json:results/verification/20261113-local-followup-v1/coverage-wsl.json -o cache_dir=<linux-pytest-cache>",
+      "passed": 249,
+      "warnings": 1,
+      "seconds": 78.75,
+      "log": "pytest-wsl.log"
+    },
+    "coverage_totals": {
+      "covered_lines": 3046,
+      "num_statements": 3963,
+      "percent_covered": 74.58468588886767,
+      "percent_covered_display": "75",
+      "missing_lines": 917,
+      "excluded_lines": 8,
+      "percent_statements_covered": 76.86096391622509,
+      "percent_statements_covered_display": "77",
+      "num_branches": 1274,
+      "num_partial_branches": 220,
+      "covered_branches": 860,
+      "missing_branches": 414,
+      "percent_branches_covered": 67.50392464678178,
+      "percent_branches_covered_display": "68"
+    },
+    "mypy": {
+      "command": "uv run --frozen --extra sft --extra llm mypy",
+      "source_files": 59,
+      "passed": true,
+      "log": "mypy-wsl.log"
+    },
+    "ruff_format": {
+      "command": "uvx ruff@0.17.4 format --check .",
+      "passed": true,
+      "log": "wsl-ruff-format.log"
+    },
+    "ruff_lint": {
+      "command": "uvx ruff@0.17.4 check .",
+      "passed": true,
+      "log": "wsl-ruff-check.log"
+    },
+    "console_help": {
+      "command_pattern": "<installed pa-rl-* command> --help",
+      "passed": 21,
+      "failed": 0,
+      "record": "cli-help-wsl.json"
+    },
+    "warning": "The local WSL driver reports CUDA driver version 12080, below the locked Linux Torch wheel requirement. All CPU tests passed; local CUDA execution was not verified."
+  },
+  "lockfiles": {
+    "command": "uv lock --check --offline",
+    "runtime_command": "uv lock --check --offline --project runtime/vllm",
+    "passed_on": [
+      "Windows",
+      "WSL Ubuntu 22.04"
+    ],
+    "root_packages": 98,
+    "runtime_packages": 206
+  },
+  "documentation": {
+    "command": "uv run --no-sync python tools/verify_docs.py",
+    "pairs": 14,
+    "markdown_files": 32,
+    "python_files": 102,
+    "errors": [],
+    "final_log": "docs-final.log",
+    "focused_regression_command": "uv run --no-sync pytest -q tests/test_documentation.py",
+    "focused_regressions_passed": 6,
+    "focused_regression_log": "pytest-documentation-final.log"
+  },
+  "cpu_acceptance": {
+    "command": "uv run --no-sync pa-rl-validate-sft-cpu --config configs/sft/h20_1gpu.json --dataset data/cached/qwen35-userturn-v1 --output results/sft/cpu-manifest-20261113-v1",
+    "record": "../../sft/cpu-manifest-20261113-v1/acceptance.json",
+    "fixture_model_matches_config": true,
+    "updates": 2,
+    "changed_adapter_tensors": 30,
+    "frozen_parameters_unchanged": true,
+    "checkpoint_reload_max_abs_diff": 0.0
+  },
+  "distributed_acceptance": {
+    "command": "uv run --no-sync pa-rl-validate-sft-distributed --acceptance-root results/sft/cpu-manifest-20261113-v1 --output results/sft/cpu-ddp-manifest-20261113-v1",
+    "record": "../../sft/cpu-ddp-manifest-20261113-v1/acceptance.json",
+    "backend": "gloo",
+    "world_size": 2,
+    "updates_per_run": 2,
+    "supervised_tokens_per_run": 142,
+    "adapter_max_abs_diff": 0.0
+  },
+  "resource_cli": {
+    "profiles": [
+      "configs/resources/h20_1gpu.json",
+      "configs/resources/h20_8gpu_split.json"
+    ],
+    "configuration_valid": true,
+    "topology_checked": false,
+    "training_ready": false,
+    "records": [
+      "cli-resource-1gpu.json",
+      "cli-resource-8gpu.json"
+    ]
+  },
+  "hosted_ci": {
+    "commit": "b6548cccd2cd74a45d89a30388ac196fcf05856e",
+    "conclusion": "success",
+    "record": "hosted-ci-b6548cc.json",
+    "url": "https://github.com/xuxiangs/personal-agent-rl/actions/runs/43427157345",
+    "passed_tests_per_platform": 249,
+    "coverage_percent_rounded": 75
+  },
+  "gpu_verification_performed": false,
+  "remote_training_modified": false,
+  "log_normalization": "Repository and Linux virtual-environment absolute paths are replaced with placeholders in retained pytest logs; raw logs remain in results/verification/20261113-local-followup-v1."
+}

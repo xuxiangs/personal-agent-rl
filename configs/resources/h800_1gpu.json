@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "name": "h800_1gpu",
+  "hardware": {
+    "gpu_model": "H800",
+    "memory_gb_per_gpu": 80,
+    "gpu_count": 1,
+    "require_nvlink": false
+  },
+  "placement": "colocated",
+  "learner": {
+    "gpus": [
+      0
+    ],
+    "strategy": "single"
+  },
+  "rollout": {
+    "gpus": [
+      0
+    ],
+    "tensor_parallel": 1
+  },
+  "worker": {
+    "backend": "api",
+    "gpus": [],
+    "tensor_parallel": 1
+  },
+  "schedule": {
+    "mode": "sync",
+    "max_policy_lag": 0
+  },
+  "batch": {
+    "prompts": 8,
+    "samples_per_prompt": 4,
+    "micro_batch_per_gpu": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "pairs_verified": 15,
+  "markdown_files_checked": 34,
+  "python_files_checked": 121,
+  "errors": [],
+  "semantic_review": "Reviewed file hashes track translation approval; structural checks compare technical content."
+}

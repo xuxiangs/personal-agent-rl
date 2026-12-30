@@ -1,0 +1,105 @@
+{
+  "checked_at_utc": "2026-11-13T19:38:13.356807+00:00",
+  "base_commit": "48c9351ef6958f0dc79177733e9f50adf5362b1d",
+  "branch": "new/tau2-grpo-loop",
+  "source_hash_format": "SHA-256 of file bytes with CRLF normalized to LF",
+  "checks": {
+    "windows_cpu": {
+      "command": "uv run --no-sync pytest -q --cov --cov-report=term",
+      "passed": 289,
+      "skipped": 7,
+      "skip_scope": "Optional official tau2 runtime/source unavailable in the main environment; covered separately",
+      "coverage_percent": 73,
+      "log": "windows-pytest.txt"
+    },
+    "windows_public": {
+      "command": "runtime/tau2/.venv/Scripts/python.exe -m pytest -q tests/test_tau2_official.py tests/test_tau2_collection.py tests/test_api_budget.py tests/test_grpo_loop.py",
+      "passed": 25,
+      "log": "windows-public.txt"
+    },
+    "wsl_public": {
+      "command": "Python 3.12 isolated tau2 runtime: same four public test modules",
+      "platform": "WSL Ubuntu 22.04",
+      "passed": 25,
+      "log": "wsl-public.txt"
+    },
+    "format": {
+      "command": "uvx ruff@0.17.4 format --check .",
+      "status": "passed",
+      "log": "ruff-format.txt"
+    },
+    "lint": {
+      "command": "uvx ruff@0.17.4 check .",
+      "status": "passed",
+      "log": "ruff-lint.txt"
+    },
+    "types": {
+      "command": "uv run --no-sync ty check",
+      "status": "passed",
+      "log": "ty.txt"
+    },
+    "documentation": {
+      "command": "uv run --no-sync python tools/verify_docs.py",
+      "status": "passed",
+      "pairs": 15,
+      "markdown_files": 34,
+      "log": "docs.json"
+    },
+    "lockfiles": {
+      "commands": [
+        "uv lock --check",
+        "uv lock --check --project runtime/vllm",
+        "uv lock --check --project runtime/tau2"
+      ],
+      "status": "passed"
+    },
+    "new_console_commands": {
+      "commands": [
+        "pa-rl-prepare-tau2 --help",
+        "pa-rl-collect-tau2 --help",
+        "pa-rl-run-grpo-loop --help"
+      ],
+      "status": "passed",
+      "scope": "Installed entry-point argument parsing in isolated Windows runtime"
+    }
+  },
+  "provider": {
+    "status": "passed",
+    "user_model": "gpt-4.1-mini-2025-04-14",
+    "judge_model": "gpt-4.1",
+    "user_response_nonempty": true,
+    "public_training_task": "0",
+    "judge_cases": [
+      {
+        "expected": true,
+        "actual": true
+      },
+      {
+        "expected": false,
+        "actual": false
+      }
+    ],
+    "accounting": "Public input/output rates with 7.3 CNY/USD and conservative 2x group multiplier; not a provider settlement receipt",
+    "scope": "One official user-simulator response and two controlled judge checks; no GPU training or policy rollout",
+    "limit_cny": 30,
+    "cumulative_accounted_cny": 0.07820927999999999,
+    "retained_unknown_usage_cny": 0.31927279999999997,
+    "remaining_after_reservations_cny": 29.60251792,
+    "failed_dated_judge_requests": 2,
+    "ledger_sha256": "db41470ff3f4f7c9f29b47dd979df3a3c96100706541e4457817d208fd093290"
+  },
+  "evidence_scope": [
+    "Official pinned public task tools/database mutations/reward composition with scripted actor/user/judge callbacks",
+    "Two real tiny-model CPU update/export rounds on synthetic token sequences, fresh-policy logprob recomputation, and Adam step-state continuation",
+    "Process-double controller tests for publication, recovery, occupied-GPU refusal, and alignment rejection",
+    "Live metered provider user generation and controlled positive/negative NL judge checks"
+  ],
+  "pending": [
+    "Actual full-model vLLM public trajectories on A800",
+    "Actual GPU GRPO collect/update/republication loop and sampler/learner alignment",
+    "Before/after task-success measurement",
+    "Hosted CI for the feature branch"
+  ],
+  "a800_actions_this_integration": "None; active SFT, queued export/evaluation, code, environments, and processes unchanged",
+  "budget_handoff": "Pending; local canonical ledger remains the sole ledger and has not been copied or frozen"
+}

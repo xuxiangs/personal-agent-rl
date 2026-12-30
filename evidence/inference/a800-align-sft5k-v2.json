@@ -1,0 +1,133 @@
+{
+  "export": "runs/export/router-sft-a800-5k-v2-fp32",
+  "policy_version": "5ace1f6d0cc4b36ccde65ce1f4efbee1f4335da5929be80d51c1ccbdc4016d2e",
+  "served_model_name": "router-sft-5ace1f6d0cc4",
+  "base_model": {
+    "name": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+  },
+  "adapter": "runs/sft/a800-5k-v2/adapter",
+  "attention_implementation": "sdpa",
+  "samples": 64,
+  "response_tokens": 2565,
+  "finish_reasons": {
+    "stop": 64
+  },
+  "sampling": {
+    "model": "router-sft-5ace1f6d0cc4",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_tokens": 256,
+    "seed": 0,
+    "top_k": -1,
+    "min_p": 0.0,
+    "repetition_penalty": 1.0,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0,
+    "logprobs_mode": "raw_logprobs"
+  },
+  "variant_seconds": {
+    "served_weights_bf16": 62.88841548800701,
+    "learner_bf16_autocast": 11.65549015297438,
+    "reference_fp32_ieee": 72.70105567702558
+  },
+  "comparisons": {
+    "served_weights_bf16_vs_sampler": {
+      "tokens": 2565,
+      "sequences": 64,
+      "mean_signed_diff": -0.0007111964509304102,
+      "mean_abs_diff": 0.011175692535673262,
+      "p50_abs_diff": 0.00012159347534179688,
+      "p99_abs_diff": 0.12387624740600588,
+      "max_abs_diff": 0.34134364128112793,
+      "sequence_abs_sum_diff_mean": 0.11789435409685434,
+      "sequence_abs_sum_diff_max": 0.48051333682087716,
+      "ratio_outside_clip_fraction": 0.0011695906432748538,
+      "ratio_max": 1.264588702545321,
+      "ratio_min": 0.7108146009916626,
+      "clip": 0.2,
+      "k3_kl_mean": 0.000453068657565652
+    },
+    "learner_bf16_autocast_vs_sampler": {
+      "tokens": 2565,
+      "sequences": 64,
+      "mean_signed_diff": -0.0008123808695294569,
+      "mean_abs_diff": 0.010838765387133483,
+      "p50_abs_diff": 0.00013247388415038586,
+      "p99_abs_diff": 0.12631806135177673,
+      "max_abs_diff": 0.25913000106811523,
+      "sequence_abs_sum_diff_mean": 0.125388485397683,
+      "sequence_abs_sum_diff_max": 0.9402643478024402,
+      "ratio_outside_clip_fraction": 0.0027290448343079924,
+      "ratio_max": 1.2958022495553223,
+      "ratio_min": 0.7921008504576418,
+      "clip": 0.2,
+      "k3_kl_mean": 0.00045644849474423465
+    },
+    "reference_fp32_ieee_vs_sampler": {
+      "tokens": 2565,
+      "sequences": 64,
+      "mean_signed_diff": -0.001009941626761655,
+      "mean_abs_diff": 0.008773256657674965,
+      "p50_abs_diff": 0.0003782277926802635,
+      "p99_abs_diff": 0.09706589221954366,
+      "max_abs_diff": 0.19047164916992188,
+      "sequence_abs_sum_diff_mean": 0.09643019747034642,
+      "sequence_abs_sum_diff_max": 0.5038899229266462,
+      "ratio_outside_clip_fraction": 0.0,
+      "ratio_max": 1.1931770383584879,
+      "ratio_min": 0.8265691913195647,
+      "clip": 0.2,
+      "k3_kl_mean": 0.00023233473346429437
+    },
+    "served_weights_bf16_vs_reference_fp32_ieee": {
+      "tokens": 2565,
+      "sequences": 64,
+      "mean_signed_diff": 0.0002987451758312448,
+      "mean_abs_diff": 0.008962665354831912,
+      "p50_abs_diff": 0.00040233880281448364,
+      "p99_abs_diff": 0.09453874588012712,
+      "max_abs_diff": 0.21644878387451172,
+      "sequence_abs_sum_diff_mean": 0.07635051073089638,
+      "sequence_abs_sum_diff_max": 0.36650382102743606,
+      "ratio_outside_clip_fraction": 0.0,
+      "ratio_max": 1.1520786428091616,
+      "ratio_min": 0.8053737819910884,
+      "clip": 0.2,
+      "k3_kl_mean": 0.00023582496246386486
+    },
+    "learner_bf16_autocast_vs_reference_fp32_ieee": {
+      "tokens": 2565,
+      "sequences": 64,
+      "mean_signed_diff": 0.00019756075723219806,
+      "mean_abs_diff": 0.00925859560326301,
+      "p50_abs_diff": 0.0004165712743997574,
+      "p99_abs_diff": 0.09955317497253426,
+      "max_abs_diff": 0.2124183177947998,
+      "sequence_abs_sum_diff_mean": 0.09045205230221798,
+      "sequence_abs_sum_diff_max": 0.7236856108429492,
+      "ratio_outside_clip_fraction": 0.0003898635477582846,
+      "ratio_max": 1.230785775443475,
+      "ratio_min": 0.8086263640085506,
+      "clip": 0.2,
+      "k3_kl_mean": 0.000260738833671665
+    },
+    "sampler_vs_reference_fp32_ieee": {
+      "tokens": 2565,
+      "sequences": 64,
+      "mean_signed_diff": 0.001009941626761655,
+      "mean_abs_diff": 0.008773256657674965,
+      "p50_abs_diff": 0.0003782277926802635,
+      "p99_abs_diff": 0.09706589221954366,
+      "max_abs_diff": 0.19047164916992188,
+      "sequence_abs_sum_diff_mean": 0.09643019747034642,
+      "sequence_abs_sum_diff_max": 0.5038899229266462,
+      "ratio_outside_clip_fraction": 0.0003898635477582846,
+      "ratio_max": 1.2098200737479268,
+      "ratio_min": 0.8380985954739365,
+      "clip": 0.2,
+      "k3_kl_mean": 0.00023617256708860035
+    }
+  },
+  "scope": "one frozen policy; vLLM raw sampled logprobs versus Transformers recomputation on identical token IDs"
+}

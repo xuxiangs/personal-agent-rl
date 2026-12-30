@@ -1,0 +1,150 @@
+{
+  "scope": "one A800; full Qwen3.5-2B; BF16 LoRA; configs/sft/h20_1gpu.json with save_steps=2, eval_steps=2, eval_samples=8; max_steps=4; cache qwen35-userturn-v1",
+  "runs": {
+    "full": "uninterrupted",
+    "full2": "identical uninterrupted repeat",
+    "resumed": "resumed from full/checkpoint-000002"
+  },
+  "resumed_from": {
+    "checkpoint": "checkpoint-000002",
+    "step": 2
+  },
+  "gpu_name": "NVIDIA A800-SXM4-80GB",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  },
+  "adapter_tensors": 372,
+  "adapter_max_abs_value": 0.022216156125068665,
+  "final_adapter_max_abs_diff": {
+    "full_vs_resumed": 6.981112528592348e-05,
+    "full_vs_full2": 0.0004047099209856242
+  },
+  "step2_checkpoint_max_abs_diff": {
+    "full_vs_full2": 0.00034457052242942154
+  },
+  "metrics": {
+    "full": [
+      {
+        "step": 1,
+        "epoch": 0,
+        "train_ce": 0.2293644574659166,
+        "target_tokens": 3397,
+        "grad_norm": 0.9677651524543762,
+        "next_learning_rate": 7.500000000000001e-05
+      },
+      {
+        "step": 2,
+        "epoch": 0,
+        "train_ce": 0.2381546645372358,
+        "target_tokens": 2271,
+        "grad_norm": 1.2997065782546997,
+        "next_learning_rate": 5e-05,
+        "validation_ce": 0.1932367547882035
+      },
+      {
+        "step": 3,
+        "epoch": 0,
+        "train_ce": 0.23545816790798965,
+        "target_tokens": 2443,
+        "grad_norm": 0.963875412940979,
+        "next_learning_rate": 2.5e-05
+      },
+      {
+        "step": 4,
+        "epoch": 0,
+        "train_ce": 0.33269351597554137,
+        "target_tokens": 2563,
+        "grad_norm": 1.0605342388153076,
+        "next_learning_rate": 0.0,
+        "validation_ce": 0.19699984181298863
+      }
+    ],
+    "full2": [
+      {
+        "step": 1,
+        "epoch": 0,
+        "train_ce": 0.2293644574659166,
+        "target_tokens": 3397,
+        "grad_norm": 0.9674880504608154,
+        "next_learning_rate": 7.500000000000001e-05
+      },
+      {
+        "step": 2,
+        "epoch": 0,
+        "train_ce": 0.23826689827237452,
+        "target_tokens": 2271,
+        "grad_norm": 1.2877485752105713,
+        "next_learning_rate": 5e-05,
+        "validation_ce": 0.19507031497979424
+      },
+      {
+        "step": 3,
+        "epoch": 0,
+        "train_ce": 0.2355090097184558,
+        "target_tokens": 2443,
+        "grad_norm": 0.9628574252128601,
+        "next_learning_rate": 2.5e-05
+      },
+      {
+        "step": 4,
+        "epoch": 0,
+        "train_ce": 0.33225391044125535,
+        "target_tokens": 2563,
+        "grad_norm": 1.0598407983779907,
+        "next_learning_rate": 0.0,
+        "validation_ce": 0.19419000858304475
+      }
+    ],
+    "resumed": [
+      {
+        "step": 3,
+        "epoch": 0,
+        "train_ce": 0.23545816790798965,
+        "target_tokens": 2443,
+        "grad_norm": 0.9642607569694519,
+        "next_learning_rate": 2.5e-05
+      },
+      {
+        "step": 4,
+        "epoch": 0,
+        "train_ce": 0.3326032611014924,
+        "target_tokens": 2563,
+        "grad_norm": 1.0609186887741089,
+        "next_learning_rate": 0.0,
+        "validation_ce": 0.19449722666447164
+      }
+    ]
+  },
+  "results": {
+    "full": {
+      "steps": 4,
+      "validation_ce_before": 0.19354302356397796,
+      "validation_ce_after": 0.19699984181298863,
+      "checkpoint_reload_max_abs_diff": 0.0,
+      "input_tokens": 328579,
+      "supervised_tokens": 10674,
+      "peak_allocated_bytes": 10410151936
+    },
+    "full2": {
+      "steps": 4,
+      "validation_ce_before": 0.19354302356397796,
+      "validation_ce_after": 0.19419000858304475,
+      "checkpoint_reload_max_abs_diff": 0.0,
+      "input_tokens": 328579,
+      "supervised_tokens": 10674,
+      "peak_allocated_bytes": 10410151936
+    },
+    "resumed": {
+      "steps": 4,
+      "validation_ce_before": 0.19354302356397796,
+      "validation_ce_after": 0.19449722666447164,
+      "checkpoint_reload_max_abs_diff": 0.0,
+      "input_tokens": 328579,
+      "supervised_tokens": 10674,
+      "peak_allocated_bytes": 10410151424
+    }
+  }
+}

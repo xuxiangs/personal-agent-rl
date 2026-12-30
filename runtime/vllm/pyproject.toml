@@ -1,0 +1,11 @@
+[project]
+name = "pa-rl-vllm-runtime"
+version = "0.1.0"
+requires-python = ">=3.11,<3.15"
+dependencies = ["vllm==0.33.0", "pa-rl"]
+
+[tool.uv.sources]
+pa-rl = { path = "../..", editable = true }
+
+[tool.uv]
+environments = ["sys_platform == 'linux'"]

@@ -1,0 +1,43 @@
+{
+  "source_root": "data/environments/tau2-execution-v1",
+  "domain": "retail",
+  "split": "validation",
+  "group_size": 1,
+  "tasks_per_round": 15,
+  "concurrency": 1,
+  "max_steps": 100,
+  "max_length": 16384,
+  "max_response_tokens": 512,
+  "episode_timeout": 600,
+  "seed": 42,
+  "budget_file": "results/grpo/api-budget-20261113-v1.json",
+  "api_budget_cny": 30,
+  "user": {
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "max_tokens": 512,
+    "timeout": 60,
+    "usd_to_cny": 7.3,
+    "billing_multiplier": 2,
+    "model": "deepseek-flash",
+    "input_usd_per_million": 0.3,
+    "output_usd_per_million": 1.2,
+    "max_attempts": 3,
+    "retry_delay_seconds": 10,
+    "disable_thinking": true
+  },
+  "judge": {
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "max_tokens": 512,
+    "timeout": 60,
+    "usd_to_cny": 7.3,
+    "billing_multiplier": 2,
+    "model": "deepseek-flash",
+    "input_usd_per_million": 0.3,
+    "output_usd_per_million": 1.2,
+    "max_attempts": 3,
+    "retry_delay_seconds": 10,
+    "disable_thinking": true
+  }
+}

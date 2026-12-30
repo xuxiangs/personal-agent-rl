@@ -1,0 +1,2427 @@
+{
+  "protocol": {
+    "domain": "Retail",
+    "official_source_revision": "5bfa7e37b36656b37dc6d022156be6563c1007f3",
+    "split": "validation",
+    "tasks": 15,
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "training_seeds": [
+      42
+    ],
+    "simulator_and_judge": "deepseek-flash",
+    "shared_opening": true,
+    "matched_across_all_four": 75,
+    "valid_episodes": 300,
+    "planned_attempts": 300,
+    "actual_attempts": 304,
+    "first_pass_valid": 296,
+    "training_and_test_disjoint_validation": true,
+    "note": "Within each seed, one cached user response per validation task across all four concurrent agents. Request signatures and first agent prompt tokens checked. Later turns and judges remain stochastic. No official test rerun.",
+    "bootstrap": "50,000 resamples of validation user clusters with replacement, paired attempts kept together. Percentile 95% intervals, seed 20261212. Exploratory, one training seed, no multiplicity correction."
+  },
+  "retry_log": [
+    {
+      "group": "v4",
+      "policy": "new-full",
+      "seed": 101,
+      "task": "21",
+      "valid": true,
+      "exception": null
+    },
+    {
+      "group": "v4",
+      "policy": "new-full",
+      "seed": 102,
+      "task": "81",
+      "valid": true,
+      "exception": null
+    },
+    {
+      "group": "v4",
+      "policy": "full",
+      "seed": 104,
+      "task": "112",
+      "valid": true,
+      "exception": null
+    },
+    {
+      "group": "v5",
+      "policy": "new-imitate",
+      "seed": 105,
+      "task": "41",
+      "valid": true,
+      "exception": null
+    }
+  ],
+  "provider_budget": {
+    "cumulative": {
+      "requests": 6587,
+      "settled_cny": 46.73620308,
+      "reserved_cny": 0.16609398,
+      "pending": 5,
+      "including_reservations_cny": 46.90229706
+    },
+    "incremental_evaluations": {
+      "requests": 2455,
+      "settled_cny": 17.6986164,
+      "reserved_cny": 0.13567926,
+      "pending": 4
+    },
+    "cap_cny": 60,
+    "original_cap_cny": 30,
+    "shared_openings": {
+      "requests": 75,
+      "settled_cny": 0.2169633,
+      "reserved_cny": 0,
+      "pending": 0
+    },
+    "repeated_calls": {
+      "requests": 33,
+      "settled_cny": 0.21305634,
+      "reserved_cny": 0,
+      "pending": 0
+    },
+    "ledger_sha256": "973f8fc2fe3c55c20001c0e9507a8bac6d7587d33dbb79440ec2d1686527edc6",
+    "note": "Shared opening requests are billed once for four policies. Retried requests are a subset of arm costs. The ledger uses the previous conservative rate and excludes GPU rental.",
+    "full": {
+      "requests": 593,
+      "settled_cny": 4.37427972,
+      "reserved_cny": 0.03021324,
+      "pending": 1
+    },
+    "new-full": {
+      "requests": 583,
+      "settled_cny": 4.0542594,
+      "reserved_cny": 0.07317228,
+      "pending": 2
+    },
+    "imitate": {
+      "requests": 609,
+      "settled_cny": 4.59137004,
+      "reserved_cny": 0,
+      "pending": 0
+    },
+    "new-imitate": {
+      "requests": 595,
+      "settled_cny": 4.46174394,
+      "reserved_cny": 0.03229374,
+      "pending": 1
+    }
+  },
+  "comparisons": {
+    "v4": {
+      "first_pass": {
+        "share_opening": true,
+        "first_difference": {
+          "later_response": 17,
+          "later_prompt": 37,
+          "first_response": 18
+        },
+        "first_difference_in_outcome_flips": {
+          "later_response": 6,
+          "later_prompt": 12,
+          "first_response": 3
+        },
+        "status": "partial",
+        "paired_valid": 72,
+        "unpaired_attempt_pairs": 3,
+        "gains": 11,
+        "losses": 10,
+        "paired_delta": 0.013888888888888888,
+        "jointly_complete_tasks": [
+          "106",
+          "47",
+          "4",
+          "2",
+          "52",
+          "28",
+          "13",
+          "41",
+          "24",
+          "109",
+          "15",
+          "66"
+        ],
+        "incomplete_tasks": [
+          "112",
+          "21",
+          "81"
+        ],
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "scripted_acceptance_only": false,
+        "order": [
+          "full",
+          "new-full"
+        ],
+        "policies": {
+          "full": {
+            "outcomes": {
+              "db_and_assertions": 12,
+              "db": 22,
+              "assertions": 11,
+              "success": 27,
+              "invalid": 1,
+              "agent_error": 1,
+              "agent_context_limit": 1
+            },
+            "episodes_with_messages": 73,
+            "tool_calls": 627,
+            "write_calls": 140,
+            "tool_errors": 69,
+            "repeated_call_rate": 0.05901116427432217,
+            "episodes_with_usage": 74,
+            "observed_response_tokens": 107670,
+            "response_tokens_per_success": null,
+            "median_observed_episode_seconds": 44.08075766824186,
+            "attempts": 75,
+            "valid": 74,
+            "successes": 27,
+            "valid_success_rate": 0.36486486486486486,
+            "end_to_end_success_rate": 0.36,
+            "average_pass_rate": 0.38333333333333336,
+            "pass_at_5": 0.8333333333333334,
+            "pass_power_5": 0.08333333333333333,
+            "tasks_by_success_count": {
+              "0": 2,
+              "1": 4,
+              "2": 2,
+              "3": 2,
+              "4": 1,
+              "5": 1
+            },
+            "db_checks": 72,
+            "db_success_rate": 0.5277777777777778,
+            "nl_assertions": 47,
+            "nl_assertion_success_rate": 0.44680851063829785,
+            "terminations": {
+              "user_stop": 72,
+              "RuntimeError": 1,
+              "agent_error": 1,
+              "agent_context_limit": 1
+            },
+            "per_task": {
+              "106": [
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "112": [
+                0,
+                0,
+                0,
+                null,
+                0
+              ],
+              "47": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "21": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "4": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "2": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "52": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "81": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "28": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "13": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "41": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "24": [
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "109": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "15": [
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "66": [
+                0,
+                0,
+                1,
+                1,
+                1
+              ]
+            },
+            "provider_cost": {
+              "settled_cny": 4.31054634,
+              "reserved_cny": 0.030213240000000002,
+              "requests": 583,
+              "returned_models": {
+                "deepseek-flash": 582
+              },
+              "settled_cny_per_success": null
+            }
+          },
+          "new-full": {
+            "outcomes": {
+              "success": 27,
+              "db": 19,
+              "assertions": 10,
+              "invalid": 2,
+              "db_and_assertions": 9,
+              "too_many_errors": 2,
+              "agent_error": 4,
+              "agent_context_limit": 1,
+              "max_steps": 1
+            },
+            "episodes_with_messages": 72,
+            "tool_calls": 660,
+            "write_calls": 144,
+            "tool_errors": 84,
+            "repeated_call_rate": 0.11212121212121212,
+            "episodes_with_usage": 73,
+            "observed_response_tokens": 105009,
+            "response_tokens_per_success": null,
+            "median_observed_episode_seconds": 44.30339997727424,
+            "attempts": 75,
+            "valid": 73,
+            "successes": 27,
+            "valid_success_rate": 0.3698630136986301,
+            "end_to_end_success_rate": 0.36,
+            "average_pass_rate": 0.4,
+            "pass_at_5": 0.6666666666666666,
+            "pass_power_5": 0.08333333333333333,
+            "tasks_by_success_count": {
+              "0": 4,
+              "1": 2,
+              "2": 0,
+              "3": 3,
+              "4": 2,
+              "5": 1
+            },
+            "db_checks": 65,
+            "db_success_rate": 0.5692307692307692,
+            "nl_assertions": 44,
+            "nl_assertion_success_rate": 0.5227272727272727,
+            "terminations": {
+              "user_stop": 65,
+              "RuntimeError": 2,
+              "too_many_errors": 2,
+              "agent_error": 4,
+              "agent_context_limit": 1,
+              "max_steps": 1
+            },
+            "per_task": {
+              "106": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "112": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "47": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "21": [
+                null,
+                0,
+                0,
+                0,
+                0
+              ],
+              "4": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "2": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "52": [
+                1,
+                0,
+                1,
+                1,
+                0
+              ],
+              "81": [
+                1,
+                null,
+                0,
+                0,
+                1
+              ],
+              "28": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "13": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "41": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "24": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "109": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "15": [
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              "66": [
+                1,
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            "provider_cost": {
+              "settled_cny": 3.9489291599999996,
+              "reserved_cny": 0.07317227999999999,
+              "requests": 567,
+              "returned_models": {
+                "deepseek-flash": 565
+              },
+              "settled_cny_per_success": null
+            }
+          }
+        },
+        "versions": {
+          "full": "c84c843b82b013a112a2e4de8b2e0f9dee30798488fec1db897cd0b7bea6f752",
+          "new-full": "1c3aaed22e46c4a35f0adaa6faa56c8b9afff8427e42146432e14a5613ba94c5"
+        },
+        "archive_sha256": "381f12f39460751a129a08462e1dd56c4008fee23ddbbc4ea098c9e6b778dbce",
+        "audit_sha256": "c43f4bb7b49caea8c0cf67374774f50258550097269b941ea4a40777d94dbebf"
+      },
+      "after_infrastructure_retries": {
+        "share_opening": true,
+        "first_difference": {
+          "later_response": 19,
+          "later_prompt": 38,
+          "first_response": 18
+        },
+        "first_difference_in_outcome_flips": {
+          "later_response": 6,
+          "later_prompt": 12,
+          "first_response": 3
+        },
+        "status": "complete",
+        "paired_valid": 75,
+        "unpaired_attempt_pairs": 0,
+        "gains": 11,
+        "losses": 10,
+        "paired_delta": 0.013333333333333334,
+        "jointly_complete_tasks": [
+          "106",
+          "112",
+          "47",
+          "21",
+          "4",
+          "2",
+          "52",
+          "81",
+          "28",
+          "13",
+          "41",
+          "24",
+          "109",
+          "15",
+          "66"
+        ],
+        "incomplete_tasks": [],
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "scripted_acceptance_only": false,
+        "order": [
+          "full",
+          "new-full"
+        ],
+        "policies": {
+          "full": {
+            "outcomes": {
+              "db_and_assertions": 12,
+              "db": 23,
+              "assertions": 11,
+              "success": 27,
+              "agent_error": 1,
+              "agent_context_limit": 1
+            },
+            "episodes_with_messages": 74,
+            "tool_calls": 641,
+            "write_calls": 144,
+            "tool_errors": 72,
+            "repeated_call_rate": 0.062402496099843996,
+            "episodes_with_usage": 75,
+            "observed_response_tokens": 109887,
+            "response_tokens_per_success": 4069.8888888888887,
+            "median_observed_episode_seconds": 43.780520943924785,
+            "attempts": 75,
+            "valid": 75,
+            "successes": 27,
+            "valid_success_rate": 0.36,
+            "end_to_end_success_rate": 0.36,
+            "average_pass_rate": 0.36,
+            "pass_at_5": 0.7333333333333333,
+            "pass_power_5": 0.06666666666666667,
+            "tasks_by_success_count": {
+              "0": 4,
+              "1": 4,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 1
+            },
+            "db_checks": 73,
+            "db_success_rate": 0.5205479452054794,
+            "nl_assertions": 47,
+            "nl_assertion_success_rate": 0.44680851063829785,
+            "terminations": {
+              "user_stop": 73,
+              "agent_error": 1,
+              "agent_context_limit": 1
+            },
+            "per_task": {
+              "106": [
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "112": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "47": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "21": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "4": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "2": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "52": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "81": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "28": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "13": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "41": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "24": [
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "109": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "15": [
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "66": [
+                0,
+                0,
+                1,
+                1,
+                1
+              ]
+            },
+            "provider_cost": {
+              "settled_cny": 4.37427972,
+              "reserved_cny": 0.030213240000000002,
+              "requests": 593,
+              "returned_models": {
+                "deepseek-flash": 592
+              },
+              "settled_cny_per_success": null
+            }
+          },
+          "new-full": {
+            "outcomes": {
+              "success": 28,
+              "db": 19,
+              "assertions": 10,
+              "db_and_assertions": 10,
+              "too_many_errors": 2,
+              "agent_error": 4,
+              "agent_context_limit": 1,
+              "max_steps": 1
+            },
+            "episodes_with_messages": 74,
+            "tool_calls": 677,
+            "write_calls": 147,
+            "tool_errors": 84,
+            "repeated_call_rate": 0.10930576070901034,
+            "episodes_with_usage": 75,
+            "observed_response_tokens": 107981,
+            "response_tokens_per_success": 3856.464285714286,
+            "median_observed_episode_seconds": 43.882322571240366,
+            "attempts": 75,
+            "valid": 75,
+            "successes": 28,
+            "valid_success_rate": 0.37333333333333335,
+            "end_to_end_success_rate": 0.37333333333333335,
+            "average_pass_rate": 0.37333333333333335,
+            "pass_at_5": 0.6666666666666666,
+            "pass_power_5": 0.06666666666666667,
+            "tasks_by_success_count": {
+              "0": 5,
+              "1": 3,
+              "2": 0,
+              "3": 4,
+              "4": 2,
+              "5": 1
+            },
+            "db_checks": 67,
+            "db_success_rate": 0.5671641791044776,
+            "nl_assertions": 45,
+            "nl_assertion_success_rate": 0.5111111111111111,
+            "terminations": {
+              "user_stop": 67,
+              "too_many_errors": 2,
+              "agent_error": 4,
+              "agent_context_limit": 1,
+              "max_steps": 1
+            },
+            "per_task": {
+              "106": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "112": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "47": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "21": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "4": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "2": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "52": [
+                1,
+                0,
+                1,
+                1,
+                0
+              ],
+              "81": [
+                1,
+                1,
+                0,
+                0,
+                1
+              ],
+              "28": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "13": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "41": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "24": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "109": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "15": [
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              "66": [
+                1,
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            "provider_cost": {
+              "settled_cny": 4.054259399999999,
+              "reserved_cny": 0.07317227999999999,
+              "requests": 583,
+              "returned_models": {
+                "deepseek-flash": 581
+              },
+              "settled_cny_per_success": null
+            }
+          }
+        },
+        "versions": {
+          "full": "c84c843b82b013a112a2e4de8b2e0f9dee30798488fec1db897cd0b7bea6f752",
+          "new-full": "1c3aaed22e46c4a35f0adaa6faa56c8b9afff8427e42146432e14a5613ba94c5"
+        },
+        "archive_sha256": "fde15598e41ae68b081a4e5e33ec6f1bc6d4b597bfd524a64f42a1531d71e27d",
+        "audit_sha256": "3b31bec6c1decfcfe69d638432b32fe0f0dc241c6fc9fcaff9344d5ad2982255",
+        "statistics": {
+          "rows": [
+            {
+              "task": "2",
+              "first": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 1,
+              "right": 1,
+              "delta": 0,
+              "writes": 1,
+              "assertions": 1,
+              "match": false
+            },
+            {
+              "task": "4",
+              "first": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 1,
+              "right": 0,
+              "delta": -1,
+              "writes": 2,
+              "assertions": 1,
+              "match": true
+            },
+            {
+              "task": "13",
+              "first": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "second": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 5,
+              "right": 5,
+              "delta": 0,
+              "writes": 1,
+              "assertions": 0,
+              "match": true
+            },
+            {
+              "task": "15",
+              "first": [
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "second": [
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 4,
+              "right": 3,
+              "delta": -1,
+              "writes": 1,
+              "assertions": 0,
+              "match": true
+            },
+            {
+              "task": "21",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 0,
+              "right": 0,
+              "delta": 0,
+              "writes": 1,
+              "assertions": 1,
+              "match": true
+            },
+            {
+              "task": "24",
+              "first": [
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "second": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 3,
+              "right": 4,
+              "delta": 1,
+              "writes": 0,
+              "assertions": 1,
+              "match": false
+            },
+            {
+              "task": "28",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 0,
+              "right": 0,
+              "delta": 0,
+              "writes": 3,
+              "assertions": 1,
+              "match": false
+            },
+            {
+              "task": "41",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "pairs": 5,
+              "left": 1,
+              "right": 1,
+              "delta": 0,
+              "writes": 4,
+              "assertions": 0,
+              "match": false
+            },
+            {
+              "task": "47",
+              "first": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 2,
+              "right": 0,
+              "delta": -2,
+              "writes": 1,
+              "assertions": 2,
+              "match": true
+            },
+            {
+              "task": "52",
+              "first": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                1,
+                0,
+                1,
+                1,
+                0
+              ],
+              "pairs": 5,
+              "left": 1,
+              "right": 3,
+              "delta": 2,
+              "writes": 1,
+              "assertions": 0,
+              "match": true
+            },
+            {
+              "task": "66",
+              "first": [
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "second": [
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 3,
+              "right": 3,
+              "delta": 0,
+              "writes": 1,
+              "assertions": 0,
+              "match": false
+            },
+            {
+              "task": "81",
+              "first": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "second": [
+                1,
+                1,
+                0,
+                0,
+                1
+              ],
+              "pairs": 5,
+              "left": 4,
+              "right": 3,
+              "delta": -1,
+              "writes": 2,
+              "assertions": 0,
+              "match": false
+            },
+            {
+              "task": "106",
+              "first": [
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "second": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 2,
+              "right": 4,
+              "delta": 2,
+              "writes": 1,
+              "assertions": 1,
+              "match": true
+            },
+            {
+              "task": "109",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 0,
+              "right": 0,
+              "delta": 0,
+              "writes": 3,
+              "assertions": 2,
+              "match": true
+            },
+            {
+              "task": "112",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "pairs": 5,
+              "left": 0,
+              "right": 1,
+              "delta": 1,
+              "writes": 3,
+              "assertions": 0,
+              "match": false
+            }
+          ],
+          "overall": {
+            "tasks": 15,
+            "pairs": 75,
+            "left": 27,
+            "right": 28
+          },
+          "clusters": 14,
+          "ci95_pp": [
+            -8.88888888888889,
+            12.857142857142858
+          ],
+          "multiple_writes": {
+            "tasks": 6,
+            "pairs": 30,
+            "left": 6,
+            "right": 5
+          },
+          "no_reference_match": {
+            "tasks": 7,
+            "pairs": 35,
+            "left": 12,
+            "right": 13
+          },
+          "paired_delta_pp": 1.3333333333333335
+        }
+      }
+    },
+    "v5": {
+      "first_pass": {
+        "share_opening": true,
+        "first_difference": {
+          "later_prompt": 40,
+          "later_response": 24,
+          "first_response": 10
+        },
+        "first_difference_in_outcome_flips": {
+          "later_prompt": 14,
+          "later_response": 4,
+          "first_response": 3
+        },
+        "status": "partial",
+        "paired_valid": 74,
+        "unpaired_attempt_pairs": 1,
+        "gains": 10,
+        "losses": 11,
+        "paired_delta": -0.013513513513513514,
+        "jointly_complete_tasks": [
+          "106",
+          "112",
+          "47",
+          "21",
+          "4",
+          "2",
+          "52",
+          "81",
+          "28",
+          "13",
+          "24",
+          "109",
+          "15",
+          "66"
+        ],
+        "incomplete_tasks": [
+          "41"
+        ],
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "scripted_acceptance_only": false,
+        "order": [
+          "imitate",
+          "new-imitate"
+        ],
+        "policies": {
+          "imitate": {
+            "outcomes": {
+              "db_and_assertions": 13,
+              "db": 19,
+              "assertions": 8,
+              "agent_context_limit": 6,
+              "success": 28,
+              "agent_error": 1
+            },
+            "episodes_with_messages": 69,
+            "tool_calls": 585,
+            "write_calls": 135,
+            "tool_errors": 73,
+            "repeated_call_rate": 0.06495726495726496,
+            "episodes_with_usage": 75,
+            "observed_response_tokens": 115239,
+            "response_tokens_per_success": 4115.678571428572,
+            "median_observed_episode_seconds": 43.720217728987336,
+            "attempts": 75,
+            "valid": 75,
+            "successes": 28,
+            "valid_success_rate": 0.37333333333333335,
+            "end_to_end_success_rate": 0.37333333333333335,
+            "average_pass_rate": 0.4,
+            "pass_at_5": 0.7142857142857143,
+            "pass_power_5": 0.07142857142857142,
+            "tasks_by_success_count": {
+              "0": 4,
+              "1": 4,
+              "2": 0,
+              "3": 1,
+              "4": 4,
+              "5": 1
+            },
+            "db_checks": 68,
+            "db_success_rate": 0.5294117647058824,
+            "nl_assertions": 42,
+            "nl_assertion_success_rate": 0.47619047619047616,
+            "terminations": {
+              "user_stop": 68,
+              "agent_context_limit": 6,
+              "agent_error": 1
+            },
+            "per_task": {
+              "106": [
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "112": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "47": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "21": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "4": [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "2": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "52": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "81": [
+                1,
+                0,
+                1,
+                1,
+                1
+              ],
+              "28": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "13": [
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "41": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "24": [
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              "109": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "15": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "66": [
+                1,
+                0,
+                1,
+                1,
+                1
+              ]
+            },
+            "provider_cost": {
+              "settled_cny": 4.591370039999999,
+              "reserved_cny": 0,
+              "requests": 609,
+              "returned_models": {
+                "deepseek-flash": 609
+              },
+              "settled_cny_per_success": 0.1639775014285714
+            }
+          },
+          "new-imitate": {
+            "outcomes": {
+              "db_and_assertions": 10,
+              "db": 22,
+              "assertions": 10,
+              "success": 27,
+              "agent_error": 3,
+              "malformed_agent_action": 1,
+              "agent_context_limit": 1,
+              "invalid": 1
+            },
+            "episodes_with_messages": 72,
+            "tool_calls": 628,
+            "write_calls": 134,
+            "tool_errors": 66,
+            "repeated_call_rate": 0.10509554140127389,
+            "episodes_with_usage": 74,
+            "observed_response_tokens": 109412,
+            "response_tokens_per_success": null,
+            "median_observed_episode_seconds": 43.57226891396567,
+            "attempts": 75,
+            "valid": 74,
+            "successes": 27,
+            "valid_success_rate": 0.36486486486486486,
+            "end_to_end_success_rate": 0.36,
+            "average_pass_rate": 0.38571428571428573,
+            "pass_at_5": 0.8571428571428571,
+            "pass_power_5": 0.07142857142857142,
+            "tasks_by_success_count": {
+              "0": 2,
+              "1": 6,
+              "2": 2,
+              "3": 0,
+              "4": 3,
+              "5": 1
+            },
+            "db_checks": 69,
+            "db_success_rate": 0.5362318840579711,
+            "nl_assertions": 47,
+            "nl_assertion_success_rate": 0.5106382978723404,
+            "terminations": {
+              "user_stop": 69,
+              "agent_error": 3,
+              "malformed_agent_action": 1,
+              "agent_context_limit": 1,
+              "RuntimeError": 1
+            },
+            "per_task": {
+              "106": [
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              "112": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "47": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "21": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "4": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "2": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "52": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "81": [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "28": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "13": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "41": [
+                0,
+                0,
+                0,
+                0,
+                null
+              ],
+              "24": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "109": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "15": [
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              "66": [
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            },
+            "provider_cost": {
+              "settled_cny": 4.4177512199999995,
+              "reserved_cny": 0.03229374,
+              "requests": 588,
+              "returned_models": {
+                "deepseek-flash": 587
+              },
+              "settled_cny_per_success": null
+            }
+          }
+        },
+        "versions": {
+          "imitate": "7650bf2581f51a2404137baf9a1a0e50e2754e91d1e82dfb4a5b6589f2f3f908",
+          "new-imitate": "fc8c92009eeb358a8ecf06ea34a1cde208774a178c56b0e6dd1431d9c910ef21"
+        },
+        "archive_sha256": "483cf743dea08d469ec1a5b9e9ec92b50af76dc26d8fcaa226d8da0eb5d601d3",
+        "audit_sha256": "1990931eb3e767635a6cedb3c29dd7acf1d83d7b6b59bff6c78b429e80ea35a6"
+      },
+      "after_infrastructure_retries": {
+        "share_opening": true,
+        "first_difference": {
+          "later_prompt": 40,
+          "later_response": 24,
+          "first_response": 11
+        },
+        "first_difference_in_outcome_flips": {
+          "later_prompt": 14,
+          "later_response": 4,
+          "first_response": 3
+        },
+        "status": "complete",
+        "paired_valid": 75,
+        "unpaired_attempt_pairs": 0,
+        "gains": 10,
+        "losses": 11,
+        "paired_delta": -0.013333333333333334,
+        "jointly_complete_tasks": [
+          "106",
+          "112",
+          "47",
+          "21",
+          "4",
+          "2",
+          "52",
+          "81",
+          "28",
+          "13",
+          "41",
+          "24",
+          "109",
+          "15",
+          "66"
+        ],
+        "incomplete_tasks": [],
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "scripted_acceptance_only": false,
+        "order": [
+          "imitate",
+          "new-imitate"
+        ],
+        "policies": {
+          "imitate": {
+            "outcomes": {
+              "db_and_assertions": 13,
+              "db": 19,
+              "assertions": 8,
+              "agent_context_limit": 6,
+              "success": 28,
+              "agent_error": 1
+            },
+            "episodes_with_messages": 69,
+            "tool_calls": 585,
+            "write_calls": 135,
+            "tool_errors": 73,
+            "repeated_call_rate": 0.06495726495726496,
+            "episodes_with_usage": 75,
+            "observed_response_tokens": 115239,
+            "response_tokens_per_success": 4115.678571428572,
+            "median_observed_episode_seconds": 43.720217728987336,
+            "attempts": 75,
+            "valid": 75,
+            "successes": 28,
+            "valid_success_rate": 0.37333333333333335,
+            "end_to_end_success_rate": 0.37333333333333335,
+            "average_pass_rate": 0.37333333333333335,
+            "pass_at_5": 0.6666666666666666,
+            "pass_power_5": 0.06666666666666667,
+            "tasks_by_success_count": {
+              "0": 5,
+              "1": 4,
+              "2": 0,
+              "3": 1,
+              "4": 4,
+              "5": 1
+            },
+            "db_checks": 68,
+            "db_success_rate": 0.5294117647058824,
+            "nl_assertions": 42,
+            "nl_assertion_success_rate": 0.47619047619047616,
+            "terminations": {
+              "user_stop": 68,
+              "agent_context_limit": 6,
+              "agent_error": 1
+            },
+            "per_task": {
+              "106": [
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "112": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "47": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "21": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "4": [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "2": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "52": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "81": [
+                1,
+                0,
+                1,
+                1,
+                1
+              ],
+              "28": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "13": [
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "41": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "24": [
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              "109": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "15": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "66": [
+                1,
+                0,
+                1,
+                1,
+                1
+              ]
+            },
+            "provider_cost": {
+              "settled_cny": 4.591370039999999,
+              "reserved_cny": 0,
+              "requests": 609,
+              "returned_models": {
+                "deepseek-flash": 609
+              },
+              "settled_cny_per_success": 0.1639775014285714
+            }
+          },
+          "new-imitate": {
+            "outcomes": {
+              "db_and_assertions": 10,
+              "db": 23,
+              "assertions": 10,
+              "success": 27,
+              "agent_error": 3,
+              "malformed_agent_action": 1,
+              "agent_context_limit": 1
+            },
+            "episodes_with_messages": 73,
+            "tool_calls": 637,
+            "write_calls": 136,
+            "tool_errors": 67,
+            "repeated_call_rate": 0.10361067503924647,
+            "episodes_with_usage": 75,
+            "observed_response_tokens": 111068,
+            "response_tokens_per_success": 4113.62962962963,
+            "median_observed_episode_seconds": 43.0770029257983,
+            "attempts": 75,
+            "valid": 75,
+            "successes": 27,
+            "valid_success_rate": 0.36,
+            "end_to_end_success_rate": 0.36,
+            "average_pass_rate": 0.36,
+            "pass_at_5": 0.8,
+            "pass_power_5": 0.06666666666666667,
+            "tasks_by_success_count": {
+              "0": 3,
+              "1": 6,
+              "2": 2,
+              "3": 0,
+              "4": 3,
+              "5": 1
+            },
+            "db_checks": 70,
+            "db_success_rate": 0.5285714285714286,
+            "nl_assertions": 47,
+            "nl_assertion_success_rate": 0.5106382978723404,
+            "terminations": {
+              "user_stop": 70,
+              "agent_error": 3,
+              "malformed_agent_action": 1,
+              "agent_context_limit": 1
+            },
+            "per_task": {
+              "106": [
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              "112": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "47": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "21": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "4": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "2": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "52": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "81": [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "28": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "13": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "41": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "24": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "109": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "15": [
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              "66": [
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            },
+            "provider_cost": {
+              "settled_cny": 4.46174394,
+              "reserved_cny": 0.03229374,
+              "requests": 595,
+              "returned_models": {
+                "deepseek-flash": 594
+              },
+              "settled_cny_per_success": null
+            }
+          }
+        },
+        "versions": {
+          "imitate": "7650bf2581f51a2404137baf9a1a0e50e2754e91d1e82dfb4a5b6589f2f3f908",
+          "new-imitate": "fc8c92009eeb358a8ecf06ea34a1cde208774a178c56b0e6dd1431d9c910ef21"
+        },
+        "archive_sha256": "041351579c14850e7ce4766abdd39f3722860e3903139a5b22fddc6356a21c1e",
+        "audit_sha256": "7ac1d9fc72fb901bb5c1915cbe15e06413c29e840fcbd7cf5ce969782748c834",
+        "statistics": {
+          "rows": [
+            {
+              "task": "2",
+              "first": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "second": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 1,
+              "right": 1,
+              "delta": 0,
+              "writes": 1,
+              "assertions": 1,
+              "match": false
+            },
+            {
+              "task": "4",
+              "first": [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 1,
+              "right": 2,
+              "delta": 1,
+              "writes": 2,
+              "assertions": 1,
+              "match": true
+            },
+            {
+              "task": "13",
+              "first": [
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "second": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 4,
+              "right": 5,
+              "delta": 1,
+              "writes": 1,
+              "assertions": 0,
+              "match": true
+            },
+            {
+              "task": "15",
+              "first": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "second": [
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 5,
+              "right": 4,
+              "delta": -1,
+              "writes": 1,
+              "assertions": 0,
+              "match": true
+            },
+            {
+              "task": "21",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 0,
+              "right": 1,
+              "delta": 1,
+              "writes": 1,
+              "assertions": 1,
+              "match": true
+            },
+            {
+              "task": "24",
+              "first": [
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              "second": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 4,
+              "right": 4,
+              "delta": 0,
+              "writes": 0,
+              "assertions": 1,
+              "match": false
+            },
+            {
+              "task": "28",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 0,
+              "right": 1,
+              "delta": 1,
+              "writes": 3,
+              "assertions": 1,
+              "match": false
+            },
+            {
+              "task": "41",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 0,
+              "right": 0,
+              "delta": 0,
+              "writes": 4,
+              "assertions": 0,
+              "match": false
+            },
+            {
+              "task": "47",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "second": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 1,
+              "right": 1,
+              "delta": 0,
+              "writes": 1,
+              "assertions": 2,
+              "match": true
+            },
+            {
+              "task": "52",
+              "first": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 1,
+              "right": 1,
+              "delta": 0,
+              "writes": 1,
+              "assertions": 0,
+              "match": true
+            },
+            {
+              "task": "66",
+              "first": [
+                1,
+                0,
+                1,
+                1,
+                1
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "pairs": 5,
+              "left": 4,
+              "right": 1,
+              "delta": -3,
+              "writes": 1,
+              "assertions": 0,
+              "match": false
+            },
+            {
+              "task": "81",
+              "first": [
+                1,
+                0,
+                1,
+                1,
+                1
+              ],
+              "second": [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 4,
+              "right": 2,
+              "delta": -2,
+              "writes": 2,
+              "assertions": 0,
+              "match": false
+            },
+            {
+              "task": "106",
+              "first": [
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "second": [
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              "pairs": 5,
+              "left": 3,
+              "right": 4,
+              "delta": 1,
+              "writes": 1,
+              "assertions": 1,
+              "match": true
+            },
+            {
+              "task": "109",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 0,
+              "right": 0,
+              "delta": 0,
+              "writes": 3,
+              "assertions": 2,
+              "match": true
+            },
+            {
+              "task": "112",
+              "first": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "second": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "pairs": 5,
+              "left": 0,
+              "right": 0,
+              "delta": 0,
+              "writes": 3,
+              "assertions": 0,
+              "match": false
+            }
+          ],
+          "overall": {
+            "tasks": 15,
+            "pairs": 75,
+            "left": 28,
+            "right": 27
+          },
+          "clusters": 14,
+          "ci95_pp": [
+            -14.285714285714286,
+            8.75
+          ],
+          "multiple_writes": {
+            "tasks": 6,
+            "pairs": 30,
+            "left": 5,
+            "right": 5
+          },
+          "no_reference_match": {
+            "tasks": 7,
+            "pairs": 35,
+            "left": 13,
+            "right": 9
+          },
+          "paired_delta_pp": -1.3333333333333335
+        }
+      }
+    }
+  }
+}

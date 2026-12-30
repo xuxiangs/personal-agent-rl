@@ -1,0 +1,5 @@
+{
+  "command": "uvx pre-commit run --files <all existing tracked and untracked non-ignored files>",
+  "worktree_files_checked": 206,
+  "returncode": 0
+}

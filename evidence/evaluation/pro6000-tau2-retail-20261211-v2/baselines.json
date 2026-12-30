@@ -1,0 +1,930 @@
+{
+  "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "policy": "direct tool-action Router",
+  "source_revision": "5bfa7e37b36656b37dc6d022156be6563c1007f3",
+  "gpu0_ledger_returned_models": {
+    "deepseek-flash": 459
+  },
+  "comparisons": {
+    "base_validation": {
+      "summary": {
+        "attempts": 15,
+        "completed": 15,
+        "invalid": 0,
+        "successes": 0,
+        "degenerate_groups": 0,
+        "trainable_episodes": 0,
+        "kind": "eval",
+        "policy_version": "base-15852e8c16360a2fea060d615a32b45270f8a8fc",
+        "source_revision": "5bfa7e37b36656b37dc6d022156be6563c1007f3",
+        "status": "complete",
+        "valid_episodes": 15,
+        "rollouts_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "task_success_rate": 0.0,
+        "end_to_end_success_rate": 0.0
+      },
+      "split": "validation",
+      "episode_seed": 42,
+      "source_manifest_sha256": "e02cc22455d52081b55a820172c71bc42cbf5823d2f982ebbc84874e03ac16dd",
+      "reward_version": "tau2-official-all-v1",
+      "provider_roles": {
+        "user": {
+          "base_url": "https://api.deepseek.com",
+          "max_tokens": 512,
+          "timeout": 60,
+          "usd_to_cny": 7.3,
+          "billing_multiplier": 2,
+          "model": "deepseek-flash",
+          "input_usd_per_million": 0.3,
+          "output_usd_per_million": 1.2,
+          "max_attempts": 3,
+          "retry_delay_seconds": 10,
+          "disable_thinking": true
+        },
+        "judge": {
+          "base_url": "https://api.deepseek.com",
+          "max_tokens": 512,
+          "timeout": 60,
+          "usd_to_cny": 7.3,
+          "billing_multiplier": 2,
+          "model": "deepseek-flash",
+          "input_usd_per_million": 0.3,
+          "output_usd_per_million": 1.2,
+          "max_attempts": 3,
+          "retry_delay_seconds": 10,
+          "disable_thinking": true
+        }
+      },
+      "conditions": {
+        "max_steps": 100,
+        "max_length": 16384,
+        "max_response_tokens": 512,
+        "group_size": 1,
+        "concurrency": 6,
+        "episode_timeout": 600
+      },
+      "raw_sha256": {
+        "manifest.json": "1acde1dda15418bd2689a9777434804a2500c77b4be62e28e26eb2908a884884",
+        "episodes.jsonl": "f932ee90475ab84c83afcdf8461fc206222ce7f01ae66677d2c2872e63a73980",
+        "summary.json": "e53341f9a518ab4cfb52fe74a285927a9a7beec9351c9320409d487f8a055adc"
+      },
+      "episodes": [
+        {
+          "task_id": "106",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "109",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "112",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "13",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "15",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "2",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "21",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "24",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "28",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "4",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "41",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "47",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "52",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "66",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "81",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        }
+      ]
+    },
+    "base_test": {
+      "summary": {
+        "attempts": 40,
+        "completed": 40,
+        "invalid": 0,
+        "successes": 0,
+        "degenerate_groups": 0,
+        "trainable_episodes": 0,
+        "kind": "eval",
+        "policy_version": "base-15852e8c16360a2fea060d615a32b45270f8a8fc",
+        "source_revision": "5bfa7e37b36656b37dc6d022156be6563c1007f3",
+        "status": "complete",
+        "valid_episodes": 40,
+        "rollouts_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "task_success_rate": 0.0,
+        "end_to_end_success_rate": 0.0
+      },
+      "split": "test",
+      "episode_seed": 42,
+      "source_manifest_sha256": "e02cc22455d52081b55a820172c71bc42cbf5823d2f982ebbc84874e03ac16dd",
+      "reward_version": "tau2-official-all-v1",
+      "provider_roles": {
+        "user": {
+          "base_url": "https://api.deepseek.com",
+          "max_tokens": 512,
+          "timeout": 60,
+          "usd_to_cny": 7.3,
+          "billing_multiplier": 2,
+          "model": "deepseek-flash",
+          "input_usd_per_million": 0.3,
+          "output_usd_per_million": 1.2,
+          "max_attempts": 3,
+          "retry_delay_seconds": 10,
+          "disable_thinking": true
+        },
+        "judge": {
+          "base_url": "https://api.deepseek.com",
+          "max_tokens": 512,
+          "timeout": 60,
+          "usd_to_cny": 7.3,
+          "billing_multiplier": 2,
+          "model": "deepseek-flash",
+          "input_usd_per_million": 0.3,
+          "output_usd_per_million": 1.2,
+          "max_attempts": 3,
+          "retry_delay_seconds": 10,
+          "disable_thinking": true
+        }
+      },
+      "conditions": {
+        "max_steps": 100,
+        "max_length": 16384,
+        "max_response_tokens": 512,
+        "group_size": 1,
+        "concurrency": 6,
+        "episode_timeout": 600
+      },
+      "raw_sha256": {
+        "manifest.json": "5f9f6f7491e19acdae51a90d364b8cba756eab16d5f46a8d13d69032337278c7",
+        "episodes.jsonl": "2b79236aba7c69b0288c36256dacc1644cea69aa8c6844daec05667a9f9e134d",
+        "summary.json": "013d906e5e704dd1d17031efba8973c184bb27ceee7788f81017197e69e4b8b3"
+      },
+      "episodes": [
+        {
+          "task_id": "100",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "101",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "102",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "108",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "111",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "12",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "17",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "18",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "26",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "27",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "32",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "33",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "36",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "38",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "39",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "40",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "42",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "45",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "49",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "5",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "51",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "53",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "55",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "56",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "60",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "61",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "62",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "64",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "65",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "68",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "70",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "71",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "74",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "77",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "79",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "86",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "9",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "90",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "94",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "97",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        }
+      ]
+    },
+    "sft_validation": {
+      "summary": {
+        "attempts": 15,
+        "completed": 15,
+        "invalid": 0,
+        "successes": 7,
+        "degenerate_groups": 0,
+        "trainable_episodes": 0,
+        "kind": "eval",
+        "policy_version": "8793df19f8516e21981bb5f6db64ad3e1288691cca5984de5f31b7b69950a3fd",
+        "source_revision": "5bfa7e37b36656b37dc6d022156be6563c1007f3",
+        "status": "complete",
+        "valid_episodes": 15,
+        "rollouts_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "task_success_rate": 0.4666666666666667,
+        "end_to_end_success_rate": 0.4666666666666667
+      },
+      "split": "validation",
+      "episode_seed": 42,
+      "source_manifest_sha256": "e02cc22455d52081b55a820172c71bc42cbf5823d2f982ebbc84874e03ac16dd",
+      "reward_version": "tau2-official-all-v1",
+      "provider_roles": {
+        "user": {
+          "base_url": "https://api.deepseek.com",
+          "max_tokens": 512,
+          "timeout": 60,
+          "usd_to_cny": 7.3,
+          "billing_multiplier": 2,
+          "model": "deepseek-flash",
+          "input_usd_per_million": 0.3,
+          "output_usd_per_million": 1.2,
+          "max_attempts": 3,
+          "retry_delay_seconds": 10,
+          "disable_thinking": true
+        },
+        "judge": {
+          "base_url": "https://api.deepseek.com",
+          "max_tokens": 512,
+          "timeout": 60,
+          "usd_to_cny": 7.3,
+          "billing_multiplier": 2,
+          "model": "deepseek-flash",
+          "input_usd_per_million": 0.3,
+          "output_usd_per_million": 1.2,
+          "max_attempts": 3,
+          "retry_delay_seconds": 10,
+          "disable_thinking": true
+        }
+      },
+      "conditions": {
+        "max_steps": 100,
+        "max_length": 16384,
+        "max_response_tokens": 512,
+        "group_size": 1,
+        "concurrency": 6,
+        "episode_timeout": 600
+      },
+      "raw_sha256": {
+        "manifest.json": "12cfaff6c4f39be1a5b1df7359e4785793092cc7959bad1fc3fc19b6759893d0",
+        "episodes.jsonl": "d3bdf4dfc5e630408ddc53a1a85f4543af423e18c47d186a110b5c980849bcab",
+        "summary.json": "7a02c895369307a4e71fe03b2ab2d80ad815fd367118dd0d9a3f70d2ce4eae84"
+      },
+      "episodes": [
+        {
+          "task_id": "106",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "109",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "112",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "13",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "15",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "2",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "21",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "24",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "28",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "4",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "41",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "47",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "52",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "66",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "81",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        }
+      ]
+    },
+    "sft_test": {
+      "summary": {
+        "attempts": 40,
+        "completed": 40,
+        "invalid": 0,
+        "successes": 18,
+        "degenerate_groups": 0,
+        "trainable_episodes": 0,
+        "kind": "eval",
+        "policy_version": "8793df19f8516e21981bb5f6db64ad3e1288691cca5984de5f31b7b69950a3fd",
+        "source_revision": "5bfa7e37b36656b37dc6d022156be6563c1007f3",
+        "status": "complete",
+        "valid_episodes": 40,
+        "rollouts_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "task_success_rate": 0.45,
+        "end_to_end_success_rate": 0.45
+      },
+      "split": "test",
+      "episode_seed": 42,
+      "source_manifest_sha256": "e02cc22455d52081b55a820172c71bc42cbf5823d2f982ebbc84874e03ac16dd",
+      "reward_version": "tau2-official-all-v1",
+      "provider_roles": {
+        "user": {
+          "base_url": "https://api.deepseek.com",
+          "max_tokens": 512,
+          "timeout": 60,
+          "usd_to_cny": 7.3,
+          "billing_multiplier": 2,
+          "model": "deepseek-flash",
+          "input_usd_per_million": 0.3,
+          "output_usd_per_million": 1.2,
+          "max_attempts": 3,
+          "retry_delay_seconds": 10,
+          "disable_thinking": true
+        },
+        "judge": {
+          "base_url": "https://api.deepseek.com",
+          "max_tokens": 512,
+          "timeout": 60,
+          "usd_to_cny": 7.3,
+          "billing_multiplier": 2,
+          "model": "deepseek-flash",
+          "input_usd_per_million": 0.3,
+          "output_usd_per_million": 1.2,
+          "max_attempts": 3,
+          "retry_delay_seconds": 10,
+          "disable_thinking": true
+        }
+      },
+      "conditions": {
+        "max_steps": 100,
+        "max_length": 16384,
+        "max_response_tokens": 512,
+        "group_size": 1,
+        "concurrency": 6,
+        "episode_timeout": 600
+      },
+      "raw_sha256": {
+        "manifest.json": "64df234f37f7bdc9f325b946f171a7cb2a6e2b10419414ee942869ee2e1ba202",
+        "episodes.jsonl": "2b81463554a4d84a65fee85d6a3a2f83d59fac5640cdadef490132951ef9f2bd",
+        "summary.json": "2ded5c2c8b5d7a6fd763a05124734d859e4e56e0cf682e8c7f593dfc212efec1"
+      },
+      "episodes": [
+        {
+          "task_id": "100",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "101",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "102",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "108",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "111",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "12",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "17",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "18",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "26",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "27",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "32",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "33",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "36",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "38",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "39",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "40",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "42",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "45",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "49",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "5",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "51",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "53",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "55",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "56",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "60",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "61",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "62",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "64",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "65",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "68",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "70",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "71",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "74",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "77",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "79",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "86",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        },
+        {
+          "task_id": "9",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "90",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "94",
+          "seed": 42,
+          "valid": true,
+          "reward": 1.0
+        },
+        {
+          "task_id": "97",
+          "seed": 42,
+          "valid": true,
+          "reward": 0.0
+        }
+      ]
+    }
+  }
+}

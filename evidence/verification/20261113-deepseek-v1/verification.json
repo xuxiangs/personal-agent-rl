@@ -1,0 +1,12 @@
+{
+  "source_commit": "2051a0c072792a129b521e2717d6cddf8961420d",
+  "local_budget_tests_passed": 15,
+  "remote_budget_and_loop_tests_passed": 24,
+  "docs_pairs": 15,
+  "markdown_files": 34,
+  "python_files": 121,
+  "ty": "passed",
+  "ruff": "passed",
+  "hosted_ci": "https://github.com/xuxiangs/personal-agent-rl/actions/runs/43560824304",
+  "hosted_jobs_passed": 5
+}

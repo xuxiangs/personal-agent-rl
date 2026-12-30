@@ -1,0 +1,22 @@
+base->sft1500-v1 decision_match  n=4689 0.8744->0.9311 gained=354 lost=88 z=12.65 conv-bootstrap95=[+0.0484,+0.0653]
+base->sft1500-v1 exact_match     n=2462 0.7132->0.7859 gained=247 lost=68 z=10.09 conv-bootstrap95=[+0.0583,+0.0870]
+sft1500-v1->sft5k-v2 decision_match  n=4689 0.9311->0.9460 gained=117 lost=47 z=5.47 conv-bootstrap95=[+0.0094,+0.0208]
+sft1500-v1->sft5k-v2 exact_match     n=2462 0.7859->0.8083 gained=85 lost=30 z=5.13 conv-bootstrap95=[+0.0145,+0.0308]
+REF  [["tool_ca32aa06274b702a", {"className": "SalesData", "tableName": "sales", "fieldMappings": [{"fieldName": "id", "columnName": "ID"}, {"fieldName": "name", "columnName": "Name"}, {"fieldName": "saleDate", "columnName": "Sale_Date"}, {"fieldName": "amount", "columnName": "Amount"}]}]]
+PRED [["tool_ca32aa06274b702a", {"className": "SalesData", "tableName": "sales", "fieldMappings": [{"fieldName": "id", "columnName": "id"}, {"fieldName": "name", "columnName": "name"}, {"fieldName": "sale_date", "columnName": "sale_date"}, {"fieldName": "amount", "columnName": "amount"}]}]]
+
+REF  [["jsTextReplace", {"text": "The future of ai is intriguing. With advancements in ai technology, we can expect some revolutionary changes in how we interact with digital worlds. The potential of ai is unlimited.", "pattern": "/ai/g", "replacement": "AI"}]]
+PRED [["jsTextReplace", {"text": "The future of ai is intriguing. With advancements in ai technology, we can expect some revolutionary changes in how we interact with digital worlds. The potential of ai is unlimited.", "pattern": "ai", "replacement": "AI"}]]
+
+REF  [["tool_d06ad0dfbc05de43", {"part": "snippet", "playlistId": "PL123456"}], ["tool_d06ad0dfbc05de43", {"part": "snippet", "playlistId": "PL654321"}]]
+PRED [["tool_d06ad0dfbc05de43", {"part": "title,description", "playlistId": "PL123456"}], ["tool_d06ad0dfbc05de43", {"part": "title,description", "playlistId": "PL654321"}]]
+
+REF  [["tool_1e593f84c5e01efc", {"policyNumber": "L1234567", "updateRequest": {"newBeneficiaries": [{"name": "Jane Doe", "relationship": "wife", "percentage": 50}]}}]]
+PRED [["tool_1e593f84c5e01efc", {"policyNumber": "L1234567", "updateRequest": {"newBeneficiaries": [{"name": "Jane Doe", "relationship": "Wife", "percentage": 50}]}}]]
+
+REF  [["tool_4a174357846d9b3a", {"programDetails": "Leadership Development Program", "mentorMenteePairs": [{"mentor": "John", "mentee": "Alice"}, {"mentor": "Sarah", "mentee": "Bob"}, {"mentor": "Michael", "mentee": "Eve"}]}]]
+PRED [["tool_4a174357846d9b3a", {"programDetails": "{\"title\": \"Leadership Development Program\"}", "mentorMenteePairs": [{"mentor": "John", "mentee": "Alice"}, {"mentor": "Sarah", "mentee": "Bob"}, {"mentor": "Michael", "mentee": "Eve"}]}]]
+
+REF  [["tool_8446c6f2954616b8", {"text": "Italian restaurants", "latitude": 40.7128, "longitude": -74.006}], ["tool_d5e138df121b6fc7", {"q": "pasta"}]]
+PRED [["tool_8446c6f2954616b8", {"text": "Italian restaurants", "latitude": 40.7128, "longitude": -74.006}], ["tool_d5e138df121b6fc7", {"q": "pasta recipes"}]]
+

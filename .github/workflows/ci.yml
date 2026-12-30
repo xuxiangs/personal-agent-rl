@@ -1,0 +1,84 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  types:
+    name: ty (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Type check
+        run: uv run --frozen --extra sft --extra llm ty check
+  checks:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Main lockfile consistency
+        run: uv lock --check
+      - name: vLLM runtime lockfile consistency
+        run: uv lock --check --project runtime/vllm
+      - name: Public environment runtime lockfile consistency
+        run: uv lock --check --project runtime/tau2
+      - name: Local inference runtime lockfile consistency
+        run: uv lock --check --project runtime/local
+      - name: Ruff format
+        run: uvx ruff@0.17.4 format --check .
+      - name: Ruff lint
+        run: uvx ruff@0.17.4 check .
+      - name: Documentation and source-text contract
+        run: uv run --frozen --extra sft --extra llm python tools/verify_docs.py
+      - name: CPU regression suite
+        run: uv run --frozen --extra sft --extra llm pytest -q --cov --cov-report=term
+  public-environment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: sierra-research/tau2-bench
+          ref: 5bfa7e37b36656b37dc6d022156be6563c1007f3
+          path: runtime/tau2-upstream
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Native text-runtime import dependency
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends portaudio19-dev
+      - name: Prepare isolated public environment runtime
+        run: uv sync --frozen --project runtime/tau2 --python 3.12
+      - name: Documentation and source-text contract
+        run: runtime/tau2/.venv/bin/python tools/verify_docs.py
+      - name: Prepare pinned official tasks
+        run: runtime/tau2/.venv/bin/python -m pa_rl.data.tau2 --upstream runtime/tau2-upstream --output data/environments/tau2-execution-v1
+      - name: Official tools and rewards with scripted model callbacks
+        env:
+          PA_RL_TAU2_SOURCE: data/environments/tau2-execution-v1
+        run: runtime/tau2/.venv/bin/python -m pytest -q tests/test_tau2_official.py tests/test_tau2_collection.py tests/test_api_budget.py tests/test_grpo_loop.py

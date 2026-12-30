@@ -1,0 +1,58 @@
+{
+  "policy_version": "aa3b2b7c92265a53c2bc8d39400ac0d293c38139c6a42d780ab81eef69555af3",
+  "model": "router-sft-aa3b2b7c9226",
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 512
+  },
+  "concurrency": 16,
+  "wall_seconds": 342.2753129079938,
+  "scope": "teacher-forced next assistant turn on published held-out conversations; no tool execution",
+  "summary": {
+    "Salesforce/APIGen-MT-5k": {
+      "turns": 3415,
+      "errors": 9,
+      "decision_accuracy": 0.9268937169700529,
+      "tool_turns": 1498,
+      "tool_decision_recall": 0.9405874499332443,
+      "tool_name_accuracy": 0.8925233644859814,
+      "tool_exact_accuracy": 0.8684913217623498,
+      "text_turns": 1908,
+      "text_decision_recall": 0.9161425576519916,
+      "malformed_rate": 0.0,
+      "length_finish_rate": 0.002055196711685261,
+      "mean_completion_tokens": 87.32384028185555
+    },
+    "Team-ACE/ToolACE": {
+      "turns": 1283,
+      "errors": 0,
+      "decision_accuracy": 0.9423226812159002,
+      "tool_turns": 964,
+      "tool_decision_recall": 0.9761410788381742,
+      "tool_name_accuracy": 0.8734439834024896,
+      "tool_exact_accuracy": 0.6576763485477178,
+      "text_turns": 319,
+      "text_decision_recall": 0.8401253918495298,
+      "malformed_rate": 0.00857365549493375,
+      "length_finish_rate": 0.014809041309431021,
+      "mean_completion_tokens": 113.26344505066251
+    },
+    "all": {
+      "turns": 4698,
+      "errors": 9,
+      "decision_accuracy": 0.9311153764128812,
+      "tool_turns": 2462,
+      "tool_decision_recall": 0.9545085296506904,
+      "tool_name_accuracy": 0.8850528025995126,
+      "tool_exact_accuracy": 0.7859463850528026,
+      "text_turns": 2227,
+      "text_decision_recall": 0.9052537045352492,
+      "malformed_rate": 0.002345915973555129,
+      "length_finish_rate": 0.005544892301130305,
+      "mean_completion_tokens": 94.4214118148859
+    }
+  },
+  "data": "data/processed/public-sft-v2/validation.jsonl",
+  "conversations": 1488
+}
